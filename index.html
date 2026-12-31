@@ -3,26 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>İngilizce Çalışma Defteri</title>
+<title>Reader at Work</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.getItem("ing-tema")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<!-- Tema, sayfa çizilmeden uygulanır (beyaz parlama olmasın) -->
+<script>
+  try {
+    var t = localStorage.getItem("raw-theme");
+    document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  } catch (e) {}
+</script>
 </head>
 <body>
-<header class="ust">
-  <nav id="sekmeler" aria-label="Bölümler">
-    <button data-sekme="oku">Reader at Work</button>
-    <button data-sekme="kelime">Kelimeler <span id="adet"></span></button>
-    <button data-sekme="analiz">Eksik Analizi</button>
-    <button data-sekme="yedek">Yedek</button>
-  </nav>
-  <button id="tema" aria-label="Açık/koyu tema">◐</button>
+<header class="topbar">
+  <span class="brand">Reader at Work</span>
+  <label class="sr" for="picker">Parça seç</label>
+  <select id="picker"></select>
+  <span class="progress-label" id="progressLabel"></span>
+  <button type="button" class="link" id="theme">Tema</button>
+  <div class="progress" id="progress" role="progressbar" aria-label="Parça ilerlemesi" aria-valuemin="0" aria-valuemax="100"><i></i></div>
 </header>
-<main id="ana"></main>
-<div id="balon" role="dialog" aria-label="Kelime" hidden></div>
-<div id="duyuru" aria-live="polite" hidden></div>
+
+<!-- Sekmeler: masaüstünde sağ panelin, mobilde tüm ekranın sekmeleri -->
+<nav class="tabs" id="tabs" aria-label="Görünüm">
+  <button type="button" data-tab="text">Metin</button>
+  <button type="button" data-tab="questions">Sorular</button>
+  <button type="button" data-tab="words">Kelimeler</button>
+  <button type="button" data-tab="analysis">Analiz</button>
+</nav>
+
+<main class="split" id="split">
+  <article class="reading" id="reading" lang="en"></article>
+  <section class="side" id="side">
+    <div id="questions" class="view"></div>
+    <div id="words" class="view"></div>
+    <div id="analysis" class="view"></div>
+  </section>
+</main>
+
+<div class="popover" id="popover" role="dialog" aria-label="Kelime bilgisi" hidden></div>
 <noscript>Bu sayfa JavaScript ile çalışır.</noscript>
-<script type="module" src="app.js"></script>
+
+<script src="data/passages.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

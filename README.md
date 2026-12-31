@@ -1,7 +1,9 @@
-# İngilizce Çalışma Defteri
+# Reader at Work
 
-PDF okuyucu, tıklanabilir kelimeler, kelime kartları, cevap kâğıdı ve eksik analizi.
-Depoda kitap içeriği yoktur: PDF kullanıcının tarayıcısında açılır ve orada kalır.
-**PDF dosyasını bu depoya eklemeyin** (.gitignore engeller).
+Derleme gerektirmeyen okuma çalışma uygulaması (HTML/CSS/JS).
 
-Üçüncü taraf: pdf.js (Apache-2.0, `vendor/`), Atkinson Hyperlegible Next yazı tipi (SIL OFL).
+- `data/passages.js`: parçalar, sorular, cevaplar, kelimeler (şema dosyanın başında)
+- `app.js`: uygulama · `style.css`: görünüm · `index.html`: iskelet
+
+Depodaki örnek parçalar bu proje için yazılmıştır. Depo herkese açık olduğundan
+telifli kitap içeriği eklemeyin. Yazı tipleri: Inter ve Lora (SIL OFL).

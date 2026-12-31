@@ -1,391 +1,394 @@
-import * as pdfjs from "./vendor/pdf.min.mjs";
-pdfjs.GlobalWorkerOptions.workerSrc = new URL("./vendor/pdf.worker.min.mjs", import.meta.url).href;
+/* Reader at Work — veri: data/passages.js (window.PASSAGES). Derleme adımı yoktur. */
+(function () {
+  "use strict";
 
-/* Kitap içeriği depoda YOKTUR: PDF kullanıcının tarayıcısında (IndexedDB) durur. */
-const $ = (s, k = document) => k.querySelector(s);
-const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const ANAHTAR = "ing-durum";
-const bos = () => ({ kelimeler: {}, bolumler: [], sorular: {}, sayfa: 0 });
-let D = bos();
-try { D = { ...D, ...JSON.parse(localStorage.getItem(ANAHTAR) || "{}") }; } catch {}
-const kaydet = () => {
-  try { localStorage.setItem(ANAHTAR, JSON.stringify(D)); } catch { alert("Tarayıcı kayıt yapamadı. Yedek sekmesinden yedek al."); }
-  $("#adet").textContent = Object.keys(D.kelimeler).length || "";
-};
-
-const BECERI = {
-  ana: ["Ana fikir", "Paragrafların ilk ve son cümlesine bak, başlıkla karşılaştır."],
-  detay: ["Detay bulma", "Sorudaki anahtar sözcüğü metinde tara, sonra o cümleyi dikkatle oku."],
-  kelime: ["Kelime bilgisi", "Kelime modülündeki kartları çalış; bağlamdan anlam tahmin et."],
-  gonderme: ["Zamir / gönderme (refers to)", "Zamirden önceki cümlede tekil/çoğul uyan ismi ara."],
-  cikarim: ["Çıkarım (inference)", "Metinde açık yazmayanı, kanıt cümlesine dayanarak seç."],
-  dy: ["True / False", "always, never, only gibi kesin ifadelere dikkat et."],
-  diger: ["Diğer", "Yanlış yaptığın soruları tekrar çöz."],
-};
-function beceriTahmin(m) {
-  const t = m.toLowerCase();
-  const zamir = /[‘’'"](it|its|they|them|their|this|these|that|those|he|him|his|she|her|there|one|ones|which|who)\s?[‘’'"*]/.test(t);
-  if (/refers? to|referr?ing to/.test(t) || (zamir && /line \d+/.test(t))) return "gonderme";
-  if (/main idea|best title|purpose|mainly about|topic/.test(t)) return "ana";
-  if (/infer|imply|implies|suggest|conclude|probably/.test(t)) return "cikarim";
-  if (/true or false|\(t\)|\(f\)|\bt\s*\/\s*f\b/.test(t)) return "dy";
-  if (/line \d+|synonym|antonym|meaning|closest in|the word|vocabulary/.test(t)) return "kelime";
-  return "detay";
-}
-
-/* ---------- PDF saklama ---------- */
-const db = () => new Promise((ok, hata) => {
-  const i = indexedDB.open("ing-kitap", 1);
-  i.onupgradeneeded = () => i.result.createObjectStore("d");
-  i.onsuccess = () => ok(i.result); i.onerror = () => hata(i.error);
-});
-async function idb(mod, is) {
-  const b = await db();
-  return new Promise((ok, hata) => {
-    const t = b.transaction("d", mod), r = is(t.objectStore("d"));
-    t.oncomplete = () => ok(r.result); t.onerror = () => hata(t.error);
-  });
-}
-
-let pdf = null;
-async function pdfAc(veri) {
-  return pdfjs.getDocument({
-    data: veri, cMapUrl: new URL("./vendor/cmaps/", import.meta.url).href, cMapPacked: true,
-    standardFontDataUrl: new URL("./vendor/standard_fonts/", import.meta.url).href,
-    wasmUrl: new URL("./vendor/wasm/", import.meta.url).href,
-  }).promise;
-}
-async function satirlar(n) {
-  const c = await (await pdf.getPage(n)).getTextContent();
-  let m = "";
-  for (const i of c.items) m += (i.str ?? "") + (i.hasEOL ? "\n" : "");
-  return m.split("\n").map((s) => s.replace(/\s+/g, " ").trim()).filter(Boolean);
-}
-
-/* Kitaptaki parça başlıkları büyük harflidir. */
-function baslikMi(s) {
-  const h = s.match(/\p{L}/gu) || [];
-  return h.length >= 3 && s.length <= 60 && !/^([a-h]\s?[.)]|\d+\s?[.)])/i.test(s) && !/^[ivxl]+$/i.test(s)
-    && h.filter((c) => c === c.toUpperCase()).length / h.length >= .85;
-}
-
-/* İçindekiler varsa ondan, yoksa sayfa başlıklarından bölüm çıkarır. */
-async function bolumBul() {
-  const liste = [];
-  for (const o of (await pdf.getOutline()) || []) {
-    try {
-      const d = typeof o.dest === "string" ? await pdf.getDestination(o.dest) : o.dest;
-      liste.push({ ad: o.title.trim(), bas: (await pdf.getPageIndex(d[0])) + 1 });
-    } catch {}
-  }
-  if (liste.length < 2) {
-    liste.length = 0;
-    for (let n = 1; n <= pdf.numPages; n++) {
-      const l = await satirlar(n);
-      const unite = l.slice(0, 4).find((x) => /^(unit|chapter|reading|section|part)\s+(\d+|[ivx]+)\b/i.test(x));
-      const basliklar = l.filter(baslikMi);
-      // Çok sayıda büyük harfli satır = içindekiler / dizin sayfası
-      if (l.includes("CONTENTS") || l.includes("INDEX OF TITLES") || basliklar.length > 8) continue;
-      const ad = unite || basliklar.slice(0, 2).join(" · ");
-      if (ad) liste.push({ ad: ad.slice(0, 60), bas: n });
-    }
-  }
-  if (!liste.length) for (let n = 1; n <= pdf.numPages; n += 10) liste.push({ ad: `Sayfa ${n}–${Math.min(n + 9, pdf.numPages)}`, bas: n });
-  liste.sort((a, b) => a.bas - b.bas);
-  if (liste[0].bas > 1) liste.unshift({ ad: "Giriş", bas: 1 });
-  return liste.map((b, i) => ({ ...b, id: "b" + Date.now() + i }));
-}
-const son = (i) => Math.max(D.bolumler[i].bas, (D.bolumler[i + 1]?.bas ?? pdf.numPages + 1) - 1);
-
-/* Numaralı soruları, A/B gruplarını ve şıkları bulur (soru olmayanı kullanıcı siler). */
-async function soruBul(i) {
-  const l = [];
-  let grup = "", yonerge = "", q = null;
-  const bitir = () => {
-    if (!q) return;
-    const kok = q.kok.join(" "), b = beceriTahmin(kok);
-    const metin = [kok, ...q.sik].join("\n").trim().slice(0, 700);
-    l.push({ no: q.no, sayfa: q.sayfa, metin, beceri: b === "detay" && yonerge ? beceriTahmin(yonerge) : b, cevap: "", anahtar: "", durum: "" });
-    q = null;
+  const PASSAGES = window.PASSAGES || [];
+  const KEY = "raw-state-v1";
+  const SKILLS = { main: "Ana fikir", detail: "Detay bulma", vocab: "Kelime bilgisi", reference: "Gönderme (refers to)", inference: "Çıkarım", tf: "True / False", other: "Diğer" };
+  const TIPS = {
+    main: "Paragrafların ilk ve son cümlelerini karşılaştır.",
+    detail: "Sorudaki anahtar sözcüğü metinde tara.",
+    vocab: "Kelime kartlarını çalış, anlamı bağlamdan tahmin et.",
+    reference: "Zamirden önceki cümlede uyan ismi ara.",
+    inference: "Seçtiğin şıkkı destekleyen cümleyi göster.",
+    tf: "always, never, only gibi kesin ifadelere dikkat et.",
+    other: "Yanlış soruları tekrar çöz.",
   };
-  for (let n = D.bolumler[i].bas; n <= son(i); n++) {
-    for (const x of await satirlar(n)) {
-      if (/^\d{1,3}$/.test(x)) continue; // sayfa / satır numarası
-      const g = x.match(/^([A-E])\s?\.(\s+.*)?$/);
-      const soru = x.match(/^(\d{1,2})\s?[.)](?!\d)\s*(.*)$/);
-      const sik = x.match(/^[•*·\s]*([a-e]\).*)$/);
-      if (g) { bitir(); grup = g[1]; yonerge = g[2] || ""; }
-      else if (/^(mark|answer|choose|complete|fill|match|read|write|find)\b/i.test(x)) { bitir(); yonerge = x; }
-      else if (baslikMi(x)) { bitir(); grup = yonerge = ""; }
-      else if (soru) { bitir(); q = { no: grup + soru[1], sayfa: n, kok: soru[2] ? [soru[2]] : [], sik: [] }; }
-      else if (q && sik) q.sik.push(sik[1]);
-      else if (q) {
-        if (q.sik.length) q.sik[q.sik.length - 1] += " " + x;
-        else if (q.kok.join(" ").length < 200) q.kok.push(x);
-      }
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+  /* ================= Kayıt (localStorage) =================
+     answers[parça/soru] = { choice, text, shown, ok }
+     notes[parça/soru]   = "..."
+     words[kelime]       = { meaning, example, saved, learned } */
+  const empty = () => ({ current: PASSAGES[0]?.id, tab: "questions", answers: {}, notes: {}, words: {}, scroll: {} });
+  const isObj = (x) => x !== null && typeof x === "object" && !Array.isArray(x);
+
+  /* Bozuk ya da yabancı bir kayıt uygulamayı düşürmesin */
+  function clean(raw) {
+    const s = empty();
+    if (!isObj(raw)) return s;
+    for (const k of ["answers", "words"]) if (isObj(raw[k])) for (const [id, v] of Object.entries(raw[k])) if (isObj(v)) s[k][id] = v;
+    if (isObj(raw.notes)) for (const [id, v] of Object.entries(raw.notes)) s.notes[id] = String(v);
+    if (isObj(raw.scroll)) s.scroll = raw.scroll;
+    if (typeof raw.current === "string") s.current = raw.current;
+    if (["text", "questions", "words", "analysis"].includes(raw.tab)) s.tab = raw.tab;
+    return s;
+  }
+
+  function load() {
+    try {
+      const saved = localStorage.getItem(KEY);
+      if (saved) return clean(JSON.parse(saved));
+      // Eski sürümde toplanan kelimeleri taşı
+      const old = JSON.parse(localStorage.getItem("ing-durum") || "null");
+      const s = empty();
+      for (const [w, v] of Object.entries(old?.kelimeler || {}))
+        s.words[w] = { meaning: v.anlam || "", example: v.cumle || "", saved: true, learned: v.kutu > 1 };
+      return s;
+    } catch {
+      return empty();
     }
   }
-  bitir();
-  return l;
-}
 
-/* ---------- Okuma ekranı ---------- */
-let sekme = "oku", cizim = 0, gozcu = null;
-async function oku() {
-  const ana = $("#ana"), benim = ++cizim;
-  if (!pdf) {
-    ana.innerHTML = `<section class="kagit"><h1>Reader at Work</h1>
-    <p>Kaynak 1: kitabın PDF dosyasını seç. Dosya <b>yalnızca bu tarayıcıda</b> saklanır, hiçbir yere yüklenmez.</p>
-    <label class="dugme ana">PDF seç<input id="dosya" type="file" accept="application/pdf" hidden></label>
-    <p id="hal" class="soluk"></p></section>`;
-    $("#dosya").onchange = async (e) => {
-      const f = e.target.files[0]; if (!f) return;
-      $("#hal").textContent = "Kitap açılıyor, bölümler ayrılıyor…";
-      try {
-        const veri = await f.arrayBuffer();
-        pdf = await pdfAc(veri.slice(0));
-        const kimlik = `${f.name}|${f.size}`;
-        if (D.kimlik !== kimlik) { D.kimlik = kimlik; D.bolumler = await bolumBul(); D.sorular = {}; D.sayfa = 0; kaydet(); }
-        try { await idb("readwrite", (s) => s.put(veri, "pdf")); } catch { alert("PDF saklanamadı; sayfayı yenileyince tekrar seçmen gerekecek."); }
-        oku();
-      } catch (h) { console.error(h); pdf = null; $("#hal").textContent = "PDF açılamadı: " + h.message; }
+  let state = load();
+  let warned = false;
+  function save() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(state));
+    } catch {
+      if (!warned) alert("Tarayıcı kayıt yapamıyor; bu oturumdaki değişiklikler kaybolabilir.");
+      warned = true;
+    }
+  }
+
+  const passage = () => PASSAGES.find((p) => p.id === state.current) || PASSAGES[0];
+  const qKey = (p, q, i) => `${p.id}/${q.id || i}`;
+
+  /* ================= Sol panel: okuma metni ================= */
+  /* Kelime → sözlük kaydı (çekimli hâller dahil) */
+  function glossary(p) {
+    const map = new Map();
+    for (const v of p.vocabulary || []) for (const f of [v.word, ...(v.forms || [])]) map.set(f.toLowerCase(), v);
+    return map;
+  }
+
+  /* Metni tıklanabilir parçalara böler; hedef kelime/ifadeler önceliklidir */
+  function markUp(text, map) {
+    const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const targets = [...map.keys()].sort((a, b) => b.length - a.length).map((t) => `(?<![A-Za-z])${reEsc(t)}(?![A-Za-z])`);
+    const re = new RegExp([...targets, "[A-Za-z]+(?:['’-][A-Za-z]+)*"].join("|"), "gi");
+    let html = "", last = 0;
+    for (const m of text.matchAll(re)) {
+      const key = m[0].toLowerCase();
+      const entry = map.get(key);
+      const word = (entry?.word || key).toLowerCase();
+      const cls = ["w", entry && "target", state.words[word]?.saved && "saved"].filter(Boolean).join(" ");
+      // Yalnızca hedef kelimeler klavye sırasına girer
+      html += esc(text.slice(last, m.index)) + `<span class="${cls}" data-word="${esc(word)}"${entry ? ' tabindex="0" role="button"' : ""}>${esc(m[0])}</span>`;
+      last = m.index + m[0].length;
+    }
+    return html + esc(text.slice(last));
+  }
+
+  function renderReading() {
+    const p = passage(), i = PASSAGES.indexOf(p), map = glossary(p);
+    $("#reading").innerHTML = `
+      <div class="level">${esc(p.level)}</div>
+      <h1>${esc(p.title)}</h1>
+      ${p.text.trim().split(/\n\s*\n/).map((par) => `<p>${markUp(par, map)}</p>`).join("")}
+      <div class="pager">
+        <button type="button" class="link" data-go="${i - 1}" ${i > 0 ? "" : "hidden"}>← Önceki parça</button>
+        <span></span>
+        <button type="button" class="link" data-go="${i + 1}" ${i < PASSAGES.length - 1 ? "" : "hidden"}>Sonraki parça →</button>
+      </div>`;
+  }
+
+  /* ================= Sorular ================= */
+  function questionHTML(p, q, i) {
+    const key = qKey(p, q, i), a = state.answers[key] || {}, note = state.notes[key] || "";
+    let body;
+    if (q.options) {
+      const done = Number.isInteger(a.choice);
+      body = q.options.map((o, k) => {
+        const cls = !done ? "" : [k === q.answer && "correct", k === a.choice && "chosen", k === a.choice && k !== q.answer && "wrong"].filter(Boolean).join(" ");
+        return `<button type="button" class="option ${cls}" data-choice="${k}" ${done ? "disabled" : ""}><b>${String.fromCharCode(65 + k)}</b><span>${esc(o)}</span></button>`;
+      }).join("");
+      if (done) {
+        const ok = a.choice === q.answer;
+        body += `<div class="feedback"><span class="${ok ? "good" : "bad"}">${ok ? "Doğru." : `Yanlış. Doğrusu ${String.fromCharCode(65 + q.answer)}.`}</span> ${esc(q.explanation)}
+          <button type="button" class="link" data-reset>Tekrar çöz</button></div>`;
+      }
+    } else {
+      // Açık uçlu soru: cevabı yaz, örnek cevabı gör, kendini işaretle
+      body = `<textarea data-field="answer" rows="2" placeholder="Cevabını yaz..." aria-label="Cevabın">${esc(a.text)}</textarea>`;
+      body += a.shown
+        ? `<div class="feedback"><div><b>Örnek cevap:</b> ${esc(q.answer)}</div><div class="muted">${esc(q.explanation)}</div>
+            <div class="row">
+              <button type="button" data-mark="1" aria-pressed="${a.ok === true}">${a.ok === true ? "✓ " : ""}Doğru bildim</button>
+              <button type="button" data-mark="0" aria-pressed="${a.ok === false}">${a.ok === false ? "✗ " : ""}Yanlış</button>
+              <button type="button" class="link" data-reset>Tekrar çöz</button>
+            </div></div>`
+        : `<div class="row"><button type="button" data-show>Cevabı göster</button></div>`;
+    }
+    return `<div class="question" data-key="${esc(key)}" data-index="${i}">
+      <p>${i + 1}. ${esc(q.q)}</p>${body}
+      <details ${note ? "open" : ""}><summary>Not al...</summary>
+        <textarea data-field="note" rows="2" placeholder="Bu soruyla ilgili notun" aria-label="Not">${esc(note)}</textarea>
+      </details></div>`;
+  }
+
+  function renderQuestions() {
+    const p = passage();
+    $("#questions").innerHTML = `<h2>Sorular</h2>` + p.questions.map((q, i) => questionHTML(p, q, i)).join("");
+  }
+
+  /* Tek soruyu yeniden çizer: kaydırma konumu bozulmaz */
+  function redraw(el) {
+    const p = passage(), i = +el.dataset.index;
+    el.outerHTML = questionHTML(p, p.questions[i], i);
+    renderProgress();
+  }
+
+  const isAnswered = (p, q, i) => {
+    const a = state.answers[qKey(p, q, i)];
+    return !!a && (q.options ? Number.isInteger(a.choice) : typeof a.ok === "boolean");
+  };
+
+  function renderProgress() {
+    const p = passage();
+    const done = p.questions.filter((q, i) => isAnswered(p, q, i)).length;
+    const pct = p.questions.length ? Math.round((100 * done) / p.questions.length) : 0;
+    $("#progress i").style.width = pct + "%";
+    $("#progress").setAttribute("aria-valuenow", pct);
+    $("#progressLabel").textContent = `${done}/${p.questions.length} soru`;
+  }
+
+  /* ================= Kelimeler ================= */
+  function wordRow(word, meaning, example) {
+    const w = state.words[word] || {};
+    return `<div class="word ${w.learned ? "learned" : ""}" data-word="${esc(word)}">
+      <strong lang="en">${esc(word)}</strong>
+      <div>${esc(meaning || "(anlam eklenmedi)")}</div>
+      <div class="muted" lang="en">${esc(example)}</div>
+      <button type="button" data-learn>${w.learned ? "✓ Öğrendim" : "Öğrendim"}</button>
+    </div>`;
+  }
+
+  /* Öğrenilmemiş kayıtlı ve parça kelimeleri (kartlar için) */
+  function studyList() {
+    const all = new Map();
+    for (const v of passage().vocabulary || []) all.set(v.word.toLowerCase(), v);
+    for (const [word, v] of Object.entries(state.words)) if (v.saved && !all.has(word)) all.set(word, v);
+    return [...all].filter(([word]) => !state.words[word]?.learned);
+  }
+
+  function renderWords() {
+    const p = passage();
+    const own = new Set((p.vocabulary || []).map((v) => v.word.toLowerCase()));
+    const saved = Object.entries(state.words).filter(([w, v]) => v.saved && !own.has(w));
+    const learned = Object.values(state.words).filter((v) => v.learned).length;
+    $("#words").innerHTML = `
+      <h2>Kartlar</h2><div id="cards"><button type="button" data-study>Kartlarla çalış</button> <span class="muted">${learned} kelime öğrenildi</span></div>
+      <h2>Bu parçanın kelimeleri</h2>${(p.vocabulary || []).map((v) => wordRow(v.word.toLowerCase(), v.meaning, v.example)).join("")}
+      <h2>Kaydettiklerim</h2>${saved.map(([w, v]) => wordRow(w, v.meaning, v.example)).join("") || '<p class="muted">Metinde herhangi bir kelimeye tıklayıp ekleyebilirsin.</p>'}`;
+  }
+
+  function showCard(list, n) {
+    const box = $("#cards");
+    if (n >= list.length) {
+      renderWords();
+      $("#cards").insertAdjacentHTML("beforeend", ` <span class="muted">${list.length ? "Tur bitti." : "Çalışılacak kelime kalmadı."}</span>`);
+      return;
+    }
+    const [word, v] = list[n];
+    box.innerHTML = `<div class="card"><div class="muted">${n + 1} / ${list.length}</div><strong lang="en">${esc(word)}</strong>
+      <div class="back" hidden><div>${esc(v.meaning || "(anlam eklenmedi)")}</div><div class="muted" lang="en">${esc(v.example)}</div></div>
+      <div class="row"><button type="button" data-flip>Çevir</button><button type="button" data-know>Biliyorum</button><button type="button" data-next>Tekrar et</button></div></div>`;
+    box.onclick = (e) => {
+      if (e.target.closest("[data-flip]")) return void ($(".back", box).hidden = false);
+      const know = e.target.closest("[data-know]");
+      if (!know && !e.target.closest("[data-next]")) return;
+      e.stopPropagation();
+      if (know) { state.words[word] = { ...state.words[word], meaning: v.meaning, example: v.example, learned: true }; save(); }
+      showCard(list, n + 1);
     };
+  }
+
+  /* ================= Eksik analizi ================= */
+  function renderAnalysis() {
+    const stats = {};
+    for (const p of PASSAGES) p.questions.forEach((q, i) => {
+      if (!isAnswered(p, q, i)) return;
+      const a = state.answers[qKey(p, q, i)];
+      const skill = SKILLS[q.skill] ? q.skill : "other";
+      const s = (stats[skill] ||= { n: 0, ok: 0 });
+      s.n++;
+      if (q.options ? a.choice === q.answer : a.ok) s.ok++;
+    });
+    const rows = Object.entries(stats).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n);
+    const weak = rows.filter(([, s]) => s.ok / s.n < 0.7);
+    $("#analysis").innerHTML = `<h2>Becerilere göre başarı</h2>
+      ${rows.map(([k, s]) => `<div class="stat"><span>${SKILLS[k]}</span><span class="bar"><i style="width:${(100 * s.ok) / s.n}%"></i></span><span class="muted">${s.ok}/${s.n}</span></div>`).join("") || '<p class="muted">Soru çözdükçe burada eksiklerin görünür.</p>'}
+      ${weak.length ? `<h2>Çalışman gerekenler</h2>${weak.map(([k]) => `<p><b>${SKILLS[k]}:</b> ${TIPS[k]}</p>`).join("")}` : ""}
+      <h2>Yedek</h2><p class="muted">Kayıtların yalnızca bu tarayıcıda durur.</p>
+      <div class="row"><button type="button" data-export>Yedeği indir</button><label class="muted">Yedekten yükle: <input type="file" accept=".json" data-import></label></div>`;
+  }
+
+  /* ================= Kelime popover'ı ================= */
+  const pop = $("#popover");
+  let anchor = null;
+
+  function closePopover() { pop.hidden = true; anchor = null; }
+
+  function openPopover(el) {
+    const word = el.dataset.word;
+    const entry = glossary(passage()).get(word);
+    const mine = state.words[word] || {};
+    // Kayıtlı değilse örnek olarak kelimenin geçtiği cümleyi al
+    const sentence = el.closest("p").textContent.match(/[^.!?]+[.!?]+["”]?/g)?.find((s) => new RegExp(`\\b${el.textContent}\\b`).test(s)) || "";
+    const example = entry?.example || mine.example || sentence.trim();
+    anchor = el;
+    pop.innerHTML = `<strong lang="en">${esc(word)}</strong>
+      ${entry ? `<p>${esc(entry.meaning)}</p>` : `<input type="text" data-meaning placeholder="Türkçe anlamını yaz" value="${esc(mine.meaning)}" aria-label="Türkçe anlam">
+        <p><a href="https://tureng.com/tr/turkce-ingilizce/${encodeURIComponent(word)}" target="_blank" rel="noopener">Tureng’de bak</a></p>`}
+      <p class="muted" lang="en">${esc(example)}</p>
+      <div class="row"><button type="button" data-save>${mine.saved ? "Listemden çıkar" : "Listeme ekle"}</button></div>`;
+    pop.hidden = false;
+    // Kelimenin altına, sığmıyorsa üstüne yerleştir
+    const r = el.getBoundingClientRect();
+    pop.style.left = Math.max(12, Math.min(r.left, innerWidth - pop.offsetWidth - 12)) + "px";
+    pop.style.top = (r.bottom + pop.offsetHeight + 12 < innerHeight ? r.bottom + 8 : Math.max(12, r.top - pop.offsetHeight - 8)) + "px";
+
+    const meaning = () => entry?.meaning ?? $("[data-meaning]", pop).value.trim();
+    pop.oninput = () => { state.words[word] = { ...state.words[word], meaning: meaning(), example }; save(); };
+    $("[data-save]", pop).onclick = () => {
+      const saved = !state.words[word]?.saved;
+      state.words[word] = { ...state.words[word], meaning: meaning(), example, saved };
+      save();
+      document.querySelectorAll(`.reading .w[data-word="${CSS.escape(word)}"]`).forEach((x) => x.classList.toggle("saved", saved));
+      renderWords();
+      closePopover();
+    };
+  }
+
+  /* ================= Gezinme ================= */
+  function setTab(tab) {
+    state.tab = tab;
+    save();
+    const mobile = matchMedia("(max-width: 860px)").matches;
+    // Masaüstünde metin hep açık; "text" sekmesi yerine sorular gösterilir
+    const shown = tab === "text" && !mobile ? "questions" : tab;
+    $("#split").dataset.tab = shown;
+    for (const b of $("#tabs").children) b.setAttribute("aria-current", b.dataset.tab === shown ? "page" : "false");
+    for (const id of ["questions", "words", "analysis"]) $("#" + id).hidden = id !== shown;
+    if (shown === "analysis") renderAnalysis();
+    if (shown === "words") renderWords();
+    if (shown === "text") $("#reading").scrollTop = state.scroll[state.current] || 0;
+    closePopover();
+  }
+
+  function openPassage(id) {
+    state.current = passage() && PASSAGES.some((p) => p.id === id) ? id : PASSAGES[0].id;
+    $("#picker").value = state.current;
+    renderReading();
+    renderQuestions();
+    renderWords();
+    renderProgress();
+    $("#side").scrollTop = 0;
+    $("#reading").scrollTop = state.scroll[state.current] || 0;
+    setTab(state.tab);
+  }
+
+  /* ================= Olaylar ================= */
+  function bind() {
+    $("#picker").innerHTML = PASSAGES.map((p) => `<option value="${esc(p.id)}">${esc(p.level)} · ${esc(p.title)}</option>`).join("");
+    $("#picker").onchange = (e) => openPassage(e.target.value);
+    $("#tabs").onclick = (e) => { const b = e.target.closest("[data-tab]"); if (b) setTab(b.dataset.tab); };
+
+    $("#theme").onclick = () => {
+      const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem("raw-theme", next); } catch {}
+    };
+
+    $("#reading").addEventListener("click", (e) => {
+      const go = e.target.closest("[data-go]");
+      if (go) return openPassage(PASSAGES[+go.dataset.go].id);
+      const w = e.target.closest(".w");
+      if (w) openPopover(w);
+    });
+    $("#reading").addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && e.target.matches(".w")) { e.preventDefault(); openPopover(e.target); }
+    });
+    $("#reading").addEventListener("scroll", () => {
+      closePopover();
+      if ($("#reading").offsetParent) { state.scroll[state.current] = $("#reading").scrollTop; save(); }
+    }, { passive: true });
+
+    /* Sorular: şık, cevap gösterme, işaretleme, sıfırlama */
+    $("#questions").onclick = (e) => {
+      const btn = e.target.closest("button"), box = e.target.closest(".question");
+      if (!btn || !box) return;
+      const key = box.dataset.key, a = state.answers[key] || {};
+      if ("choice" in btn.dataset) state.answers[key] = { choice: +btn.dataset.choice };
+      else if ("show" in btn.dataset) state.answers[key] = { ...a, shown: true };
+      else if ("mark" in btn.dataset) state.answers[key] = { ...a, ok: btn.dataset.mark === "1" };
+      else if ("reset" in btn.dataset) delete state.answers[key];
+      else return;
+      save();
+      redraw(box);
+    };
+    /* Notlar ve açık uçlu cevaplar yazarken kaydedilir */
+    $("#questions").oninput = (e) => {
+      const box = e.target.closest(".question"), key = box.dataset.key;
+      if (e.target.dataset.field === "note") state.notes[key] = e.target.value;
+      else state.answers[key] = { ...state.answers[key], text: e.target.value };
+      save();
+    };
+
+    $("#words").addEventListener("click", (e) => {
+      if (e.target.closest("[data-study]")) return showCard(studyList(), 0);
+      if (!e.target.closest("[data-learn]")) return;
+      const row = e.target.closest(".word"), word = row.dataset.word;
+      const v = glossary(passage()).get(word) || state.words[word] || {};
+      state.words[word] = { ...state.words[word], meaning: v.meaning, example: v.example, learned: !state.words[word]?.learned };
+      save();
+      renderWords();
+    });
+
+    $("#analysis").addEventListener("click", (e) => {
+      if (!e.target.closest("[data-export]")) return;
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: "application/json" }));
+      link.download = "reader-at-work-yedek.json";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    });
+    $("#analysis").addEventListener("change", async (e) => {
+      if (!e.target.matches("[data-import]")) return;
+      try {
+        const data = JSON.parse(await e.target.files[0].text());
+        if (!isObj(data?.answers) || !isObj(data?.words)) throw new Error("biçim");
+        if (!confirm("Mevcut kayıtların üzerine yazılsın mı?")) return;
+        state = clean(data);
+        save();
+        openPassage(state.current);
+      } catch {
+        alert("Geçerli bir yedek dosyası değil.");
+      }
+    });
+
+    document.addEventListener("click", (e) => { if (anchor && !pop.contains(e.target) && !e.target.closest(".w")) closePopover(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePopover(); });
+    matchMedia("(max-width: 860px)").addEventListener("change", () => setTab(state.tab));
+  }
+
+  if (!PASSAGES.length) {
+    $("#reading").textContent = "data/passages.js içinde parça bulunamadı.";
     return;
   }
-  if (!D.bolumler.length) { D.bolumler = await bolumBul(); kaydet(); }
-  const i = Math.min(D.sayfa, D.bolumler.length - 1), b = D.bolumler[i];
-  if (!D.sorular[b.id]) { D.sorular[b.id] = await soruBul(i); kaydet(); }
-  if (benim !== cizim || sekme !== "oku") return;
-  ana.innerHTML = `<div class="iki"><section class="kagit"><h1>Reader at Work</h1>
-    <div class="satir"><select id="bsec" aria-label="Bölüm">${D.bolumler.map((x, k) => `<option value="${k}" ${k === i ? "selected" : ""}>${esc(x.ad)} (s. ${x.bas})</option>`).join("")}</select></div>
-    <details><summary>Bölümleri düzenle</summary>
-      <div class="satir"><input id="bad" value="${esc(b.ad)}" aria-label="Bölüm adı"><input id="bbas" type="number" min="1" max="${pdf.numPages}" value="${b.bas}" aria-label="Başlangıç sayfası" style="width:90px"><button id="bkaydet">Kaydet</button></div>
-      <div class="satir"><button id="bekle">+ Yeni bölüm</button><button id="bsil">Bu bölümü sil</button><button id="pdfsil">Kitabı değiştir</button></div>
-    </details>
-    <p class="soluk">Bir kelimeye tıkla → Kelime modülüne gönder.</p>
-    <div id="sayfalar"></div>
-    <div class="satir"><button id="once" ${i ? "" : "disabled"}>← Önceki bölüm</button><button id="sonra" ${i < D.bolumler.length - 1 ? "" : "disabled"}>Sonraki bölüm →</button></div>
-    </section><aside class="kagit cevaplar" id="cevaplar"></aside></div>`;
-  const git = (k) => { D.sayfa = k; kaydet(); oku(); scrollTo(0, 0); };
-  $("#bsec").onchange = (e) => git(+e.target.value);
-  $("#once").onclick = () => git(i - 1);
-  $("#sonra").onclick = () => git(i + 1);
-  const sirala = (id) => { D.bolumler.sort((a, c) => a.bas - c.bas); D.sayfa = Math.max(0, D.bolumler.findIndex((x) => x.id === id)); kaydet(); oku(); };
-  $("#bkaydet").onclick = () => {
-    b.ad = $("#bad").value.trim() || b.ad;
-    b.bas = Math.min(pdf.numPages, Math.max(1, +$("#bbas").value || b.bas));
-    sirala(b.id);
-  };
-  $("#bekle").onclick = () => { const y = { id: "b" + Date.now(), ad: "Yeni bölüm", bas: Math.min(pdf.numPages, b.bas + 1) }; D.bolumler.push(y); sirala(y.id); };
-  $("#bsil").onclick = () => {
-    if (D.bolumler.length < 2 || !confirm("Bölüm ve cevapları silinsin mi?")) return;
-    D.bolumler.splice(i, 1); delete D.sorular[b.id]; D.sayfa = Math.max(0, i - 1); kaydet(); oku();
-  };
-  $("#pdfsil").onclick = async () => { if (!confirm("Kitap kaldırılsın mı? Kelimelerin kalır.")) return; await idb("readwrite", (s) => s.delete("pdf")); pdf = null; oku(); };
-  sorulariCiz(i);
-  await sayfalariCiz(i, benim);
-}
-
-async function sayfalariCiz(i, benim) {
-  const kap = $("#sayfalar");
-  gozcu?.disconnect();
-  gozcu = new IntersectionObserver((l) => l.forEach((x) => { if (x.isIntersecting) { gozcu.unobserve(x.target); sayfaCiz(x.target); } }), { rootMargin: "800px" });
-  for (let n = D.bolumler[i].bas; n <= son(i); n++) {
-    const v = (await pdf.getPage(n)).getViewport({ scale: 1 });
-    if (benim !== cizim) return;
-    const d = document.createElement("div");
-    d.className = "sayfa"; d.id = "s" + n; d.dataset.n = n;
-    d.style.width = "100%"; d.style.aspectRatio = `${v.width} / ${v.height}`;
-    kap.append(d); gozcu.observe(d);
-  }
-}
-async function sayfaCiz(d) {
-  const p = await pdf.getPage(+d.dataset.n);
-  const olcek = d.clientWidth / p.getViewport({ scale: 1 }).width;
-  const v = p.getViewport({ scale: olcek });
-  const oran = Math.min(devicePixelRatio || 1, 2);
-  d.style.height = v.height + "px"; d.style.width = v.width + "px";
-  d.style.setProperty("--total-scale-factor", olcek);
-  d.style.setProperty("--scale-factor", olcek);
-  const c = document.createElement("canvas");
-  c.width = v.width * oran; c.height = v.height * oran;
-  const katman = document.createElement("div"); katman.className = "textLayer";
-  d.replaceChildren(c, katman);
-  await p.render({ canvas: c, viewport: v, transform: oran === 1 ? null : [oran, 0, 0, oran, 0, 0] }).promise;
-  const t = new pdfjs.TextLayer({ textContentSource: await p.getTextContent(), container: katman, viewport: v });
-  await t.render();
-  for (const s of t.textDivs) {
-    const parcalar = s.textContent.split(/([A-Za-z]+(?:['’-][A-Za-z]+)*)/);
-    if (parcalar.length < 2) continue;
-    s.replaceChildren(...parcalar.map((x, k) => {
-      if (!(k % 2)) return document.createTextNode(x);
-      const w = document.createElement("span");
-      w.className = "w" + (D.kelimeler[x.toLowerCase()] ? " kayitli" : ""); w.textContent = x;
-      return w;
-    }));
-  }
-  if (!katman.textContent.trim()) d.title = "Bu sayfa taranmış görüntü: kelimeler tıklanamaz.";
-}
-
-function sorulariCiz(i) {
-  const b = D.bolumler[i], l = D.sorular[b.id], kutu = $("#cevaplar");
-  kutu.innerHTML = `<h2 style="margin-top:0">Cevap kâğıdı</h2>
-  <p class="soluk">Sorular soldaki kitap sayfasında. Cevap anahtarını girersen otomatik kontrol edilir; yoksa ✓ / ✗ ile işaretle. Soru olmayan satırı sil.</p>
-  ${l.map((s, k) => `<div class="soru ${s.durum}" data-k="${k}">
-    <p><b>${esc(s.no)}.</b> <span class="soluk">s. ${s.sayfa}</span> ${esc(s.metin)}</p>
-    <textarea data-a="cevap" placeholder="Cevabın" aria-label="Cevap">${esc(s.cevap)}</textarea>
-    <div class="satir"><input data-a="anahtar" placeholder="Doğru cevap" aria-label="Doğru cevap" value="${esc(s.anahtar)}">
-    <select data-a="beceri" aria-label="Beceri">${Object.entries(BECERI).map(([k2, v]) => `<option value="${k2}" ${k2 === s.beceri ? "selected" : ""}>${v[0]}</option>`).join("")}</select></div>
-    <div class="satir"><button data-d="dogru" aria-pressed="${s.durum === "dogru"}">✓ Doğru</button><button data-d="yanlis" aria-pressed="${s.durum === "yanlis"}">✗ Yanlış</button><button data-git>Sayfaya git</button><button data-sil>Sil</button></div>
-  </div>`).join("") || "<p>Bu bölümde numaralı soru bulunamadı. Elle ekleyebilirsin.</p>"}
-  <div class="satir"><button id="sekle">+ Soru ekle</button><button id="stara">Soruları yeniden tara</button></div>`;
-  const isaret = (kart, s) => {
-    kart.className = "soru " + s.durum;
-    kart.querySelectorAll("[data-d]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.d === s.durum));
-  };
-  const duz = (x) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
-  kutu.oninput = (e) => {
-    const kart = e.target.closest(".soru"), a = e.target.dataset.a; if (!a) return;
-    l[kart.dataset.k][a] = e.target.value; kaydet();
-  };
-  kutu.onchange = (e) => {
-    const kart = e.target.closest(".soru"); if (!kart || !["cevap", "anahtar"].includes(e.target.dataset.a)) return;
-    const s = l[kart.dataset.k];
-    if (duz(s.cevap) && duz(s.anahtar)) { s.durum = duz(s.cevap) === duz(s.anahtar) ? "dogru" : "yanlis"; isaret(kart, s); kaydet(); }
-  };
-  kutu.onclick = (e) => {
-    const d = e.target.closest("button"); if (!d) return;
-    if (d.id === "sekle") {
-      const no = prompt("Soru numarası:", l.length + 1); if (!no) return;
-      l.push({ no, sayfa: b.bas, metin: "", beceri: "detay", cevap: "", anahtar: "", durum: "" }); kaydet(); return sorulariCiz(i);
-    }
-    if (d.id === "stara") {
-      if (!confirm("Bu bölümdeki cevaplar silinip sorular yeniden taransın mı?")) return;
-      soruBul(i).then((y) => { D.sorular[b.id] = y; kaydet(); sorulariCiz(i); }); return;
-    }
-    const kart = d.closest(".soru"), s = l[kart.dataset.k];
-    if (d.dataset.d) { s.durum = s.durum === d.dataset.d ? "" : d.dataset.d; isaret(kart, s); kaydet(); }
-    else if ("git" in d.dataset) $("#s" + s.sayfa)?.scrollIntoView({ behavior: "smooth" });
-    else if ("sil" in d.dataset) { l.splice(kart.dataset.k, 1); kaydet(); sorulariCiz(i); }
-  };
-}
-
-/* ---------- Tıklanan kelime ---------- */
-document.addEventListener("click", (e) => {
-  const w = e.target.closest?.(".w");
-  if (!w) return;
-  const kelime = w.textContent.toLowerCase(), kayit = D.kelimeler[kelime], kutu = $("#balon");
-  const baglam = w.closest(".textLayer").textContent.replace(/\s+/g, " ");
-  // Cümle: tıklanan sözcüğün metin katmanındaki konumundan
-  const r = document.createRange(); r.setStart(w.closest(".textLayer"), 0); r.setEndBefore(w);
-  const yer = r.toString().replace(/\s+/g, " ").length;
-  const bas = Math.max(...[".", "?", "!"].map((c) => baglam.lastIndexOf(c, yer))) + 1;
-  const bit = baglam.slice(yer).search(/[.?!]/);
-  const cumle = baglam.slice(bas, bit < 0 ? yer + 120 : yer + bit + 1).trim().slice(0, 300);
-  kutu.hidden = false;
-  kutu.innerHTML = `<strong>${esc(kelime)}</strong><p class="soluk">${esc(cumle)}</p>
-  <div class="satir"><input id="anlam" placeholder="Türkçe anlamı (isteğe bağlı)" value="${esc(kayit?.anlam)}"><button id="getir" title="Kelime MyMemory çeviri servisine gönderilir">Anlam öner</button></div>
-  <div class="satir"><button class="dugme ana" id="gonder">${kayit ? "Güncelle" : "Kelime modülüne gönder"}</button>
-  <a href="https://tureng.com/tr/turkce-ingilizce/${encodeURIComponent(kelime)}" target="_blank" rel="noopener">Tureng’de bak</a><button id="kapat">Kapat</button></div>`;
-  $("#kapat").onclick = () => (kutu.hidden = true);
-  $("#getir").onclick = async () => {
-    const alan = $("#anlam");
-    try {
-      const j = await (await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(kelime)}&langpair=en|tr`)).json();
-      if (j.responseStatus != 200) throw 0;
-      alan.value = j.responseData.translatedText;
-    } catch { alan.placeholder = "Alınamadı, Tureng’e bak"; }
-  };
-  $("#gonder").onclick = () => {
-    D.kelimeler[kelime] = { kutu: 0, ...kayit, anlam: $("#anlam").value.trim(), cumle, bolum: kayit?.bolum ?? D.bolumler[D.sayfa]?.ad ?? "" };
-    kaydet(); kutu.hidden = true;
-    document.querySelectorAll(".w").forEach((x) => { if (x.textContent.toLowerCase() === kelime) x.classList.add("kayitli"); });
-  };
-});
-
-/* ---------- Kelime modülü ---------- */
-function kelime() {
-  const l = Object.entries(D.kelimeler);
-  $("#ana").innerHTML = `<section class="kagit"><h1>Kelimeler</h1>
-  <div class="satir"><button class="dugme ana" id="calis" ${l.length ? "" : "disabled"}>Kartlarla çalış</button><input id="ara" placeholder="Ara" aria-label="Kelime ara"></div>
-  <div id="kart"></div>
-  ${l.length ? `<table><tbody>${l.map(([k, v]) => `<tr data-k="${esc(k)}"><td><b>${esc(k)}</b><div class="soluk">${esc(v.bolum)}</div></td><td><input value="${esc(v.anlam)}" placeholder="anlamı" aria-label="Anlam"><div class="soluk">${esc(v.cumle)}</div></td><td><button aria-label="Sil">✕</button></td></tr>`).join("")}</tbody></table>` : "<p>Henüz kelime yok. Kitapta bir kelimeye tıklayıp gönder.</p>"}</section>`;
-  $("#ara").oninput = (e) => document.querySelectorAll("tr[data-k]").forEach((t) => (t.hidden = !(t.dataset.k + t.querySelector("input").value).toLowerCase().includes(e.target.value.toLowerCase())));
-  const t = $("table");
-  if (t) {
-    t.onchange = (e) => { D.kelimeler[e.target.closest("tr").dataset.k].anlam = e.target.value; kaydet(); };
-    t.onclick = (e) => { if (e.target.tagName === "BUTTON") { delete D.kelimeler[e.target.closest("tr").dataset.k]; kaydet(); kelime(); } };
-  }
-  $("#calis").onclick = () => {
-    // Az bilinenler önce
-    const sira = Object.keys(D.kelimeler).sort((a, b) => D.kelimeler[a].kutu - D.kelimeler[b].kutu || Math.random() - .5).slice(0, 20);
-    const goster = (n) => {
-      const k = sira[n], v = D.kelimeler[k];
-      if (!v) return kelime();
-      $("#kart").innerHTML = `<div class="kart"><p class="soluk">${n + 1} / ${sira.length}</p><h2>${esc(k)}</h2><div id="arka" hidden><p><b>${esc(v.anlam || "(anlam girilmemiş)")}</b></p><p class="soluk">${esc(v.cumle)}</p></div>
-      <div class="satir" style="justify-content:center"><button id="cevir">Çevir</button><button id="bildim">Bildim</button><button id="bilmedim">Bilmedim</button></div></div>`;
-      const sonuc = (ok) => { v.kutu = ok ? Math.min(v.kutu + 1, 4) : 0; kaydet(); goster(n + 1); };
-      $("#cevir").onclick = () => ($("#arka").hidden = false);
-      $("#bildim").onclick = () => sonuc(true);
-      $("#bilmedim").onclick = () => sonuc(false);
-    };
-    goster(0);
-  };
-}
-
-/* ---------- Eksik analizi ---------- */
-function analiz() {
-  const hepsi = D.bolumler.flatMap((b) => (D.sorular[b.id] || []).filter((s) => s.durum).map((s) => ({ ...s, bolum: b.ad })));
-  const grup = (alan) => Object.entries(Object.groupBy ? Object.groupBy(hepsi, (s) => s[alan]) : hepsi.reduce((a, s) => ((a[s[alan]] ||= []).push(s), a), {}))
-    .map(([k, l]) => ({ k, n: l.length, d: l.filter((s) => s.durum === "dogru").length })).sort((a, b) => a.d / a.n - b.d / b.n);
-  const tablo = (l, ad) => `<table><tbody>${l.map((x) => { const y = Math.round((100 * x.d) / x.n); return `<tr><td>${esc(ad(x.k))}</td><td style="width:40%"><div class="cubuk"><i style="width:${y}%"></i></div></td><td>%${y} (${x.d}/${x.n})</td></tr>`; }).join("")}</tbody></table>`;
-  const beceri = grup("beceri"), zayif = beceri.filter((x) => x.n >= 3 && x.d / x.n < .7);
-  const zor = Object.values(D.kelimeler).filter((v) => !v.kutu).length;
-  $("#ana").innerHTML = `<section class="kagit"><h1>Eksik Analizi</h1>${hepsi.length ? `
-    <p>${hepsi.length} soru değerlendirildi, ${hepsi.filter((s) => s.durum === "dogru").length} doğru.</p>
-    <h2>Öncelikli eksikler</h2>${zayif.length ? `<ul>${zayif.map((x) => `<li><b>${BECERI[x.k][0]}</b>: ${BECERI[x.k][1]}</li>`).join("")}</ul>` : "<p>Belirgin bir eksik görünmüyor (bir beceride en az 3 soru ve %70 altı başarı gerekir).</p>"}
-    <h2>Becerilere göre</h2>${tablo(beceri, (k) => BECERI[k][0])}
-    <h2>Bölümlere göre</h2>${tablo(grup("bolum"), (k) => k)}
-    <h2>Yanlış yaptıkların</h2><ul>${hepsi.filter((s) => s.durum === "yanlis").map((s) => `<li>${esc(s.bolum)} · soru ${esc(s.no)} (s. ${s.sayfa})</li>`).join("") || "<li>Yok</li>"}</ul>` : "<p>Analiz için önce soruları cevaplayıp ✓ / ✗ ile işaretle.</p>"}
-    <h2>Kelime</h2><p>${zor} kelimeyi henüz öğrenmedin.</p></section>`;
-}
-
-/* ---------- Yedek ---------- */
-function yedek() {
-  $("#ana").innerHTML = `<section class="kagit"><h1>Yedek</h1><p>Kelimelerin ve cevapların bu tarayıcıda durur. Başka cihaza taşımak için yedek al. Yedekte PDF yoktur.</p>
-  <div class="satir"><button class="dugme ana" id="indir">Yedeği indir</button><label class="dugme">Yedekten yükle<input id="yukle" type="file" accept=".json" hidden></label></div></section>`;
-  $("#indir").onclick = () => {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(D)], { type: "application/json" }));
-    a.download = "ingilizce-yedek.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  };
-  $("#yukle").onchange = async (e) => {
-    try {
-      const y = JSON.parse(await e.target.files[0].text());
-      if (!y.kelimeler || !Array.isArray(y.bolumler) || !y.sorular) throw 0;
-      if (!confirm("Mevcut kayıtların üzerine yazılsın mı?")) return;
-      // Kutu ve sayfa sayılarını zorla sayıya çevir: yedek dosyasına güvenme
-      y.bolumler.forEach((b) => (b.bas = Math.max(1, +b.bas || 1)));
-      Object.values(y.kelimeler).forEach((v) => (v.kutu = +v.kutu || 0));
-      Object.values(y.sorular).flat().forEach((s) => { s.sayfa = +s.sayfa || 1; if (!BECERI[s.beceri]) s.beceri = "diger"; if (!["dogru", "yanlis"].includes(s.durum)) s.durum = ""; });
-      D = { ...bos(), ...y, sayfa: +y.sayfa || 0 }; kaydet(); alert("Yüklendi.");
-    } catch { alert("Geçerli bir yedek dosyası değil."); }
-  };
-}
-
-/* ---------- Sekmeler ---------- */
-const EKRAN = { oku, kelime, analiz, yedek };
-function ac(s) {
-  sekme = s; cizim++; $("#balon").hidden = true;
-  document.querySelectorAll("[data-sekme]").forEach((b) => b.setAttribute("aria-current", b.dataset.sekme === s ? "page" : "false"));
-  EKRAN[s]();
-}
-$("#sekmeler").onclick = (e) => { const b = e.target.closest("[data-sekme]"); if (b) ac(b.dataset.sekme); };
-$("#tema").onclick = () => {
-  const y = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = y;
-  try { localStorage.setItem("ing-tema", y); } catch {}
-};
-kaydet();
-try { const v = await idb("readonly", (s) => s.get("pdf")); if (v) pdf = await pdfAc(v); } catch (h) { console.error(h); }
-ac("oku");
+  bind();
+  openPassage(state.current);
+})();
