@@ -1,6 +1,7 @@
 /* Tek kullanıcılı giriş kapısı.
    Cloudflare'de iki "Secret" tanımlanmalı: KULLANICI ve SIFRE (depoya YAZMA).
-   Tanımlı değillerse site hiç açılmaz. */
+   Tanımlı değillerse site hiç açılmaz.
+   Kitap (book.js) depoda değil, KITAP adlı KV deposundadır; /yukle sayfasından yüklenir. */
 const COOKIE = "oturum";
 const DAYS = 30;
 const enc = new TextEncoder();
@@ -60,6 +61,27 @@ ${error ? `<p class="error" role="alert">${error}</p>` : ""}
   return new Response(html, { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
 }
 
+function uploadPage(message, status = 200) {
+  const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Kitabı yükle</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.6 system-ui,sans-serif;max-width:420px;margin:15vh auto;padding:0 20px}button{font:inherit;padding:8px 16px;margin-top:12px}</style></head><body>
+<h1>Kitabı yükle</h1><p>Bilgisayarındaki <b>book.js</b> dosyasını seç. Yalnızca senin girişinle açılır.</p>
+${message ? `<p role="alert"><b>${message}</b></p>` : ""}
+<form method="post" action="/yukle" enctype="multipart/form-data"><input type="file" name="kitap" accept=".js" required><br><button>Yükle</button></form></body></html>`;
+  return new Response(html, { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } });
+}
+
+async function upload(request, env) {
+  // Başka bir siteden gönderilen formu reddet
+  if (request.headers.get("Origin") !== new URL(request.url).origin) return uploadPage("İstek reddedildi.", 403);
+  const file = (await request.formData().catch(() => null))?.get("kitap");
+  if (!file?.text || file.size > 5e6) return uploadPage("Dosya seçilmedi ya da 5 MB'tan büyük.", 400);
+  const text = await file.text();
+  if (!text.includes("window.BOOK")) return uploadPage("Bu dosya book.js değil.", 400);
+  await env.KITAP.put("book.js", text);
+  return redirect("/");
+}
+
 export default {
   async fetch(request, env) {
     if (!env.KULLANICI || !env.SIFRE) return new Response("Giriş ayarlanmamış: KULLANICI ve SIFRE secret'larını ekle.", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } });
@@ -79,6 +101,13 @@ export default {
     }
     if (pathname === "/cikis") return redirect("/giris", cookie("", 0));
     if (!(await loggedIn(request, env))) return redirect("/giris");
+
+    if (pathname === "/yukle") return request.method === "POST" ? upload(request, env) : uploadPage("");
+    if (pathname === "/data/book.js") {
+      const book = await env.KITAP.get("book.js");
+      // Kitap henüz yüklenmediyse yükleme sayfasına gönder
+      return new Response(book ?? 'location.replace("/yukle");', { headers: { "Content-Type": "text/javascript; charset=utf-8", "Cache-Control": "private, no-cache" } });
+    }
 
     const response = await env.ASSETS.fetch(request);
     const copy = new Response(response.body, response);
