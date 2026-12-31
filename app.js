@@ -5,16 +5,6 @@
 
   const BOOK = [...(window.BOOK || [])].sort((a, b) => a.num - b.num);
   const KEY = "raw-book-v2";
-  const SKILLS = {
-    main: ["Ana fikir", "Paragrafların ilk ve son cümlesini başlıkla karşılaştır."],
-    detail: ["Detay bulma", "Sorudaki anahtar kelimeyi metinde tara ve çevresini dikkatle oku."],
-    vocab: ["Kelime bilgisi", "Bağlamdan tahmin et ve bilmediğin kelimeleri Kelimelerim modülüne ekle."],
-    reference: ["Gönderme (Refers to)", "Zamirden bir önceki cümlede tekil/çoğul uyumlu ismi kontrol et."],
-    inference: ["Çıkarım (Inference)", "Metinde doğrudan yazmayanı kanıt cümlesine dayanarak seç."],
-    tf: ["True / False", "always, never, only gibi kesinlik bildiren ifadelere dikkat et."],
-    order: ["Olay sıralaması", "Metindeki zaman bağlaçlarını ve olay akışını sırayla takip et."],
-  };
-
   const $ = (s, r = document) => r.querySelector(s);
   const esc = (s) =>
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -97,18 +87,31 @@
   }
 
   /* ================= Sorular (MCQ / Ordering / T-F / Open) ================= */
-  function isAnswered(p, secIdx, q) {
-    const a = state.answers[qKey(p, secIdx, q)];
-    if (!a) return false;
-    if (q.type === "open") return typeof a.ok === "boolean";
-    return !!a.checked && Number.isInteger(a.choice);
+  /* Cevap anahtarı: açık uçluda metin, diğerlerinde doğru şıkkın sırası */
+  const openKey = (q) => String(q.answer ?? q.answerText ?? "").trim();
+  const hasKey = (q) => (q.type === "open" ? openKey(q) !== "" : Number.isInteger(q.answer));
+
+  /* Büyük/küçük harf, noktalama ve baştaki a/an/the farkı sayılmaz */
+  const normalize = (s) =>
+    String(s ?? "")
+      .toLowerCase()
+      .replace(/[’‘']/g, "")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim()
+      .replace(/^(a|an|the) /, "");
+
+  /* Anahtarda "x / y" biçiminde seçenek varsa herhangi biri kabul edilir */
+  function openMatches(text, key) {
+    const mine = normalize(text);
+    return !!mine && [key, ...key.split(/\s+\/\s+/)].some((k) => normalize(k) === mine);
   }
 
-  function isCorrect(p, secIdx, q) {
+  /* null = henüz değerlendirilmedi */
+  function result(p, secIdx, q) {
     const a = state.answers[qKey(p, secIdx, q)];
-    if (!a) return false;
-    if (q.type === "open") return a.ok === true;
-    return Number.isInteger(q.answer) && a.choice === q.answer;
+    if (!a) return null;
+    if (q.type !== "open" && hasKey(q)) return a.checked && Number.isInteger(a.choice) ? a.choice === q.answer : null;
+    return typeof a.ok === "boolean" ? a.ok : null;
   }
 
   function renderQuestionCard(p, secIdx, q) {
@@ -133,9 +136,14 @@
         .join("")}</div>`;
     }
 
+    const res = result(p, secIdx, q);
+    const markButtons = `<button type="button" class="btn-secondary" data-mark="1" aria-pressed="${a.ok === true}">${a.ok === true ? "✓ " : ""}Doğru bildim</button>
+      <button type="button" class="btn-secondary" data-mark="0" aria-pressed="${a.ok === false}">${a.ok === false ? "✗ " : ""}Yanlış</button>`;
+    const resetButton = `<button type="button" class="btn-secondary" data-reset>Sıfırla</button>`;
+
     if (q.type === "mcq" || q.type === "tf") {
       const checked = !!a.checked;
-      const hasOfficialKey = Number.isInteger(q.answer);
+      const keyed = hasKey(q);
       bodyHTML += `<div class="options-list">${q.options
         .map((opt, k) => {
           const isChosen = a.choice === k;
@@ -143,8 +151,8 @@
             "opt-row",
             out.includes(k) && "out",
             isChosen && "chosen",
-            checked && hasOfficialKey && k === q.answer && "correct",
-            checked && hasOfficialKey && isChosen && k !== q.answer && "wrong",
+            checked && keyed && k === q.answer && "correct",
+            checked && keyed && isChosen && k !== q.answer && "wrong",
           ]
             .filter(Boolean)
             .join(" ");
@@ -158,38 +166,30 @@
         })
         .join("")}</div>`;
 
-      if (checked) {
-        if (hasOfficialKey) {
-          const ok = a.choice === q.answer;
-          bodyHTML += `<div class="feedback ${ok ? "ok" : "err"}">${
-            ok ? "✓ Doğru!" : `✗ Yanlış. Doğru cevap: <b>${esc(q.options[q.answer])}</b>`
-          }</div>`;
-        } else {
-          bodyHTML += `<div class="feedback info">Bu soru için kitapta otomatik şık anahtarı eşleşmedi; cevabını aşağıdan kendin işaretleyebilirsin.</div>`;
-        }
+      if (checked && keyed) {
+        bodyHTML += `<div class="feedback ${res ? "ok" : "err"}">${res ? "✓ Doğru!" : `✗ Yanlış. Doğru cevap: <b>${esc(q.options[q.answer])}</b>`}</div>`;
+      } else if (checked) {
+        bodyHTML += `<div class="feedback info">Bu sorunun cevap anahtarı yok; kendin işaretle.</div>`;
       }
-
       bodyHTML += `<div class="q-actions">
-        ${!checked ? `<button type="button" class="btn-primary" data-check ${Number.isInteger(a.choice) ? "" : "disabled"}>Kontrol Et</button>` : ""}
-        <button type="button" class="btn-secondary" data-reset>Sıfırla</button>
+        ${!checked ? `<button type="button" class="btn-primary" data-check ${Number.isInteger(a.choice) ? "" : "disabled"}>Cevabı Göster</button>` : ""}
+        ${checked && !keyed ? markButtons : ""}
+        ${resetButton}
       </div>`;
     } else {
-      // Açık uçlu / Boşluk doldurma sorusu
-      const ansText = q.answer || q.answerText || "";
-      bodyHTML += `<textarea class="open-input" rows="2" data-field="text" placeholder="Cevabını buraya yaz...">${esc(a.text)}</textarea>`;
+      // Açık uçlu / boşluk doldurma
+      bodyHTML += `<textarea class="open-input" rows="2" data-field="text" placeholder="Cevabını buraya yaz..." ${a.shown ? "readonly" : ""}>${esc(a.text)}</textarea>`;
       if (a.shown) {
-        bodyHTML += `<div class="feedback info"><b>Cevap Anahtarı:</b> ${esc(ansText || "Bu soru için kitapta cevap anahtarı bulunamadı.")}</div>
-          <div class="q-actions">
-            <button type="button" class="btn-secondary" data-mark="1" aria-pressed="${a.ok === true}">${a.ok === true ? "✓ " : ""}Doğru bildim</button>
-            <button type="button" class="btn-secondary" data-mark="0" aria-pressed="${a.ok === false}">${a.ok === false ? "✗ " : ""}Yanlış</button>
-            <button type="button" class="btn-secondary" data-reset>Sıfırla</button>
-          </div>`;
+        if (a.auto) bodyHTML += `<div class="feedback ok">✓ Doğru!</div>`;
+        bodyHTML += `<div class="feedback info"><b>Cevap Anahtarı:</b> ${esc(openKey(q) || "Bu soru için cevap anahtarı yok.")}
+          ${a.auto ? "" : "<br>Cevabın anahtarla birebir eşleşmedi ya da anahtar yok; kendin değerlendir."}</div>
+          <div class="q-actions">${a.auto ? "" : markButtons}${resetButton}</div>`;
       } else {
         bodyHTML += `<div class="q-actions"><button type="button" class="btn-primary" data-show>Cevabı Göster</button></div>`;
       }
     }
 
-    return `<article class="q-card" data-key="${esc(key)}" data-sec="${secIdx}" data-qid="${esc(q.id)}">
+    return `<article class="q-card ${res === true ? "is-correct" : res === false ? "is-wrong" : ""}" data-key="${esc(key)}" data-sec="${secIdx}" data-qid="${esc(q.id)}">
       <p class="q-stem"><span class="q-num">${esc(q.id)}.</span>${esc(q.q)}</p>
       ${bodyHTML}
       <details class="note-details" ${note ? "open" : ""}>
@@ -204,13 +204,16 @@
     const p = passage();
     let total = 0;
     let done = 0;
+    let right = 0;
     p.sections.forEach((sec, si) => {
       sec.items.forEach((q) => {
         total++;
-        if (isAnswered(p, si, q)) done++;
+        const res = result(p, si, q);
+        if (res !== null) done++;
+        if (res) right++;
       });
     });
-    $("#positionText").textContent = `${index + 1} / ${BOOK.length}${total ? ` · ${done}/${total} soru` : ""}`;
+    $("#positionText").textContent = `${index + 1} / ${BOOK.length}${total ? ` · ${done}/${total} soru · ${right} doğru` : ""}`;
   }
 
   function render() {
@@ -323,7 +326,7 @@
     };
   }
 
-  /* ================= Çekmece (İçindekiler / Kelimeler / Analiz) ================= */
+  /* ================= Çekmece (İçindekiler / Kelimeler) ================= */
   let opener = null;
   let tocFilter = "";
   let tocOnlyBookmarks = false;
@@ -354,6 +357,10 @@
       </button>`;
     });
     if (!count) html += `<p class="muted" style="margin-top:14px">Eşleşen metin bulunamadı.</p>`;
+    html += `<h3>Yedek & Taşıma</h3>
+      <p class="muted">Cevapların, kenar notların, yer imlerin ve kelimelerin bu tarayıcıda saklanır.</p>
+      <div class="filter-row"><button type="button" class="btn-secondary" data-export>Yedeği İndir (.json)</button></div>
+      <p class="muted" style="margin-top:10px">Yedekten yükle: <input type="file" accept=".json" data-import></p>`;
     return html;
   }
 
@@ -373,48 +380,6 @@
         </div>`
         )
         .join("");
-  }
-
-  function renderAnalysisDrawer() {
-    const stats = {};
-    for (const p of BOOK) {
-      p.sections.forEach((sec, si) => {
-        sec.items.forEach((q) => {
-          if (!isAnswered(p, si, q)) return;
-          const sk = SKILLS[q.skill] ? q.skill : "detail";
-          const st = (stats[sk] ||= { n: 0, ok: 0 });
-          st.n++;
-          if (isCorrect(p, si, q)) st.ok++;
-        });
-      });
-    }
-
-    const rows = Object.entries(stats).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n);
-    const statsHTML = rows.length
-      ? rows
-          .map(([k, s]) => {
-            const pct = Math.round((s.ok / s.n) * 100);
-            const weak = pct < 70;
-            return `<div class="list-item">
-              <div>
-                <strong>${esc(SKILLS[k][0])}</strong> ${weak ? '<span class="bad-txt">· tekrar çalış</span>' : '<span class="good-txt">· iyi</span>'}
-                <div class="muted">${esc(SKILLS[k][1])}</div>
-              </div>
-              <span class="toc-meta">${s.ok}/${s.n} (%${pct})</span>
-            </div>`;
-          })
-          .join("")
-      : `<p class="muted">Soruları çözdükçe konu ve soru türü bazlı eksik analizin burada görünecek.</p>`;
-
-    return (
-      statsHTML +
-      `<h3>Yedek & Taşıma</h3>
-      <p class="muted">Cevapların, kenar notların, yer imlerin ve kelimelerin tarayıcıda saklanır.</p>
-      <div class="filter-row">
-        <button type="button" class="btn-secondary" data-export>Yedeği İndir (.json)</button>
-      </div>
-      <p class="muted" style="margin-top:10px">Yedekten yükle: <input type="file" accept=".json" data-import></p>`
-    );
   }
 
   function showCard(list, n) {
@@ -450,15 +415,13 @@
     };
   }
 
-  const DRAWER_TITLES = { toc: "İçindekiler", words: "Kelimelerim", analysis: "Eksik Analizi" };
-  let activeDrawer = null;
+  const DRAWER_TITLES = { toc: "İçindekiler", words: "Kelimelerim" };
 
   function openDrawer(view) {
     closePopover();
-    activeDrawer = view;
     opener = document.activeElement;
     $("#drawerTitle").textContent = DRAWER_TITLES[view];
-    $("#drawerBody").innerHTML = { toc: renderTocDrawer, words: renderWordsDrawer, analysis: renderAnalysisDrawer }[view]();
+    $("#drawerBody").innerHTML = { toc: renderTocDrawer, words: renderWordsDrawer }[view]();
     $("#drawer").hidden = $("#shade").hidden = false;
     if (view === "toc") $("#tocSearch")?.focus();
     else $("#closeDrawerBtn").focus();
@@ -466,7 +429,6 @@
 
   function closeDrawer() {
     if ($("#drawer").hidden) return;
-    activeDrawer = null;
     $("#drawer").hidden = $("#shade").hidden = true;
     opener?.focus();
   }
@@ -551,6 +513,8 @@
         if (Number.isInteger(a.choice)) a.checked = true;
       } else if ("show" in btn.dataset) {
         a.shown = true;
+        const q = passage().sections[+card.dataset.sec].items.find((x) => x.id === card.dataset.qid);
+        if (q && openMatches(a.text, openKey(q))) a.ok = a.auto = true;
       } else if ("mark" in btn.dataset) {
         a.ok = btn.dataset.mark === "1";
       } else if ("reset" in btn.dataset) {

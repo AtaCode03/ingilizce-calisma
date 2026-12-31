@@ -557,7 +557,7 @@ button:disabled { opacity: 0.4; cursor: default; }
   text-align: center;
 }
 
-/* ---------- Çekmece (İçindekiler / Kelimeler / Analiz) ---------- */
+/* ---------- Çekmece (İçindekiler / Kelimeler) ---------- */
 .shade {
   position: fixed;
   inset: 0;
@@ -676,7 +676,6 @@ button:disabled { opacity: 0.4; cursor: default; }
 
 .muted { color: var(--on-surface-variant); font-size: 13px; }
 .good-txt { color: var(--good-fg); font-weight: 700; }
-.bad-txt { color: var(--error-fg); font-weight: 700; }
 
 /* ---------- Kelime Balonu ---------- */
 .popover {
@@ -722,3 +721,7 @@ button:disabled { opacity: 0.4; cursor: default; }
   .pager { gap: 8px; }
   .btn-primary, .btn-secondary { padding: 9px 12px; font-size: 13px; }
 }
+
+/* Değerlendirilen soru kartı */
+.q-card.is-correct { border-color: var(--good-fg); box-shadow: inset 3px 0 0 var(--good-fg); }
+.q-card.is-wrong { border-color: var(--error-fg); box-shadow: inset 3px 0 0 var(--error-fg); }
