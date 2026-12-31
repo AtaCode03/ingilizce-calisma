@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İngilizce Çalışma Defteri</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("ing-tema")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+</head>
+<body>
+<header class="ust">
+  <nav id="sekmeler" aria-label="Bölümler">
+    <button data-sekme="oku">Reader at Work</button>
+    <button data-sekme="kelime">Kelimeler <span id="adet"></span></button>
+    <button data-sekme="analiz">Eksik Analizi</button>
+    <button data-sekme="yedek">Yedek</button>
+  </nav>
+  <button id="tema" aria-label="Açık/koyu tema">◐</button>
+</header>
+<main id="ana"></main>
+<div id="balon" role="dialog" aria-label="Kelime" hidden></div>
+<div id="duyuru" aria-live="polite" hidden></div>
+<noscript>Bu sayfa JavaScript ile çalışır.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
