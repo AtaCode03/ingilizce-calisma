@@ -2,7 +2,7 @@
 
 Derleme gerektirmeyen okuma çalışma uygulaması (HTML/CSS/JS).
 
-- `data/passages.js`: parçalar, sorular, cevaplar, kelimeler (şema dosyanın başında)
+- `data/book.js`: sayfalar, sorular, cevaplar, dipnotlar (şema ve şablon dosyanın başında)
 - `app.js`: uygulama · `style.css`: görünüm · `index.html`: iskelet
 
 Depodaki örnek parçalar bu proje için yazılmıştır. Depo herkese açık olduğundan

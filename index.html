@@ -6,46 +6,60 @@
 <title>Reader at Work</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
-<!-- Tema, sayfa çizilmeden uygulanır (beyaz parlama olmasın) -->
+<link rel="stylesheet" href="style.css?v=3">
 <script>
   try {
-    var t = localStorage.getItem("raw-theme");
-    document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = localStorage.getItem("raw-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
   } catch (e) {}
 </script>
 </head>
 <body>
-<header class="topbar">
+<header class="bar">
+  <button type="button" class="plain" data-drawer="toc">☰ İçindekiler</button>
   <span class="brand">Reader at Work</span>
-  <label class="sr" for="picker">Parça seç</label>
-  <select id="picker"></select>
-  <span class="progress-label" id="progressLabel"></span>
-  <button type="button" class="link" id="theme">Tema</button>
-  <div class="progress" id="progress" role="progressbar" aria-label="Parça ilerlemesi" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+  <span class="right">
+    <button type="button" class="plain" data-drawer="words">Kelimelerim</button>
+    <button type="button" class="plain" data-drawer="analysis">Analiz</button>
+    <button type="button" class="plain" id="theme" aria-label="Açık veya koyu tema">◐</button>
+  </span>
 </header>
 
-<!-- Sekmeler: masaüstünde sağ panelin, mobilde tüm ekranın sekmeleri -->
-<nav class="tabs" id="tabs" aria-label="Görünüm">
-  <button type="button" data-tab="text">Metin</button>
-  <button type="button" data-tab="questions">Sorular</button>
-  <button type="button" data-tab="words">Kelimeler</button>
-  <button type="button" data-tab="analysis">Analiz</button>
+<!-- Yalnızca dar ekranda görünür -->
+<nav class="tabs" id="tabs">
+  <button type="button" data-tab="text">Metin Sayfası</button>
+  <button type="button" data-tab="quiz">Soru Sayfası</button>
 </nav>
 
-<main class="split" id="split">
-  <article class="reading" id="reading" lang="en"></article>
-  <section class="side" id="side">
-    <div id="questions" class="view"></div>
-    <div id="words" class="view"></div>
-    <div id="analysis" class="view"></div>
+<main class="book" id="book" data-tab="text">
+  <!-- Sol sayfa: başlık ve dipnotlar sabit, yalnızca gövde kayabilir -->
+  <section class="page left" lang="en">
+    <header class="page-head" id="leftHead"></header>
+    <div class="page-body" id="text"></div>
+    <footer class="page-foot"><ol class="footnotes" id="footnotes"></ol><div class="folio" id="leftFolio"></div></footer>
+  </section>
+  <!-- Sağ sayfa -->
+  <section class="page right">
+    <header class="page-head" id="rightHead"></header>
+    <div class="page-body" id="quiz"></div>
+    <footer class="page-foot"><div class="folio" id="rightFolio"></div></footer>
   </section>
 </main>
 
-<div class="popover" id="popover" role="dialog" aria-label="Kelime bilgisi" hidden></div>
+<nav class="turner">
+  <button type="button" class="plain" id="prev">← Önceki Sayfa</button>
+  <span id="position"></span>
+  <button type="button" class="plain" id="next">Sonraki Sayfa →</button>
+</nav>
+
+<div class="shade" id="shade" hidden></div>
+<aside class="drawer" id="drawer" aria-labelledby="drawerTitle" hidden>
+  <div class="drawer-head"><h2 id="drawerTitle"></h2><button type="button" class="plain" id="close" aria-label="Kapat">✕</button></div>
+  <div id="drawerBody"></div>
+</aside>
+<div class="popover" id="popover" role="dialog" aria-label="Kelime" hidden></div>
 <noscript>Bu sayfa JavaScript ile çalışır.</noscript>
 
-<script src="data/passages.js"></script>
-<script src="app.js"></script>
+<script src="data/book.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
