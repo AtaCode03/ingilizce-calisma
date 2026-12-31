@@ -13,7 +13,7 @@ from pathlib import Path
 import fitz
 
 DEFAULT_PDF = r"C:\Users\ataka\Desktop\www.ingilizcecin.com-reader-at-work-1-12377.pdf"
-OUT_JS = Path(__file__).resolve().parent.parent / "data" / "book.js"
+OUT_JS = Path(__file__).resolve().parent.parent / "public" / "data" / "book.js"
 
 
 def norm_title(s: str) -> str:
