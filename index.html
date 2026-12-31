@@ -3,26 +3,88 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>İngilizce Çalışma Defteri</title>
+<title>Reader at Work — Çalışma Uygulaması</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
-<script>try{if(localStorage.getItem("ing-tema")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;0,700;1,400&family=Lato:ital,wght@0,400;0,700;1,400&family=Spline+Sans+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css?v=4">
+<script>
+  try {
+    document.documentElement.dataset.theme =
+      localStorage.getItem("raw-theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  } catch (e) {}
+</script>
 </head>
 <body>
-<header class="ust">
-  <nav id="sekmeler" aria-label="Bölümler">
-    <button data-sekme="oku">Reader at Work</button>
-    <button data-sekme="kelime">Kelimeler <span id="adet"></span></button>
-    <button data-sekme="analiz">Eksik Analizi</button>
-    <button data-sekme="yedek">Yedek</button>
-  </nav>
-  <button id="tema" aria-label="Açık/koyu tema">◐</button>
-</header>
-<main id="ana"></main>
-<div id="balon" role="dialog" aria-label="Kelime" hidden></div>
-<div id="duyuru" aria-live="polite" hidden></div>
-<noscript>Bu sayfa JavaScript ile çalışır.</noscript>
-<script type="module" src="app.js"></script>
+  <div class="app-shell">
+    <!-- Minimal Editoryal Üst Çubuk (Stitch Alaska Reader tabanlı) -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="icon-pill" data-drawer="toc" aria-label="İçindekiler">
+          <span class="ico" aria-hidden="true">☰</span>
+          <span class="hide-xs">İçindekiler</span>
+        </button>
+        <span class="folio-badge" id="folioBadge" title="Kitap sayfa numarası">p. —</span>
+      </div>
+
+      <div class="topbar-right">
+        <a href="#questions-section" class="jump-pill" id="jumpQuestions">
+          <span class="ico" aria-hidden="true">◫</span>
+          <span>Sorular</span>
+        </a>
+        <button type="button" class="circle-btn" id="bookmarkBtn" aria-label="Yer imi ekle" aria-pressed="false" title="Yer imi">☆</button>
+        <button type="button" class="icon-pill" data-drawer="words">
+          <span>Kelimeler</span>
+          <span class="count-pill" id="wordCount" hidden>0</span>
+        </button>
+        <button type="button" class="icon-pill" data-drawer="analysis">Analiz</button>
+        <button type="button" class="circle-btn" id="themeBtn" aria-label="Açık veya koyu tema" title="Tema değiştir">◐</button>
+      </div>
+    </header>
+
+    <!-- Tek Sütunlu Editoryal Okuma & Soru Akışı -->
+    <main class="reader-main" id="readerMain">
+      <!-- 1. METİN BAŞLIĞI -->
+      <section class="passage-header" aria-labelledby="articleTitle">
+        <div class="eyebrow" id="passageEyebrow">TEXT —</div>
+        <h1 class="article-title" id="articleTitle">Yükleniyor…</h1>
+      </section>
+
+      <!-- 2. PARAGRAFLAR -->
+      <section class="passage-body" id="passageBody" lang="en" aria-label="Okuma Metni"></section>
+
+      <!-- Dipnotlar (varsa) -->
+      <ol class="footnotes" id="footnotes" hidden></ol>
+
+      <!-- 3. SORULAR -->
+      <section class="questions-wrap" id="questions-section" aria-label="Sorular"></section>
+
+      <!-- Alt Sayfa Gezinme Çubuğu -->
+      <nav class="pager" aria-label="Metin gezintisi">
+        <button type="button" class="btn-secondary" id="prevBtn">← Önceki Metin</button>
+        <span class="pager-pos" id="positionText"></span>
+        <button type="button" class="btn-primary" id="nextBtn">Sonraki Metin →</button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- Yan Çekmece (İçindekiler / Kelimelerim / Analiz & Yedek) -->
+  <div class="shade" id="shade" hidden></div>
+  <aside class="drawer" id="drawer" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="drawerTitle"></h2>
+      <button type="button" class="circle-btn" id="closeDrawerBtn" aria-label="Kapat">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Tıklanabilir Kelime Balonu -->
+  <div class="popover" id="popover" role="dialog" aria-label="Kelime" hidden></div>
+
+  <noscript>Bu sayfa JavaScript ile çalışır.</noscript>
+
+  <script src="data/book.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
