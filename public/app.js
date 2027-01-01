@@ -111,6 +111,7 @@
     const a = state.answers[qKey(p, secIdx, q)];
     if (!a) return null;
     if (q.type !== "open" && hasKey(q)) return a.checked && Number.isInteger(a.choice) ? a.choice === q.answer : null;
+    if (q.type === "open" && hasKey(q)) return a.shown ? openMatches(a.text, openKey(q)) : null;
     return typeof a.ok === "boolean" ? a.ok : null;
   }
 
@@ -180,12 +181,14 @@
       // Açık uçlu / boşluk doldurma
       bodyHTML += `<textarea class="open-input" rows="2" data-field="text" placeholder="Cevabını buraya yaz..." ${a.shown ? "readonly" : ""}>${esc(a.text)}</textarea>`;
       if (a.shown) {
-        if (a.auto) bodyHTML += `<div class="feedback ok">✓ Doğru!</div>`;
-        bodyHTML += `<div class="feedback info"><b>Cevap Anahtarı:</b> ${esc(openKey(q) || "Bu soru için cevap anahtarı yok.")}
-          ${a.auto ? "" : "<br>Cevabın anahtarla birebir eşleşmedi ya da anahtar yok; kendin değerlendir."}</div>
-          <div class="q-actions">${a.auto ? "" : markButtons}${resetButton}</div>`;
+        if (hasKey(q)) {
+          bodyHTML += `<div class="feedback ${res ? "ok" : "err"}">${res ? "✓ Doğru!" : "✗ Yanlış."} <b>Cevap Anahtarı:</b> ${esc(openKey(q))}</div>`;
+        } else {
+          bodyHTML += `<div class="feedback info">Bu soru için cevap anahtarı yok. Kendin değerlendir.</div>`;
+        }
+        bodyHTML += `<div class="q-actions">${hasKey(q) ? "" : markButtons}${resetButton}</div>`;
       } else {
-        bodyHTML += `<div class="q-actions"><button type="button" class="btn-primary" data-show>Cevabı Göster</button></div>`;
+        bodyHTML += `<div class="q-actions"><button type="button" class="btn-primary" data-show ${String(a.text || "").trim() ? "" : "disabled"}>Cevabı Göster</button></div>`;
       }
     }
 
@@ -214,6 +217,10 @@
       });
     });
     $("#positionText").textContent = `${index + 1} / ${BOOK.length}${total ? ` · ${done}/${total} soru · ${right} doğru` : ""}`;
+    $("#questionProgress").max = total || 1;
+    $("#questionProgress").value = done;
+    $("#progressText").textContent = `${done}/${total} tamamlandı · ${right} doğru`;
+    $("#progressSummary").hidden = !total;
   }
 
   function render() {
@@ -513,8 +520,6 @@
         if (Number.isInteger(a.choice)) a.checked = true;
       } else if ("show" in btn.dataset) {
         a.shown = true;
-        const q = passage().sections[+card.dataset.sec].items.find((x) => x.id === card.dataset.qid);
-        if (q && openMatches(a.text, openKey(q))) a.ok = a.auto = true;
       } else if ("mark" in btn.dataset) {
         a.ok = btn.dataset.mark === "1";
       } else if ("reset" in btn.dataset) {
@@ -561,6 +566,8 @@
         state.notes[key] = e.target.value;
       } else if (e.target.dataset.field === "text") {
         (state.answers[key] ||= {}).text = e.target.value;
+        const show = card.querySelector("[data-show]");
+        if (show) show.disabled = !e.target.value.trim();
       }
       save();
     });

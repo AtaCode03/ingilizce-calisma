@@ -1,3 +1,27 @@
+.progress-summary {
+  margin: 2rem 0 1rem;
+  padding: 1rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-md);
+  background: var(--surface-lowest);
+}
+.progress-summary[hidden] { display: none; }
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  color: var(--on-surface);
+  font-size: .9rem;
+}
+.progress-summary progress {
+  display: block;
+  width: 100%;
+  height: .65rem;
+  margin-top: .7rem;
+  accent-color: #27834a;
+}
+
 /* =====================================================================
    Alaska Reader (Google Stitch DESIGN.md) uyarlaması
    Tek sütunlu editoryal akış: Başlık -> Paragraflar -> Sorular

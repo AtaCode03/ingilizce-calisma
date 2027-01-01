@@ -1,4 +1,3 @@
 *.pdf
 .dev.vars
 .wrangler/
-public/data/book.js

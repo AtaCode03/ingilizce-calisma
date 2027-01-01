@@ -6,8 +6,7 @@
 <title>Reader at Work — Çalışma Uygulaması</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;0,700;1,400&family=Lato:ital,wght@0,400;0,700;1,400&family=Spline+Sans+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>
   try {
     document.documentElement.dataset.theme =
@@ -57,6 +56,10 @@
       <ol class="footnotes" id="footnotes" hidden></ol>
 
       <!-- 3. SORULAR -->
+      <section class="progress-summary" id="progressSummary" aria-label="Soru ilerlemesi" hidden>
+        <div class="progress-heading"><strong>Soru ilerlemesi</strong><span id="progressText" aria-live="polite"></span></div>
+        <progress id="questionProgress" max="1" value="0" aria-label="Tamamlanan sorular"></progress>
+      </section>
       <section class="questions-wrap" id="questions-section" aria-label="Sorular"></section>
 
       <!-- Alt Sayfa Gezinme Çubuğu -->
@@ -83,7 +86,7 @@
 
   <noscript>Bu sayfa JavaScript ile çalışır.</noscript>
 
-  <script src="data/book.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="data/book.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

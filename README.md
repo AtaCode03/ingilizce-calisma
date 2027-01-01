@@ -1,16 +1,17 @@
 # Reader at Work — Çalışma Uygulaması
 
-Derleme gerektirmeyen, tek sütunlu editoryal okuma ve soru-cevap çalışma uygulaması (HTML / CSS / JS).
-Tasarım: Google Stitch **Modern Soru-Cevap Arayüzü** (`Alaska Reader` / *One Woman's Race Across Alaska* ekranı) baz alınarak uyarlanmıştır.
+Derleme ve sunucu gerektirmeyen İngilizce okuma ve soru-cevap uygulaması.
 
-## Dosya Yapısı
+## Kullanım
 
-- `public/`: site (`index.html`, `style.css`, `app.js`, `font/`). `data/book.js` depoda **yoktur**.
-- `src/worker.js`, `wrangler.jsonc`: tek kullanıcılı giriş (Cloudflare Worker)
-- `scripts/parse_book.py`: PDF'ten `public/data/book.js` üretir
+`public/index.html` dosyasını tarayıcıda açın. Kitap verisi `public/data/book.js` içinden otomatik yüklenir.
 
-## Yayın (Cloudflare)
+Cevap anahtarı bulunan sorular, **Cevabı Göster** düğmesiyle otomatik değerlendirilir. Doğru cevaplar yeşil, yanlış cevaplar kırmızı gösterilir. İlerleme ve doğru sayacı güncellenir. Anahtarı bulunmayan sorular elle değerlendirilebilir.
 
-Kitap depoya eklenmez; girişten sonra `/yukle` sayfasından yüklenir. GitHub Pages kapalı kalmalı. Worker ayarlarında `KULLANICI` ve `SIFRE`
-adlı iki Secret tanımlanır. Çıkış için site adresinin sonuna `/cikis` yazılır.
-Bilgisayarda hostingsiz kullanım: `book.js` dosyasını `public/data/` içine koyup `public/index.html` dosyasına çift tıkla.
+Cevaplar, notlar, kelimeler ve yer imleri tarayıcıda yerel olarak saklanır.
+
+## Kitap verisi
+
+PDF ayrıştırmasından 189 metin ve 1662 soru elde edildi. 1101 soruya cevap anahtarı eşleştirildi. Bazı metinler ve cevap anahtarları eksik olabilir. Kaynak PDF depoya eklenmedi.
+
+`scripts/parse_book.py` PyMuPDF ile PDF ayrıştırmak için kullanılabilir.
