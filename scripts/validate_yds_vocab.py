@@ -8,7 +8,10 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "scripts/yds_vocab_content"
 SOURCE = ROOT / "public/data/yds_vocab.js"
 POS = {"fiil", "isim", "sıfat", "zarf", "edat", "bağlaç", "zamir"}
-BAD = re.compile(r"[*\x60_�\x00-\x1f\x7f-\x9f]|Ã|Ä[±Ÿ]|Å[Ÿž]|â€|\]\(|~~|^#{1,6} |<\w+>")
+BAD = re.compile(
+    r"[*\x60_�\x00-\x1f\x7f-\x9f]|Ã|Ä[±Ÿž°]|Å[Ÿž]|â€|\]\(|~~|<\w+>"
+    r"|^\s*(?:#{1,6}|[-+>]|\d+\.)\s"
+)
 
 
 class ObjectPairs(list):
@@ -21,6 +24,17 @@ def normalize(value):
 
 def base(value):
     return normalize(re.sub(r"\([^)]*\)", "", value))
+
+
+def variants(value):
+    # Dictionary entries such as "focus on / upon" share the first words.
+    first, *others = (part.strip() for part in base(value).split("/"))
+    forms = {first}
+    for part in others:
+        if part:
+            prefix = first.rpartition(" ")[0] if " " not in part else ""
+            forms.add(f"{prefix} {part}".strip())
+    return forms - {""}
 
 
 def valid_text(value):
@@ -41,7 +55,7 @@ def check(card, word):
         yield "missing or invalid pos"
 
     example = card.get("ex")
-    forms = {part.strip() for part in base(word["en"]).split("/") if part.strip()}
+    forms = variants(word["en"])
     if valid_text(example):
         pattern = "|".join(map(re.escape, forms))
         if len(re.findall(rf"(?<!\w)(?:{pattern})(?!\w)", example, re.I)) != 1:
@@ -62,7 +76,10 @@ def check(card, word):
         yield "expected three distractors"
         return
     blocked = forms | {normalize(word["en"])}
-    for term in re.split(r"[,;/]", word.get("syn", "")):
+    synonyms = word.get("syn", "")
+    for term in re.split(r"[,;]", synonyms):
+        blocked.update(variants(term))
+    for term in re.split(r"[,;/]", synonyms):
         blocked.update((normalize(term), base(term)))
     values = set(map(normalize, choices))
     if len(values) != 3:
