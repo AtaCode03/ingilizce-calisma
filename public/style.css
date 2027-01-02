@@ -320,7 +320,6 @@ td:first-child { font-weight: 700; }
 .mistakes .is-no { color: var(--bad); }
 .mistakes .is-ok { color: var(--good); }
 .mistakes .tag { font-weight: 450; }
-.plain { display: grid; gap: 10px; font-size: 20px; }
 
 /* Reading */
 .read { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); }

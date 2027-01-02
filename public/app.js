@@ -468,14 +468,13 @@
     return (t.table?.rows || []).slice(0, 4).map((r) => ({ front: r[0], back: r.slice(1).map((c, i) => (c ? `<span><b>${esc(h[i + 1] || "")}:</b> ${esc(c)}</span>` : "")).join("") }));
   }
   function topicSteps(t) {
-    const steps = t.logic.map((p, i) => ({ task: i ? "Püf noktası" : t.title, html: `<div class="prose">${sentences(p)}</div>${i ? "" : `<a class="toggle" href="https://www.youtube.com/watch?v=${encodeURIComponent(t.videoId)}" target="_blank" rel="noopener">${icon.play}Kaynak videoyu izle</a>`}`, next: "Anladım, devam et" }));
+    const steps = t.logic.map((p, i) => ({ task: i ? "Püf noktası" : t.title, html: `<div class="prose">${sentences(p)}</div>${i ? "" : `<a class="toggle" href="https://www.youtube.com/watch?v=${encodeURIComponent(t.videoId)}" target="_blank" rel="noopener">${icon.play}Kaynak videoyu izle</a>${t.mergedTips?.length ? `<p class="gloss">Bu konuya eklenen ipuçları: ${esc(t.mergedTips.join(", "))}</p>` : ""}`}`, next: "Anladım, devam et" }));
     if (t.table) {
       steps.push({ task: "Karta dokun, arkasını gör.", cards: true, html: `<div class="flips">${flipCards(t).map((c) => `<button type="button" class="flip" aria-pressed="false"><span class="flip-front">${esc(c.front)}</span><span class="flip-back" hidden>${c.back}</span></button>`).join("")}</div>`, next: "Hepsini bir arada gör" });
       steps.push({ task: "Hepsi bir arada", html: `<div class="table-box"><table><thead><tr>${t.table.headers.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.table.rows.map((r) => `<tr>${r.map((c, i) => `<td data-h="${esc(t.table.headers[i] || "")}">${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`, next: "Örneklere geç" });
     }
     if (t.examples?.length) steps.push({ task: "Örnekleri oku. Bilmediğin kelimeye dokun.", html: `<ul class="examples">${t.examples.map((x) => `<li><p class="ex-en" lang="en">${words(x.en)}</p><p>${esc(x.tr)}</p><small>${esc(x.why)}</small></li>`).join("")}</ul>`, next: "Sık yapılan yanlışlara geç" });
     if (t.mistakes?.length) steps.push({ task: "Bu yanlışları yapma.", html: `<ul class="mistakes">${t.mistakes.map((m) => `<li><p class="is-no">${icon.x}<span><span class="tag">Yanlış:</span> ${esc(m.wrong)}</span></p><p class="is-ok">${icon.check}<span><span class="tag">Doğru:</span> ${esc(m.right)}</span></p><small>${esc(m.why)}</small></li>`).join("")}</ul>`, next: "Sorulara geç" });
-    if (t.mergedTips?.length) steps.splice(steps.length - 1, 0, { task: "Bu konunun kısa videoları da var.", html: `<ul class="plain">${t.mergedTips.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`, next: "Sık yapılan yanlışlara geç" });
     t.questions.forEach((q, i) => steps.push({ task: `Soru ${i + 1} / ${t.questions.length}`, q, i }));
     return steps;
   }
