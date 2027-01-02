@@ -1,17 +1,25 @@
-# Reader at Work — Çalışma Uygulaması
+# İngilizce Çalışma
 
-Derleme ve sunucu gerektirmeyen İngilizce okuma ve soru-cevap uygulaması.
+YDS'ye hazırlananlar için adım adım İngilizce çalışma uygulaması. Kurulum ve üyelik istemez, tarayıcıda çalışır.
 
-## Kullanım
+Bölümler: günlük kelime dersi, YDS Kelimeleri (3.488 kelime), 1.500 temel kelime, phrasal verbs, 102 konu anlatımı, 186 okuma metni ve 8 gerçek YDS sınavı.
 
-`public/index.html` dosyasını tarayıcıda açın. Kitap verisi `public/data/book.js` içinden otomatik yüklenir.
+İlerleme yalnız kullanılan tarayıcıda saklanır. Ayarlar sayfasından yedek indirip başka cihaza yükleyebilirsiniz. Kelime çevirisi için internet gerekir.
 
-Cevap anahtarı bulunan sorular, **Cevabı Göster** düğmesiyle otomatik değerlendirilir. Doğru cevaplar yeşil, yanlış cevaplar kırmızı gösterilir. İlerleme ve doğru sayacı güncellenir. Anahtarı bulunmayan sorular elle değerlendirilebilir.
+## Çalıştırma
 
-Cevaplar, notlar, kelimeler ve yer imleri tarayıcıda yerel olarak saklanır.
+```
+python -m http.server 4174 --bind 127.0.0.1 --directory public
+```
 
-## Kitap verisi
+Sonra http://127.0.0.1:4174 adresini açın. Derleme adımı ve bağımlılık yoktur.
 
-PDF ayrıştırmasından 189 metin ve 1662 soru elde edildi. 1101 soruya cevap anahtarı eşleştirildi. Bazı metinler ve cevap anahtarları eksik olabilir. Kaynak PDF depoya eklenmedi.
+## Yayın
 
-`scripts/parse_book.py` PyMuPDF ile PDF ayrıştırmak için kullanılabilir.
+`main` dalına giden her değişiklik GitHub Pages'e yayımlanır. Bunun için depoda Settings > Pages > Source: GitHub Actions seçili olmalıdır.
+
+## Geliştirme
+
+Tasarım kuralları `DESIGN.md`, teknik kurallar `.agents/rules/` içindedir. Veri dosyaları `scripts/` altındaki ayrıştırıcılarla üretilir; kaynak PDF'ler depoda yoktur. Kelime kartlarının elle yazılan bölümü `scripts/yds_vocab_content/` klasöründedir ve `python scripts/validate_yds_vocab.py` ile denetlenir.
+
+Okuma metinlerinin bazı sorularında cevap anahtarı yoktur; bunları kullanıcı kendisi değerlendirir.

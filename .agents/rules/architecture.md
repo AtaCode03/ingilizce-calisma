@@ -1,4 +1,4 @@
-﻿---
+---
 trigger: always_on
 description: Proje mimarisi, klasör yapısı, yerel geliştirme sınırları ve mimari değişikliklerde yanıt öncesi zorunlu kontrol kuralı.
 ---
@@ -24,21 +24,31 @@ Projede yeni bir klasör veya modül oluşturduğunda, dosya yerleşimini deği�
 │   └── progress.md             # Kısa durum/ilerleme günlüğü (always_on)
 ├── .github/workflows/
 │   └── pages.yml               # GitHub Pages statik dağıtım iş akışı (`path: public`)
+├── DESIGN.md                   # Tasarım ve anlaşılırlık kuralları
 ├── public/                     # Derleme gerektirmeyen statik web uygulaması
 │   ├── .nojekyll               # GitHub Pages Jekyll devre dışı bırakma dosyası
-│   ├── index.html              # Ana kabuk ve ?v=N önbellek sürümlemeli script/css yükleyici
-│   ├── style.css               # Google Stitch Alaska Reader token + Anti-Card editoryal tuval
-│   ├── app.js                  # 6 modlu uygulama mantığı (Genel Bakış / Okuma / Konu Anlatımı / Phrasal Verbs / Kelimeler / YDS Denemeleri)
-│   ├── data/
-│   │   ├── book.js             # window.BOOK — Reader at Work okuma parçaları ve soruları
-│   │   ├── grammar.js          # window.GRAMMAR — 102 sıralı konu anlatımı (408 soru)
-│   │   ├── phrasal_verbs.js    # window.PHRASAL_VERBS — ayrı üst başlık (224 fiil, 12 soru)
-│   │   ├── vocab.js            # window.VOCAB — 100 ünite × 15 kelime = 1.500 kelime
-│   │   └── yds.js              # window.YDS — 8 gerçek ÖSYM sınavı (8×80 = 640 soru, 56 parça)
-│   └── font/                   # Yerel inter / lora .woff2 yedek yazı tipleri
+│   ├── index.html              # Boş kabuk ve ?v=N sürümlü css/js
+│   ├── style.css               # Renk değişkenleri ve bütün bileşenler
+│   ├── core.js                 # Veri yükleme, kayıt, ekran geçişi, kart, boşluk, çeviri balonu (window.App)
+│   ├── lesson.js               # Kelime kitapları, ders adımları, aralıklı tekrar
+│   ├── map.js                  # Kelime ağı, ana ekran yolu, ünite hattı
+│   ├── app.js                  # Ekranlar: Bugün, kelimeler, phrasal, konu, okuma, deneme, liste, ayarlar
+│   ├── data/                   # Yalnız ilgili ekran açılınca yüklenir (core.js içindeki DATA, ?v=N orada)
+│   │   ├── book.js             # window.BOOK: okuma parçaları ve soruları
+│   │   ├── grammar.js          # window.GRAMMAR: 102 konu (408 soru)
+│   │   ├── phrasal_verbs.js    # window.PHRASAL_VERBS: 224 fiil, 12 soru
+│   │   ├── vocab.js            # window.VOCAB: 100 ünite, 1.500 kelime
+│   │   ├── yds.js              # window.YDS: 8 gerçek sınav, 640 soru
+│   │   └── yds_vocab.js        # window.YDS_VOCAB: 233 ünite, 3.488 kelime (üretilir, elle düzenlenmez)
+│   ├── fonts/                  # Geologica woff2 ve lisansı
+│   └── font/                   # Eski inter / lora dosyaları, artık kullanılmıyor
 ├── scripts/
 │   ├── parse_book.py           # PyMuPDF (fitz) tabanlı OCR Reader at Work PDF ayrıştırıcısı
 │   ├── parse_vocab.py          # PyMuPDF (fitz) tabanlı 1.500 kelime PDF ayrıştırıcısı
+│   ├── parse_yds_vocab.py      # sozluk.pdf -> yds_vocab.js (Poppler pdftohtml, yalnız standart kütüphane)
+│   ├── validate_yds_vocab.py   # Kart içeriğinin denetimi
+│   ├── yds_vocab_ids.json      # Kalıcı kelime kimlikleri; silinirse kullanıcıların ilerlemesi kayar
+│   ├── yds_vocab_content/      # Elle yazılmış kart içeriği (kimliğe göre)
 │   ├── parse_yds_pdfs.py       # ÖSYM YDS PDF ayrıştırıcısı (metin katmanlı PDF'ler + yds_extracted JSON birleştirme)
 │   └── yds_extracted/          # Görsel (taranmış) 2022–2023 YDS PDF'lerinin doğrulanmış JSON aktarımı (cevaplar PDF metninden)
 ├── .gitignore                  # *.pdf, .dev.vars, .wrangler/
@@ -48,8 +58,8 @@ Projede yeni bir klasör veya modül oluşturduğunda, dosya yerleşimini deği�
 ## 3. Temel Mimari İlkeler
 
 - **Sıfır derleme (no-build) ve CORS güvenli veri:** Harici bundler, paket yöneticisi veya framework ekleme. GitHub Pages ve yerel sunucuda sorun çıkmaması için tüm veriler `<script>` ile yüklenen `window.*` nesnelerinde tutulur.
-- **Kalıcı kayıt (`localStorage`):** Kullanıcı ilerlemesi, cevaplar, kenar notları, yer imleri ve kelimeler `raw-book-v2` anahtarında saklanır; geriye dönük taşıma uyumluluğu korunur.
-- **Önbellek sürümleme:** `public/style.css`, `public/app.js` veya `public/data/*.js` değiştirildiğinde `public/index.html` içindeki ilgili `?v=N` parametresi artırılır.
+- **Kalıcı kayıt (`localStorage`):** Her şey `raw-book-v2` anahtarında durur; eski alanların anlamı değişmez. `v: 3` ile eklenenler: `vocabSrs` (`{kimlik: [kutu 1-5, günü]}`), `lesson` (yarım ders), `doneDay`, `steps` (konu ve metinde kalınan adım), `seen`, `mapWord`. Dışarıdan gelen kayıt her zaman `cleanState` içinden geçer.
+- **Önbellek sürümleme:** css/js değişince `index.html` içindeki, veri dosyası değişince `core.js` içindeki `DATA` satırındaki `?v=N` artırılır.
 - **Yerel önizleme:** Uygulama düz statik sunucuyla `http://127.0.0.1:4174/` adresinde sunulur (`python -m http.server 4174 --bind 127.0.0.1 --directory public`).
 - **Yayınlama (GitHub Pages):** Giriş/mail sistemi ve Cloudflare bağımlılığı kaldırılmıştır. Yayın `.github/workflows/pages.yml` ile `public/` klasöründen doğrudan GitHub Pages'e yapılır.
 - **GitHub sınırı:** Kullanıcı açıkça istemedikçe `AtaCode03/ingilizce-calisma` deposuna push yapılmaz veya görünürlüğü (`private`/`public`) değiştirilmez.

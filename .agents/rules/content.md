@@ -1,4 +1,4 @@
-﻿---
+---
 trigger: model_decision
 description: Konu Anlatımı, Phrasal Verbs veya Reader at Work veri dosyalarını (public/data/*.js) ve PDF ayrıştırıcısını (scripts/parse_book.py) düzenlerken uyulacak pedagojik ve şema kuralları.
 ---
@@ -51,3 +51,10 @@ Her konu nesnesi aşağıdaki alanları eksiksiz taşımalıdır:
 - `mechanism` alanı üç çekirdek beceriden biri olmalıdır: `'Yapısal Çözümleme'`, `'Anlamsal Tahmin'` veya `'Mantıksal Denetim'`.
 - `scripts/parse_yds_pdfs.py`, döndürülmüş çapraz ÖSYM filigran bloklarını ve `height > 18pt` gliflerini eleyerek temiz metin çıkarır. Yeni YDS PDF'leri `pdfs/yds/` klasörüne eklenip script yeniden çalıştırılabilir.
 - `stem` içinde boşluklar `'----'` ile gösterilir; `strategy` metninde ham Markdown kullanılmaz, İngilizce ifadeler tek tırnak (`'...'`) içine alınır.
+
+## 7. Veri Şeması (`window.YDS_VOCAB`) ve kart içeriği
+
+- `python scripts/parse_yds_vocab.py sozluk.pdf` üretir (PDF depoda yoktur). Kelime: `{ id: 20001+, en, pos, tr, kisa, syn, ant, freq, ex, exTr, col[], tip, distractors[3], src }`; boş alan yazılmaz.
+- Üniteler gerçek sınavlarda geçme sıklığına göre sıralanır. Aynı yazılan fiil ve isim en az 45 kelime arayla gelir.
+- Elle yazılan içerik `scripts/yds_vocab_content/*.json` içindedir, `src: "ozgun"` olur. Kurallar: anlam sözlükten gelir, uydurulmaz; `kisa` tek ve kısa bir anlamdır; cümle doğal ve sadedir, kelime içinde bir kez çekimsiz geçer; çeldirici gerçek kelimedir, eş anlamlı olamaz ve cümleyi doğru yapamaz; ipucu tek cümledir.
+- Değişiklikten sonra `python scripts/validate_yds_vocab.py` 0 hata vermelidir.
