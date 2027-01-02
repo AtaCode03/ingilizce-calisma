@@ -32,7 +32,7 @@ RED, BLUE = "#ff0000", "#0000ff"
 BODY_SIZE = 15
 COLUMN_SPLIT = 440
 POS = {"fiil", "isim", "sıfat", "zarf", "edat", "bağlaç", "zamir"}
-CONTENT_FIELDS = ("pos", "ex", "exTr", "col", "tip", "distractors")
+CONTENT_FIELDS = ("pos", "kisa", "ex", "exTr", "col", "tip", "distractors")
 
 # Too basic to study; their high exam frequency would otherwise fill the first units.
 STOP = set(
