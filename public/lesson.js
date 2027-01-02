@@ -193,13 +193,17 @@
   }
   function start(kind, ids, extra = {}) {
     const box = {};
-    ids.forEach((id) => (box[id] = S().vocabSrs[id]?.[0] || 0));
+    const from = {};
+    ids.forEach((id) => {
+      from[id] = S().vocabSrs[id] || null;
+      box[id] = from[id]?.[0] || 0;
+    });
     const recall = (id) => {
       const w = wordById(id);
       const hard = box[id] >= 3 && spelling(w) ? "write" : box[id] >= 2 ? (splitExample(w) ? "gap" : "find") : "pick";
       return [hard, id];
     };
-    S().lesson = { kind, ids: ids.map(String), q: kind === "new" ? weave(ids.map(String)) : shuffle(ids.map(String)).map(recall), p: 0, bad: {}, known: {}, box, max: 0, hist: [], ...extra };
+    S().lesson = { kind, ids: ids.map(String), q: kind === "new" ? weave(ids.map(String)) : shuffle(ids.map(String)).map(recall), p: 0, bad: {}, known: {}, box, from, max: 0, hist: [], ...extra };
     save();
     go("ders");
   }
@@ -246,7 +250,11 @@
   function undo() {
     const { hist } = L();
     if (!hist.length) return;
-    S().lesson = { ...JSON.parse(hist.pop()), hist };
+    const d = (S().lesson = { ...JSON.parse(hist.pop()), hist });
+    /* Stepping back into a word also takes back the schedule its last step had set. */
+    const id = d.q[d.p][1];
+    if (d.from?.[id]) S().vocabSrs[id] = d.from[id];
+    else delete S().vocabSrs[id];
     save();
     swap(draw);
   }
