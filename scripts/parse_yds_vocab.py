@@ -12,6 +12,7 @@ from __future__ import annotations
 import collections
 import difflib
 import html
+import itertools
 import json
 import pathlib
 import re
@@ -26,6 +27,7 @@ CONTENT_DIR = ROOT / "scripts" / "yds_vocab_content"
 
 SOURCE = "YDS Kelimeleri Sözlüğü — Afşin Aygün, Ayşe Poluman, Cüneyt Bademcioğlu"
 PER_UNIT = 15
+HOMOGRAPH_GAP = 45
 FIRST_ID = 20001
 FIRST_PAGE, LAST_PAGE = 3, 180
 RED, BLUE = "#ff0000", "#0000ff"
@@ -292,6 +294,26 @@ def load_content() -> dict[str, dict]:
     return content
 
 
+def section_of(e: dict) -> str:
+    if base_form(e["en"]) in BASIC:
+        return "Temel kelimeler"
+    return "Sınavlarda sık çıkanlar" if e["freq"] >= 3 else "Sınavlarda çıkanlar" if e["freq"] else "Çekirdek YDS kelimeleri"
+
+
+def spread_homographs(words: list[dict]) -> list[dict]:
+    """Keeps "cause" (verb) and "cause" (noun) at least HOMOGRAPH_GAP words apart, within the same section."""
+    out: list[dict] = []
+    for _, group in itertools.groupby(words, key=section_of):
+        waiting, last, start = list(group), {}, len(out)
+        while waiting:
+            at = len(out) - start
+            i = next((i for i, e in enumerate(waiting) if at - last.get(e["en"].lower(), -HOMOGRAPH_GAP) >= HOMOGRAPH_GAP), 0)
+            e = waiting.pop(i)
+            last[e["en"].lower()] = at
+            out.append(e)
+    return out
+
+
 def main() -> int:
     if len(sys.argv) != 2:
         print(__doc__, file=sys.stderr)
@@ -307,6 +329,7 @@ def main() -> int:
     words.sort(key=lambda e: (base_form(e["en"]) in BASIC, -e["freq"], e["en"].lower(), e["pos"]))
 
     add_distractors(words)
+    words = spread_homographs(words)
 
     # Progress is stored by id in the browser, so ids must survive a rebuild.
     ids = json.loads(IDS_PATH.read_text(encoding="utf-8")) if IDS_PATH.exists() else {}
@@ -318,7 +341,7 @@ def main() -> int:
         if key not in ids:
             ids[key] = next_id
             next_id += 1
-        item = {"id": ids[key], "en": e["en"], "pron": "", "pos": e["pos"], "tr": e["tr"], "senses": e["senses"],
+        item = {"id": ids[key], "en": e["en"], "pron": "", "pos": e["pos"], "tr": e["tr"],
                 "syn": ", ".join(e["syn"]), "ant": ", ".join(e["ant"]), "freq": e["freq"],
                 "ex": e["ex"], "exTr": e["exTr"], "col": e["col"], "tip": "",
                 "distractors": e["distractors"], "src": "sozluk"}
@@ -334,9 +357,7 @@ def main() -> int:
     for i in range(0, len(result), PER_UNIT):
         chunk = result[i : i + PER_UNIT]
         n = i // PER_UNIT + 1
-        top = max(w["freq"] for w in chunk)
-        basic = base_form(chunk[0]["en"]) in BASIC
-        section = "Temel kelimeler" if basic else "Sınavlarda sık çıkanlar" if top >= 3 else "Sınavlarda çıkanlar" if top else "Çekirdek YDS kelimeleri"
+        section = section_of(max(chunk, key=lambda w: (base_form(w["en"]) not in BASIC, w["freq"])))
         units.append({"id": n, "title": f"Ünite {n}", "range": f"{i + 1}–{i + len(chunk)}", "section": section, "words": chunk})
 
     payload = {"source": SOURCE, "totalWords": len(result), "perUnit": PER_UNIT, "units": units}
