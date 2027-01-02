@@ -1,6 +1,0 @@
-# Bu dosyayı .dev.vars olarak kopyalayıp kendi değerlerinizi girin (.dev.vars git'e eklenmez).
-ADMIN_EMAIL="arstkan@gmail.com"
-MAIL_SENDER_NAME="İngilizce Çalışma"
-MAIL_WEBHOOK_URL=""
-MAIL_WEBHOOK_SECRET="REPLACE_WITH_64_HEX_RANDOM_SECRET"
-SESSION_SECRET="REPLACE_WITH_64_HEX_RANDOM_SECRET"

@@ -2259,8 +2259,6 @@
   let opener = null;
   let tocFilter = "";
   let tocOnlyBookmarks = false;
-  let currentUser = null;
-  let adminUsers = [];
 
   function renderTocDrawer() {
     if (state.mode === "home") {
@@ -2454,98 +2452,14 @@
     };
   }
 
-  function renderAdminDrawer() {
-    const statusLabel = { pending: "Bekliyor", approved: "Onaylı", revoked: "Reddedildi" };
-    const rows = adminUsers
-      .map((u) => {
-        const isAdm = u.role === "admin";
-        const badgeCls = u.status === "approved" ? "is-good" : u.status === "pending" ? "is-pending" : "is-error";
-        const btnApprove =
-          u.status !== "approved"
-            ? `<button type="button" class="btn-primary admin-sm-btn" data-admin-action="approve" data-admin-email="${esc(u.email)}">Onayla</button>`
-            : "";
-        const btnRevoke =
-          !isAdm && u.status !== "revoked"
-            ? `<button type="button" class="btn-secondary admin-sm-btn" data-admin-action="revoke" data-admin-email="${esc(u.email)}">İptal Et</button>`
-            : "";
-        return `<article class="admin-user-card">
-          <div class="admin-user-top">
-            <div class="admin-user-info">
-              <span class="admin-user-email">${esc(u.email)}</span>
-              ${u.name ? `<span class="admin-user-name">${esc(u.name)}</span>` : ""}
-            </div>
-            <span class="admin-badge ${badgeCls}">${isAdm ? "Yönetici" : statusLabel[u.status] || esc(u.status)}</span>
-          </div>
-          ${btnApprove || btnRevoke ? `<div class="admin-user-actions">${btnApprove}${btnRevoke}</div>` : ""}
-        </article>`;
-      })
-      .join("");
-    return `<form id="adminAddForm" class="admin-add-form">
-        <label class="login-field">
-          <span>Doğrudan e-posta ekle ve onayla</span>
-          <input type="email" id="adminAddEmail" placeholder="kullanici@mail.com" required>
-        </label>
-        <input type="text" id="adminAddName" class="search-input" placeholder="Ad (isteğe bağlı)" maxlength="80">
-        <button type="submit" class="btn-primary">Ekle ve Onayla</button>
-      </form>
-      <h3>Kullanıcı Listesi (${adminUsers.length})</h3>
-      <div class="admin-list">${rows || `<p class="muted">Henüz kayıt yok.</p>`}</div>`;
-  }
-
-  function updatePendingBadge() {
-    const cnt = adminUsers.filter((u) => u.status === "pending").length;
-    const badge = $("#pendingCount");
-    if (!badge) return;
-    badge.textContent = String(cnt);
-    badge.hidden = cnt === 0;
-  }
-
-  async function loadAdminUsers() {
-    try {
-      const res = await fetch("/api/auth/admin", { cache: "no-store" });
-      if (!res.ok) return;
-      const data = await res.json();
-      adminUsers = Array.isArray(data.users) ? data.users : [];
-      updatePendingBadge();
-      if (!$("#drawer").hidden && $("#drawerTitle").textContent === DRAWER_TITLES.admin) {
-        $("#drawerBody").innerHTML = renderAdminDrawer();
-      }
-    } catch {}
-  }
-
-  async function initAuthUI() {
-    try {
-      const res = await fetch("/api/auth/me", { cache: "no-store" });
-      if (res.status === 404) return;
-      const data = await res.json().catch(() => ({}));
-      if (!data.authenticated) {
-        location.replace("/login.html");
-        return;
-      }
-      currentUser = data.user;
-      const box = $("#railAccount");
-      const em = $("#railUserEmail");
-      if (box && em) {
-        em.textContent = currentUser.email;
-        box.hidden = false;
-      }
-      const admBtn = $("#adminDrawerBtn");
-      if (admBtn && currentUser.role === "admin") {
-        admBtn.hidden = false;
-        loadAdminUsers();
-      }
-    } catch {}
-  }
-
-  const DRAWER_TITLES = { toc: "İçindekiler", words: "Kelimelerim", admin: "Erişim Yönetimi" };
+  const DRAWER_TITLES = { toc: "İçindekiler", words: "Kelimelerim" };
 
   function openDrawer(view) {
     closePopover();
     opener = document.activeElement;
     $("#drawerTitle").textContent = DRAWER_TITLES[view];
-    $("#drawerBody").innerHTML = { toc: renderTocDrawer, words: renderWordsDrawer, admin: renderAdminDrawer }[view]();
+    $("#drawerBody").innerHTML = { toc: renderTocDrawer, words: renderWordsDrawer }[view]();
     $("#drawer").hidden = $("#shade").hidden = false;
-    if (view === "admin") loadAdminUsers();
     if (view === "toc") $("#tocSearch")?.focus();
     else $("#closeDrawerBtn").focus();
   }
@@ -2568,10 +2482,6 @@
     });
     $("#closeRailBtn")?.addEventListener("click", closeNavRail);
     $("#railShade")?.addEventListener("click", closeNavRail);
-    $("#logoutBtn")?.addEventListener("click", async () => {
-      try { await fetch("/api/auth/logout", { method: "POST" }); } catch {}
-      location.replace("/login.html");
-    });
 
     $("#prevBtn").onclick = () => {
       if (state.mode === "grammar") goToGrammar(grammarIndex - 1);
@@ -3196,27 +3106,6 @@
       } else if ("tocMode" in b.dataset) {
         closeDrawer();
         setMode(b.dataset.tocMode);
-      } else if ("adminAction" in b.dataset) {
-        const action = b.dataset.adminAction;
-        const email = b.dataset.adminEmail;
-        b.disabled = true;
-        fetch("/api/auth/admin", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ action, email }),
-        })
-          .then((r) => r.json())
-          .then((d) => {
-            if (Array.isArray(d.users)) {
-              adminUsers = d.users;
-              updatePendingBadge();
-              $("#drawerBody").innerHTML = renderAdminDrawer();
-            } else if (d.error) {
-              alert(d.error);
-              b.disabled = false;
-            }
-          })
-          .catch(() => { b.disabled = false; });
       } else if ("backHub" in b.dataset) {
         closeDrawer();
         openGrammarHub();
@@ -3278,30 +3167,6 @@
       }
     });
 
-    $("#drawerBody").addEventListener("submit", (e) => {
-      if (e.target.id !== "adminAddForm") return;
-      e.preventDefault();
-      const email = ($("#adminAddEmail")?.value || "").trim();
-      const name = ($("#adminAddName")?.value || "").trim();
-      if (!email) return;
-      fetch("/api/auth/admin", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "add", email, name }),
-      })
-        .then((r) => r.json())
-        .then((d) => {
-          if (Array.isArray(d.users)) {
-            adminUsers = d.users;
-            updatePendingBadge();
-            $("#drawerBody").innerHTML = renderAdminDrawer();
-          } else if (d.error) {
-            alert(d.error);
-          }
-        })
-        .catch(() => alert("İşlem gerçekleştirilemedi."));
-    });
-
     document.addEventListener("click", (e) => {
       if (!pop.hidden && !justSelected && !pop.contains(e.target) && !e.target.closest(".w")) closePopover();
       const sBox = $("#vocabSearchResults");
@@ -3351,5 +3216,4 @@
 
   bindEvents();
   render();
-  initAuthUI();
 })();

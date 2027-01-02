@@ -39,10 +39,9 @@ Sol kalıcı gezinme rayı (`.nav-rail`, `#modeSwitch`) masaüstünde `228px` sa
 ## Tasarım sistemi kilidi (DESIGN.md)
 
 - Gölge yok (açılır yüzeyler 1px kenarlık), degrade yok, odak halkası `outline: 2px solid var(--primary)`.
-- **Anti-Card Editoryal Tuval (`style.css?v=30`):** İçerikler kutu içine hapsedilmez; ana yüzey `--canvas` (`#ffffff` / `#111415`), bölüm ayırıcıları `--hairline` (`1px` ince çizgi) ve bol boşlukla ayrılır. Yalnızca gerçekten etkileşimli veya yüzen öğeler (butonlar, input/textarea, tıklanabilir şıklar, `.flip-card`, aktif nav hapı, `#popover`, `#drawer`) belirgin kenarlık veya opak yüzey taşır.
+- **Anti-Card Editoryal Tuval (`style.css?v=31`, `app.js?v=28`):** İçerikler kutu içine hapsedilmez; ana yüzey `--canvas` (`#ffffff` / `#111415`), bölüm ayırıcıları `--hairline` (`1px` ince çizgi) ve bol boşlukla ayrılır. Yalnızca gerçekten etkileşimli veya yüzen öğeler (butonlar, input/textarea, tıklanabilir şıklar, `.flip-card`, aktif nav hapı, `#popover`, `#drawer`) belirgin kenarlık veya opak yüzey taşır.
 - Yarıçap: `--radius-sm 4`, `--radius 8`, `--radius-md 12`, `--radius-lg 16`, pill `9999px`. Yazı ölçeği: 12/13/14/15/16/18/22… (yarım piksel ve 12px altı yok).
 - Geçiş: `150ms ease-out`; yüzey girişi yalnız opaklık `220ms cubic-bezier(0.2,0,0,1)`; `prefers-reduced-motion` saygı görür.
 - Üst çubuk 58px sabit; masaüstü `calc(100dvh - 58px/115px)` ofsetleri buna bağlıdır.
 - Sol ray `228px` olduğundan `960px–1379px` aralığında `.vocab-sidebar` / `.yds-sidebar` genişliği `244px` (`>= 1380px`'te `272px`) tutulur.
 - Koyu temada `--primary` açık teal olduğundan `.home-action-btn.is-primary:hover` ve `:active` durumları açık ton üzerinde koyu `--on-primary` kontrastını korur.
-- Giriş ekranı (`public/login.html`), onay sayfası (`/api/auth/decide`) ve sol raydaki `Erişim Yönetimi` çekmecesi aynı Alaska Reader token'larını kullanır; gölge ve degrade içermez.

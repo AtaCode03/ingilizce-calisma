@@ -13,18 +13,15 @@ description: Kısa durum/ilerleme günlüğü. Kullanıcı "devam et" dediğinde
 
 ## Tamamlananlar (özet)
 - Okuma (186 parça), Konu Anlatımı (102 konu), Phrasal Verbs, Kelimeler (100 ünite / 1.500 kelime — yalnızca Zafer Hoca PDF'i), YDS Denemeleri (8 sınav / 640 soru).
-- Veri üreticileri: `scripts/parse_*.py`. GitHub'a push YOK (kullanıcı istemedikçe).
+- Anti-Card Editoryal Tuval (`style.css?v=31`, `app.js?v=28`), gölge/degrade yok.
+- Veri üreticileri: `scripts/parse_*.py`.
 
-## Şu an: E-posta onaylı giriş sistemi (Ücretsiz Gmail Apps Script + Cloudflare Pages/D1) tamamlandı
-- [x] `migrations/0001_auth.sql`, `wrangler.toml`, `.dev.vars.example`, yerel `.dev.vars` (gitignore).
-- [x] Brevo kaldırıldı; ücretsiz Google Apps Script Gmail webhook (`scripts/google_apps_script_mailer.gs`, ~100 mail/gün ücretsiz, kart/domain yok).
-- [x] Cloudflare Pages Functions (`functions/_middleware.js`, `functions/_lib/crypto.js`, `functions/_lib/email.js`, `functions/api/auth/{me,request,verify,decide,logout,admin}.js`).
-- [x] Yerel test sunucusu `scripts/dev_server.py` (port `4174`, birebir SQLite şeması, Gmail webhook veya `MAIL_WEBHOOK_URL` boşsa `scratch/dev_mail_outbox.jsonl`).
-- [x] `public/login.html`, sol ray hesap/çıkış alanı ve yalnızca yönetici (`arstkan@gmail.com`) için `Erişim Yönetimi` çekmecesi (`style.css?v=29`, `app.js?v=27`).
-- [x] Canlı Gmail Apps Script webhook bağlandı ve doğrulandı (`GMAIL WEBHOOK CANLI`, `arstkan@gmail.com` adresine gerçek OTP gitti: `200 {"status":"otp_sent","devMode":false}`).
-- [x] **Anti-Card Editoryal Tuval (`style.css?v=30`):** Tüm modlarda gereksiz kutu/kart kenarlıkları ve arka planları kaldırıldı; `--canvas` ve `--hairline` (`1px`) ayırıcılarla düz Stripe/Linear/Notion doküman akışına geçildi. `index.html` ve `login.html` `?v=30` olarak güncellendi.
-- [ ] Sıradaki iş: kullanıcının Cloudflare Pages + D1 yayınına geçmek isterse bildirmesi (aynı `MAIL_WEBHOOK_URL` ve `MAIL_WEBHOOK_SECRET` değerleri Pages ortam değişkenlerine eklenecek).
+## Şu an: Giriş sistemi kaldırıldı, GitHub Pages statik yayınına geçiliyor
+- [x] `functions/`, `migrations/`, `public/login.html`, `scripts/dev_server.py`, `scripts/google_apps_script_mailer.gs`, `wrangler.toml`, `.dev.vars.example` kaldırıldı.
+- [x] `public/index.html`, `public/app.js`, `public/style.css` içinden tüm auth/login/admin kodları temizlendi (`style.css?v=31`, `app.js?v=28`).
+- [x] `public/.nojekyll` ve `.github/workflows/pages.yml` (`path: public`) eklendi.
+- [ ] `AtaCode03/ingilizce-calisma` (`main`) dalına temiz push + GitHub Pages etkinleştirme ve canlı kontrol.
 
 ### Bilinenler
-- Figma dashboard referansı kullanıcı ekran görüntüsünden (`FastLearning`) uyarlandı; Alaska Reader renk ve tipografi sistemi korundu.
-- Tarayıcı ajanı kota sınırında olabilir; doğrulama için Edge headless + `shot.py` kullan.
+- GitHub Free planında private depoda GitHub Pages kısıtlı olabilir; kullanıcı onayı olmadan depo `public` yapılmaz.
+- Tarayıcı ajanı kota sınırında olabilir; doğrulama için Edge headless kullan.
