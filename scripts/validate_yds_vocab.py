@@ -28,6 +28,11 @@ def valid_text(value):
 
 
 def check(card, word):
+    short = card.get("kisa")
+    if not valid_text(short) or len(short) > 32 or not re.fullmatch(
+        r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+(?:[ '-][A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]+)*", short
+    ) or len(short.split()) > 4:
+        yield "invalid kisa: expected 1-4 words, up to 32 characters"
     for field in ("ex", "exTr", "tip"):
         if not valid_text(card.get(field)):
             yield f"missing or invalid {field}"
