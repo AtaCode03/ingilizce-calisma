@@ -1,0 +1,71 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 68,
+      "stem": "Dogs share our environment with us and in many ways, they are more exposed to it than we are, so they are readily affected by environmental factors shaping aging.",
+      "options": [
+        "Dogs live in the same environment with us but are less involved in environmental activities so they are not exposed to the environmental factors leading to aging as we are.",
+        "Being in the same environment with us causes dogs to age more quickly than we do, because they are more frequently exposed to the environmental factors in various ways than us.",
+        "As dogs are in the same environment with us and are more deeply involved in the environmental conditions in various ways, they are prone to the impacts of the environmental factors that lead to aging.",
+        "Because dogs and humans live in neighbouring environments, dogs are exposed to the environment as deeply as humans through a variety of means, which makes them susceptible to factors that cause aging.",
+        "Due to their exposure to our environment as frequently as we are, dogs are more inclined than us to be influenced by the features of the environment that cause them to age."
+      ]
+    },
+    {
+      "num": 69,
+      "stem": "Throughout history, the biggest leaps in innovation have happened during periods of great change and instability and have encouraged us towards perceiving the future as always looking bright.",
+      "options": [
+        "The times of major changes and instability in history have brought in the most significant moves of innovation, which, in turn, have always led us to view the future bright.",
+        "If there had been no major change and instability in history, we would not witness so many important jumps in innovation that have prompted us to see future brightly.",
+        "Regardless of the important moments of change and instability that have occurred repeatedly in history, we have witnessed major innovations, creating a bright-future perception.",
+        "Though there have been repeated times of major change and instability in history, we have never ceased our perception of a bright future thanks to the most significant moves of innovations.",
+        "The most significant innovations in history have always happened prior to the periods of major change and instability, causing us less likely to expect a bright future."
+      ]
+    },
+    {
+      "num": 70,
+      "stem": "Uncontrolled high blood pressure can greatly increase your risk of heart disease, stroke, and kidney damage, so it is important to have your blood pressure checked regularly and discuss the results with your doctor.",
+      "options": [
+        "You should follow your doctor's orders since it is vital to maintain normal blood pressure due to the potential danger of elevated blood pressure, which is most likely to result in heart disease, stroke, and kidney damage.",
+        "High blood pressure that is not controlled may raise the possibility of heart disease, stroke, and kidney damage; therefore, it is essential for you to have your blood pressure measured routinely, and examine these measurements with your doctor.",
+        "High blood pressure can escalate the likelihood of heart disease, stroke, and kidney damage when you do not get it under control with regular visits to a doctor who can check the results and give professional advice.",
+        "Regular checking of blood pressure and consultations on the findings with a doctor has great importance as high blood pressure that is uncontrollable will increase the possibility of developing heart disease, stroke, and kidney damage.",
+        "You should regularly check with a physician about your blood pressure because high blood pressure is often a great risk, which can lead to heart disease, stroke, and kidney damage if it is not controlled properly."
+      ]
+    },
+    {
+      "num": 71,
+      "stem": "Scientific studies provide evidence that there are likely to be specific anomalies present in the way the visual cortex of migraine sufferers processes information from the outside world.",
+      "options": [
+        "Scholarly studies have shown that there is a clear difference between how migraine sufferers and others use their visual cortex to process incoming information from the outside world.",
+        "According to scholarly research findings, it is highly possible that migraine sufferers behave oddly when they use their visual cortex to interpret the information from the outside world.",
+        "Scientific evidence has revealed that those with migraines have abnormalities in the functioning of their visual cortex and thus cannot accurately process information from the outside world.",
+        "The evidence from scholarly research indicates that there might be certain oddities in how the visual cortex of those with migraines operates while processing information from the outside world.",
+        "Findings from scientific research disprove that those who suffer from migraines are likely to have some anomalies in the way they understand the information pouring into their visual cortex from the outside world."
+      ]
+    },
+    {
+      "num": 72,
+      "stem": "The Cape bee is a subspecies of the honeybee that is native only to the southern tip of South Africa. What makes it different from other honeybees is that the female worker bees are able to lay eggs that develop into other female bees. These eggs are not fertilised, so this is a form of asexual reproduction, known as ‘thelyoky’. The Cape bees are essentially creating a clone. ---- By producing female bees, they can give birth to the colony’s new queen, ensuring that the colony survives.",
+      "options": [
+        "In Cape bees, this cloning trick only develops once the colony's queen bee dies.",
+        "By comparing the genetic sequences of Cape bees to those of other honeybee subspecies, scientists were able to identify the gene that causes these births.",
+        "In other honeybee subspecies, if the queen is lost the worker bees will occasionally lay unfertilised eggs.",
+        "Instead of being a cooperative society, these colonies are usually in conflict because any worker can be genetically reincarnated as the next queen.",
+        "Cape honeybee workers can also parasitise the hives of other honeybee subspecies."
+      ]
+    },
+    {
+      "num": 73,
+      "stem": "Cheese-making has been on the board for some 9,000 years, and for the vast majority of those, it was practised as a traditional, artisanal craft. But, with the introduction of mass-produced rennet, which allowed cheese to be factory-made in bulk, modern ‘fake’ cheese is a far cry from its wholesome ancestor. ---- Incredible flavour aside, this also makes for a far more nutritionally superior slice, and wholly healthy addition to the diet. There is also a lot to be said for food that is made with personal dedication, patience, respect and passion – all integral parts of the cheese-making process – which feed our spirit, too.",
+      "options": [
+        "Cheese is often snubbed for its high fat content, but it's trans fats that we need to avoid, rather than the moderate amounts of natural saturated fat found in cheese.",
+        "It also provides a good source of vitamin B12, important for energy and the formation of red blood cells; and helps to boost daily protein intake.",
+        "Fortunately, the traditional process has recently seen a trendy renaissance, with smaller, farm-based producers offering the most exceptional varieties.",
+        "If you are someone who suffers from symptoms related to cow's milk, try the goat or sheep versions, as these tend to be better tolerated by most.",
+        "Of course, separating your good-quality cheese from your processed stuff is the main thing, so be discerning when you are buying cheese."
+      ]
+    }
+  ]
+}

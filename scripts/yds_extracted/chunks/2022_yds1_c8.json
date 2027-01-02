@@ -1,0 +1,71 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 68,
+      "stem": "Caterpillars’ flesh contains more protein than chicken, so it is no surprise they are on the menu of so many insectivorous animals.",
+      "options": [
+        "The flesh of caterpillars includes as much protein as chicken flesh does; therefore, one should not be surprised to learn that insect-eating animals like to eat them.",
+        "Caterpillar flesh consists of higher amounts of protein compared to chicken flesh, which is unsurprisingly why they constitute a part of many insectivorous animals’ diet.",
+        "It should be no surprise that, rather than eating chicken flesh which includes little protein, insect-eating animals feed on protein-rich caterpillar flesh.",
+        "Due to higher amounts of protein in chicken, compared to caterpillar flesh, it is no surprise that chickens constitute a regular part of many insectivorous animals’ diet.",
+        "Surprisingly enough, unlike chicken flesh, which contains a lower amount of protein, caterpillar flesh is an important item in the diet of insect-eating animals."
+      ]
+    },
+    {
+      "num": 69,
+      "stem": "Culturally shared ideas about language and its users are known as language ideologies, and they can profoundly shape attitudes toward speakers who do not speak prestigious dialects.",
+      "options": [
+        "It is probable that culturally shared ideas about a language and its users, also known as language ideologies, deeply affect the approaches to people who do not speak high-status dialects.",
+        "Because culturally shared ideas about a language and its users are also known as language ideologies, the attitudes towards the speakers who do not speak prestigious dialects are totally shaped by these ideologies.",
+        "Speakers often embrace language ideologies which can extremely affect their culturally shared ideas about language and the speakers who do not use highly-regarded dialects.",
+        "People who do not speak highly-valued dialects most likely adopt attitudes promoted by language ideologies, which are also known as culturally shared ideas about language and its users.",
+        "Attitudes towards speakers who do not speak high-status dialects are constantly altered because of the culturally shared ideas about language and its speakers, also known as language ideologies."
+      ]
+    },
+    {
+      "num": 70,
+      "stem": "Since the Middle Ages, humans have had a close relationship with honeybees as we have captured and reared them for their valuable and delicious honey.",
+      "options": [
+        "Since the Middle Ages, the relationship between humans and honeybees has been so close that humans have caught and raised them for their priceless and tasty honey.",
+        "Since the Middle Ages, humans have caught and raised honeybees for their precious and tasty honey, so they have had a close relationship with these animals.",
+        "The roots of the enduring connection between humans and honeybees have been dated before the Middle Ages, when we started to catch and rear them for their precious and tasty honey.",
+        "Human beings’ close relationship with honeybees goes back to the Middle Ages although these animals were first captured and raised for their priceless and tasty honey.",
+        "Since the Middle Ages, it is human beings who have been in direct contact with honeybees upon catching and rearing them for their precious and tasty honey."
+      ]
+    },
+    {
+      "num": 71,
+      "stem": "While choosing a creative pastime activity, the important thing is to make sure that it is unrelated to tasks or surroundings that feel like work if you want to give your mind a rest.",
+      "options": [
+        "Even if you are in a work-related surrounding to complete a task, it is important to spare time and do a creative pastime activity unrelated to work to refresh your mind.",
+        "Making a creative choice in your pastime activity is important if you want to achieve mental rest when you are away from work-related tasks and surroundings.",
+        "Though adopting a creative pastime activity to soothe your mind is an important thing, you need to make sure it is not connected to work-related tasks or surroundings.",
+        "Choosing a creative pastime activity is important if you want to ease your mind from the tasks and surroundings you associate with work.",
+        "It is essential to avoid tasks or surroundings that resemble work when deciding which creative pastime activity to take on if you wish to ensure mental rest."
+      ]
+    },
+    {
+      "num": 72,
+      "stem": "Science has a gender problem and we need a culture change. It is in everyone’s interest to correct the issue and prevent women scientists, officers, and workers from experiencing failure as they try to advance their careers. Discrimination against women is often unintended. ---- Our failure to eliminate the inequities facing women in science would represent a failure for women and men alike, as well as for any kind of enterprise from medical research to the tourism industry.",
+      "options": [
+        "Therefore, we can fix the salary equity problem by inviting decision makers into action for removing the concerns about women being disadvantaged.",
+        "However, the stereotypes we carry unconsciously lead to biases, which have powerful effects on satisfaction, productivity, and career advancement of both genders.",
+        "In brief, we know that flexible work arrangements can improve satisfaction and even performance of females who are doing well in their careers.",
+        "Still, workforce diversity should be a critical element for designing a desired working environment to allow both men and women to do their best.",
+        "At least, women are encouraged to claim compensation for career-pausing actions which favour their male colleagues and make them more advantaged."
+      ]
+    },
+    {
+      "num": 73,
+      "stem": "The geographical knowledge of Muslims had reached a very high level of development by the 10th century. It is in this development that the work of al-Bîrûnî is significant. Al-Bîrûnî presented a critical summary of the total geographical knowledge up to his own time. He made some remarkable theoretical advances in general, physical, and human geography. Al-Bîrûnî did not confine himself to a simple description of the subject matter with which he was concerned. ---- Thus, al-Bîrûnî has been considered as one of the great leaders of his time because of his relative freedom from prejudice and his intellectual curiosity.",
+      "options": [
+        "Although his interests ranged from mathematics to moral philosophy, al-Bîrûnî became interested in geography at a young age.",
+        "Al-Bîrûnî noticed the peculiarities of the Indian monsoon, observed the time of its breaking, and described its westward and northward movements.",
+        "He compared it with relevant materials and evidence, and evaluated it critically, offering alternative solutions.",
+        "In the study of physical phenomena, including landforms, weather, and geology, al-Bîrûnî adopted the methods of the physical sciences.",
+        "He knew Persian but preferred Arabic, because the latter was more suitable for academic pursuit."
+      ]
+    }
+  ]
+}

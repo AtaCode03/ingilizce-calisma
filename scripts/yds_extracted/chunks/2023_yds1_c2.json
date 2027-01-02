@@ -1,0 +1,124 @@
+{
+  "passages": [
+    {
+      "id": "p17_21",
+      "text": "Almost 3 billion birds have vanished from the US and Canada since 1970 due to human activities. Scientists are calling it an 'overlooked biodiversity crisis'. Studies suggest that the continent (17)---- more than a quarter of its birds disappear in recent decades. Kenneth Rosenberg at Cornell University in New York estimated population shifts (18)---- 529 species between 1970 and 2017. The most common species, (19)---- starlings, have been hit the hardest. More than 90 percent of the net loss of 2.9 billion birds (20)---- across just 12 families, including sparrows, warblers and blackbirds. Habitat loss and degradation are the biggest drivers of declines. Novelist and birder Jonathan Franzen says we need to pay a lot more attention to these kind of present-day threats to the natural world (21)---- they can often be addressed at the local level."
+    },
+    {
+      "id": "p22_26",
+      "text": "The earliest scientific system for identifying people by their physical appearance was called Bertillonage, after its French inventor Alphonse Bertillon (1853–1914). This system used measurements of the body, such as the lengths of arms and legs, the diameter of the head, and other statistics, (22)---- body markings such as scars or tattoos, and photographs of the suspect. Although the system was slow and (23)----, and could not always tell people apart, it was used by many police forces for years. It suffered a blow in 1903 when an American called Will West was sent to prison, before it was discovered that another prisoner there had almost the same Bertillon measurements – and was named William West. Bertillon measurements were supplemented (24)---- photographs, which came to be called 'mugshots'. Usually a photograph (25)---- from the side ('in profile') and from the front. If the person committed a crime at some future time, his mugshot would be widely distributed, (26)---- he could be recognised by policemen on the beat or by the public."
+    }
+  ],
+  "questions": [
+    {
+      "num": 17,
+      "stem": "",
+      "options": [
+        "has seen",
+        "is going to see",
+        "sees",
+        "was seeing",
+        "had seen"
+      ]
+    },
+    {
+      "num": 18,
+      "stem": "",
+      "options": [
+        "about",
+        "in",
+        "at",
+        "with",
+        "upon"
+      ]
+    },
+    {
+      "num": 19,
+      "stem": "",
+      "options": [
+        "according to",
+        "for the sake of",
+        "such as",
+        "due to",
+        "on the basis of"
+      ]
+    },
+    {
+      "num": 20,
+      "stem": "",
+      "options": [
+        "raised",
+        "glided",
+        "settled",
+        "occurred",
+        "obtained"
+      ]
+    },
+    {
+      "num": 21,
+      "stem": "",
+      "options": [
+        "only if",
+        "unless",
+        "whether",
+        "as if",
+        "as"
+      ]
+    },
+    {
+      "num": 22,
+      "stem": "",
+      "options": [
+        "as a consequence of",
+        "as well as",
+        "as opposed to",
+        "because of",
+        "similar to"
+      ]
+    },
+    {
+      "num": 23,
+      "stem": "",
+      "options": [
+        "absolute",
+        "fundamental",
+        "descriptive",
+        "complicated",
+        "feasible"
+      ]
+    },
+    {
+      "num": 24,
+      "stem": "",
+      "options": [
+        "from",
+        "for",
+        "about",
+        "into",
+        "with"
+      ]
+    },
+    {
+      "num": 25,
+      "stem": "",
+      "options": [
+        "might have been taken",
+        "must have been taken",
+        "would be taken",
+        "can be taken",
+        "should have been taken"
+      ]
+    },
+    {
+      "num": 26,
+      "stem": "",
+      "options": [
+        "even if",
+        "after",
+        "so that",
+        "while",
+        "as if"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "passages": [
+    {
+      "id": "p55_58",
+      "text": "China has the oldest continuous poetic tradition in the world. The Book of Songs, a wonderful anthology of love, war, agriculture and festivals, for instance, goes back to the 11th century BCE, before the Iliad and the Odyssey. Poets have always been right at the centre of the civilisation – the voices and the conscience of China. The poet Du Fu (712-770), for example, is considered to be the greatest poet to contribute to this tradition because he was the one who captured what it was to be Chinese more than any other poet. He lived in the Tang dynasty (618-907), one of the most brilliant epochs in the story of civilisation, but in his forties a century of peace and high culture crumbled in the face of corruption, environmental disaster and rebellion. In his time, as many as 30 million people died of war, famine or disease, or became refugees. As a refugee himself, he drew the portraits of people who lost everything in his poetry. “There is Dante, there is Shakespeare and there is Du Fu,” says Harvard Professor Stephen Owen. “They are the poets who helped create the emotional vocabulary of their cultures.” This is considered to be the reason why Du Fu’s poetry has endured so long with its great impact in Chinese poetic tradition."
+    },
+    {
+      "id": "p59_62",
+      "text": "An obsession is an unwelcome, uncontrollable, and persistent idea, thought, image, or emotion that a person cannot help thinking even though it creates significant distress or anxiety. Obsessive ideas originate from the person’s own thoughts; that is, they are not seen as delusions sent or controlled by an outside party. Typical obsessions include fear of contamination from doorknobs or handshakes, worry about leaving things in their proper order, persistent doubts about one’s responsible behaviour, and scary images involving violent acts. People with obsessions may find themselves acting in compulsive ways in largely futile attempts to relieve the anxiety associated with their persistent, unpleasant thoughts. Others suffering from obsessions may try very hard to control or ignore them. It is important to note that legitimate worries about daily concerns – paying bills, studying for exams, keeping a job, interpersonal relationships – are not obsessions. Although they can occasionally be carried to obsessive lengths, these concerns can change with circumstances and, in most cases be controlled, with planning, effort, and action. Obsessions relate to problems that most people would consider far removed from normal, daily events and concerns."
+    }
+  ],
+  "questions": [
+    {
+      "num": 55,
+      "stem": "Which of the following can be understood from the passage about the Chinese poetic tradition?",
+      "options": [
+        "Poets have always had a big influence on the central authority of China as the voices and the conscience of people.",
+        "The poets were traditionally unable to touch on themes such as love, war, agriculture and festivals.",
+        "One of the great works of the tradition even dates back to earlier times than some of their Western equivalents.",
+        "The Iliad and the Odyssey later used similar universal themes taken from one of the Chinese masterpieces.",
+        "Poets have always had to fight to be the voice and the conscience of the civilisation of China."
+      ]
+    },
+    {
+      "num": 56,
+      "stem": "Which of the following is false about the time when Du Fu lived?",
+      "options": [
+        "Chinese people went through social and political ups and downs, leading to disasters.",
+        "Corruption, environmental disaster and rebellion eradicated hundred years of peace and high culture.",
+        "Chinese people including Du Fu himself had to leave their country because of wars and disasters.",
+        "Some poets including Du Fu after his forties had to live as refugees because of their rebellion against the Tang Dynasty.",
+        "The miseries and hopelessness of people were clearly reflected in the poetry of Du Fu as well."
+      ]
+    },
+    {
+      "num": 57,
+      "stem": "Why does Professor Stephen Owen give the names of Dante and Shakespeare?",
+      "options": [
+        "To mention their reflections in Chinese poetic tradition",
+        "To justify the claim that Du Fu is even greater than them",
+        "To exemplify the extent to which Du Fu could voice his concerns",
+        "To emphasise how expressive they were of their nations’ emotions",
+        "To refer to the cultural diversity in Chinese poetic tradition"
+      ]
+    },
+    {
+      "num": 58,
+      "stem": "What is the passage mainly about?",
+      "options": [
+        "The continuous poetic traditions in China",
+        "A brief history of Chinese poetic tradition during the Tang Dynasty",
+        "Du Fu and his place in Chinese poetic tradition",
+        "A comparison between Du Fu and his contemporaries",
+        "The reflections of some Western works and poets in Chinese poetic tradition"
+      ]
+    },
+    {
+      "num": 59,
+      "stem": "It is clearly stated in the passage that obsessive ideas ----.",
+      "options": [
+        "lead to the projection of distress and anxiety on other people",
+        "are claimed to have internal roots rather than external ones",
+        "are often considered to be the outcomes of interaction with other people",
+        "are caused by distorted impressions given by people one is engaged with",
+        "are learnt forms of behaviour people exhibit in their social lives"
+      ]
+    },
+    {
+      "num": 60,
+      "stem": "Which of the following is not one of the cases of obsession cited in the passage?",
+      "options": [
+        "Disregarding ideas and emotions that might lead to trouble",
+        "Being anxious about having to keep the environment in an organised way",
+        "A person’s constantly thinking if his/her own acts are right or wrong",
+        "Imagining scenes in which disturbing acts are a common sight",
+        "The horror felt due to the possibility of being infected by dirt in the environment"
+      ]
+    },
+    {
+      "num": 61,
+      "stem": "Which of the following is true according to the passage?",
+      "options": [
+        "Obsessed people often find themselves thinking about common problems of daily life.",
+        "It is highly likely that psychological assistance could ease the effects of obsessive behaviours.",
+        "Daily concerns can turn into obsessions if not taken under control.",
+        "Extreme cases of obsession are characterised by violent acts or irresponsible behaviour.",
+        "Obsession makes people refrain from social contact as they are afraid of physical intimacy."
+      ]
+    },
+    {
+      "num": 62,
+      "stem": "Which of the following can be inferred about obsessive behaviour?",
+      "options": [
+        "Its nature is quite similar to what people without obsessions focus on in their daily lives.",
+        "It goes hand in hand with daily worries but gives less trouble to the obsessed.",
+        "Using the right strategies and making the right moves are quite significant in the fight against it.",
+        "Although it leads to considerable anxiety, it might be less discomforting than day-to-day concerns.",
+        "It is often beyond the capacity of human beings to successfully cope with it."
+      ]
+    }
+  ]
+}

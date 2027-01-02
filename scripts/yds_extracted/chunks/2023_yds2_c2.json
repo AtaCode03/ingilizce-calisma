@@ -1,0 +1,124 @@
+{
+  "passages": [
+    {
+      "id": "p17_21",
+      "text": "Chickenpox is a common and extremely infectious childhood disease that also affects adults on occasion. It is caused by the varicella-zoster virus, which is spread (17)---- the air or by direct contact with an infected person. Once someone (18)---- with the virus, an incubation period of about 10-21 days passes before symptoms begin. It produces an itchy, blistery rash that typically lasts about a week and is sometimes (19)---- by a slight fever and mild headache. (20)---- the symptoms of chickenpox are easily recognised and in most cases merely unpleasant rather than dangerous, treatment can almost always be carried out at home. Routine treatment consists of bed rest and medications to reduce fever, and (21)---- anti-inflammatory skin ointments, soothing lotions, or wet compresses, itching can be greatly relieved."
+    },
+    {
+      "id": "p22_26",
+      "text": "Throughout Oceanic cultures, body decoration was an important means of representing cultural and personal identity. Besides clothing and ornaments, body adornment most often took the form of tattoo. Tattooing was common among Micronesian cultures, but it was even more (22)---- practiced in Polynesia. Indeed, the English word 'tattoo' is Polynesian (23)---- origin, related to the Tahitian, Samoan, and Tongan word tatau or tatu. Within Polynesian cultures, tattooing reached its zenith in the highly stratified societies. Historically, tattooing served a variety of functions in Polynesia (24)---- personal beautification. For example, it indicated status (25)---- the quantity and quality of tattoos often reflected rank. Certain patterns (26)---- only to ranking individuals, but commoners also had tattoos, generally on a smaller scale than elite individuals."
+    }
+  ],
+  "questions": [
+    {
+      "num": 17,
+      "stem": "",
+      "options": [
+        "for",
+        "towards",
+        "at",
+        "on",
+        "through"
+      ]
+    },
+    {
+      "num": 18,
+      "stem": "",
+      "options": [
+        "had been infected",
+        "will be infected",
+        "was infected",
+        "has been infected",
+        "would be infected"
+      ]
+    },
+    {
+      "num": 19,
+      "stem": "",
+      "options": [
+        "tackled",
+        "fortified",
+        "accompanied",
+        "resolved",
+        "facilitated"
+      ]
+    },
+    {
+      "num": 20,
+      "stem": "",
+      "options": [
+        "Since",
+        "Even though",
+        "Before",
+        "As if",
+        "Whether"
+      ]
+    },
+    {
+      "num": 21,
+      "stem": "",
+      "options": [
+        "similar to",
+        "as well as",
+        "in terms of",
+        "in comparison with",
+        "thanks to"
+      ]
+    },
+    {
+      "num": 22,
+      "stem": "",
+      "options": [
+        "incidentally",
+        "extensively",
+        "ambiguously",
+        "offensively",
+        "rapidly"
+      ]
+    },
+    {
+      "num": 23,
+      "stem": "",
+      "options": [
+        "upon",
+        "at",
+        "in",
+        "for",
+        "towards"
+      ]
+    },
+    {
+      "num": 24,
+      "stem": "",
+      "options": [
+        "due to",
+        "as opposed to",
+        "apart from",
+        "with regard to",
+        "for the purpose of"
+      ]
+    },
+    {
+      "num": 25,
+      "stem": "",
+      "options": [
+        "although",
+        "because",
+        "even if",
+        "by the time",
+        "before"
+      ]
+    },
+    {
+      "num": 26,
+      "stem": "",
+      "options": [
+        "could be applied",
+        "should have been applied",
+        "must be applied",
+        "may be applied",
+        "would have been applied"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "passages": [
+    {
+      "id": "p43_46",
+      "text": "Recreation is not neutral in its impact on ecosystems. The educational, physical, and mental health effects on individuals engaged in recreation on forest lands can have positive effects on sustainability of environmental and natural resources. Likewise, recreation can be detrimental. Wildlife can be adversely affected, as in some instances of harassment by off-road vehicle users, and of traffic on recreational road. Campsites and campgrounds can be expanded, resulting in the loss of vegetation and soil absorbency. Trees and other vegetation can be chopped down for firewood. Trails and roads can be impacted by use such that they fail and lead to problems of soil erosion and stream and lake pollution. Campers can introduce soap and other pollutants into lakes and streams. The sheer volume of recreational use means that people cover much of the landscape with recreational activity, and without careful and considered use, significant impacts to the environment can occur. A major challenge for forestland managers is to help people achieve their recreational goals, but in ways that minimise negative impacts on ecosystems. Many activities, from educational programs to the design of facilities, can be effective in this work. The benefits-based management paradigm helps focus on the benefits that are to be realised and the appropriate supportive management techniques."
+    },
+    {
+      "id": "p47_50",
+      "text": "Svante August Arrhenius was a Swedish chemist and one of the founders of the science of physical chemistry. At the age of three, Arrhenius taught himself to read, despite his parents' wishes, and by watching his father's addition of numbers in his account books, became an arithmetical prodigy. This amazing scientist was the first person to predict what the future atmosphere might look like in the wake of the Industrial Revolution. He spent many of his days (and likely nights) at the end of the 19th century calculating how the carbon released by burning coal (the major source of fuel at the time) might actually change the atmospheric carbon balance. In the end, he calculated that humanity could double the concentration of atmospheric carbon — in 3,000 years. The fact that Earth is now closing in on doubling that concentration just over 100 years after Arrhenius made his calculations has nothing to do with this great visionary's grasp of chemistry or math — it has everything to do with the fact that he had to base estimates on what he knew. The internal combustion engine was only a speculative invention, with none in use. No cars were on the road, and Arrhenius certainly had no idea about traffic jams, drive-through windows, or airplanes. Who could have imagined today’s level of fossil-fuel consumption 100 years ago?"
+    },
+    {
+      "id": "p51_54",
+      "text": "Applied to various materials across many industries, nanotechnology is the science of the very small. Originally, it dealt with the engineering of nanoparticles to build mechanisms on an atomic level, but this has become only one definition, now referred to as MNT, or molecular nanotechnology. The meaning of nanotechnology has evolved to now include all scientific endeavours below ‘micro technology’, thereby encompassing any products and materials dealing with nanoscale operations. Due to the possibilities of nanotechnology in so many fields, the science has received increased attention from both businesses and masses in recent years. ‘Nano’ refers to the infinitesimal nanometre, one billionth of a metre; at this level, the components of molecules, atoms, and their parts are large enough to be physically manipulated, arranged, and built into layers. At the technical level, nanotechnology is interested in using these molecular construction abilities to create machines and computers at this nanoscale. In theory, these tiny systems will be capable of incredible speed and atomic precision performance. On a more universal and practical level, nanotechnology can arrange molecules to help create every day, life-size products with new qualities such as weather resistance, conductivity, and enhanced efficiency. However, the large scale investment in nanotechnology still outpaces its current profits, if not its expectations."
+    }
+  ],
+  "questions": [
+    {
+      "num": 43,
+      "stem": "Which of the following is not among the ways in which recreation negatively impacts the environment?",
+      "options": [
+        "Having more people interested in recreational activities means traffic in recreational roads.",
+        "Campsites and campgrounds can be lost, so it might be necessary to build new ones.",
+        "Opening space for recreational activities could result in the loss of forests.",
+        "The use of some pollutants could lead to the pollution of natural water.",
+        "Wild animals can be disturbed by people who drive their cars into natural areas."
+      ]
+    },
+    {
+      "num": 44,
+      "stem": "Which of the following cannot be inferred about recreational activities?",
+      "options": [
+        "The flora might be harmed while expanding the sites for recreational activities.",
+        "People are likely to behave irresponsibly while participating in recreational activities.",
+        "Recreational activities might have some far-reaching impacts on the environment.",
+        "Recreational activities are usually organised to ensure the sustainability of environmental programs.",
+        "Offering facilities can help reduce the negative impact of recreational activities on the environment."
+      ]
+    },
+    {
+      "num": 45,
+      "stem": "According to the passage, forestland managers ----.",
+      "options": [
+        "think that educational programs and building environments might not be enough for sustainable recreational practices",
+        "try hard to strike a balance between creating room for recreational activities and protecting the environment",
+        "take advantage of appropriate supportive management techniques to help people make the most out of recreational facilities",
+        "often find themselves attempting to expand the range of recreational activities in natural areas",
+        "experience great difficulty in organising educational programs to raise people's environmental awareness"
+      ]
+    },
+    {
+      "num": 46,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "It looks as though recreational activities are harmful for the environment, due to some exaggerated impacts on the environment.",
+        "Recreation appears to be an innocent activity for people and also harmless for the environment, although the latter might be affected to certain extent.",
+        "Although recreational activities might have positive impacts on human beings, they seem to exert a wide variety of negative effects on the environment.",
+        "As recreation proves harmful for the environment, managers should avoid launching new recreational programs for the community.",
+        "Although recreation might be detrimental to the environment, it should be encouraged due to its positive effects on campers' physical and mental health."
+      ]
+    },
+    {
+      "num": 47,
+      "stem": "It can be understood from the passage that young Arrhenius ----.",
+      "options": [
+        "did not actually like being forced to watch his father working with numbers",
+        "had to work and struggle for a long time to be recognised as an arithmetical prodigy",
+        "was not supported much by his father, who was also a chemist",
+        "had always wanted to be the founder of physical chemistry",
+        "was not encouraged by his parents to learn how to read"
+      ]
+    },
+    {
+      "num": 48,
+      "stem": "It is clear from the passage that Arrhenius was primarily interested in finding out about ----.",
+      "options": [
+        "the relationship between the atmosphere and carbon release",
+        "the ways of releasing reduced amounts of carbon into the atmosphere",
+        "the amount of carbon in the atmosphere way before the Industrial Revolution",
+        "the future technological developments of the Industrial Revolution",
+        "the more efficient methods of burning industrial coal"
+      ]
+    },
+    {
+      "num": 49,
+      "stem": "According to the passage, Arrhenius's prediction turned out to be wrong because ----.",
+      "options": [
+        "the amount and variety of carbon-releasing products have increased beyond his imagination",
+        "the concept of fossil-fuel consumption was not available to him at the time",
+        "he thought the number of cars on roads would always remain the same",
+        "he was not very good with disciplines like chemistry and maths",
+        "even technologies like the internal combustion engine had not been invented yet"
+      ]
+    },
+    {
+      "num": 50,
+      "stem": "What is the author’s attitude towards Arrhenius?",
+      "options": [
+        "Critical",
+        "Admiring",
+        "Neutral",
+        "Indifferent",
+        "Sceptical"
+      ]
+    },
+    {
+      "num": 51,
+      "stem": "It is understood from the passage that nanotechnology ----.",
+      "options": [
+        "has not received full recognition among scientific circles",
+        "has limitations on its applications in some engineering fields",
+        "embodies a wide range of applications",
+        "differs from micro technology in its functions",
+        "is a newly-emerging technique in engineering"
+      ]
+    },
+    {
+      "num": 52,
+      "stem": "Which of the following statements about nanotechnology is true?",
+      "options": [
+        "Molecular construction abilities at nanoscale does not require any further improvement for machines to operate efficiently.",
+        "It is still difficult to physically manipulate molecules and atoms at the ‘nano’ level, yet the field is improving.",
+        "The present universal and practical applications of nanotechnology for everyday life are limited.",
+        "Both businesses and people have become more and more interested in the field of nanotechnology.",
+        "The components of molecules and atoms at the ‘nano’ level move at incredible speeds and are very precise."
+      ]
+    },
+    {
+      "num": 53,
+      "stem": "Which inference about nanotechnology can be made based on the passage?",
+      "options": [
+        "The science of nanotechnology needs more investors if it is to succeed at a practical level.",
+        "The profits made through the use of nanotechnology applications are greater than expected.",
+        "The investments in the universal and practical application of nanotechnology are limited.",
+        "Investors need to see more profitable applications before they consider increasing funding.",
+        "Investors in nanotechnology are optimistic about the future of this scientific field."
+      ]
+    },
+    {
+      "num": 54,
+      "stem": "What is the main purpose of this passage?",
+      "options": [
+        "To encourage people to invest in this field of science",
+        "To describe how useful this technology will be in the future",
+        "To give a brief description of the field",
+        "To exemplify how all-encompassing the field is",
+        "To reinforce the importance of this field for daily life applications"
+      ]
+    }
+  ]
+}

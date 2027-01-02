@@ -1,0 +1,60 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 63,
+      "stem": "Interviewer:\n– Isabelle, you are a successful rugby player. What contributed to your physical and mental well-being, resilience or confidence?\nIsabelle:\n– ----\nInterviewer:\n– How about your parents? How did they factor in your sports life?\nIsabelle:\n– I was lucky to have encouraging, supportive parents who were my role models. You know, there weren't many female role models in sport when I was growing up. It's different now, with lots of amazing women in British sport as positive examples to young girls.",
+      "options": [
+        "In league sport, you live in an intense bubble; everything you do is assessed – it's a high-pressure world.",
+        "Being open-minded and tolerant are important values for me; you never know what's happening in someone's life.",
+        "As well as the physical side, there are many components to sport that are brilliant for a happy and healthy life.",
+        "Having two older brothers was a great beginning. That made me tough as they never showed me any leeway.",
+        "More exposure makes it more commercially viable for sponsors, which feeds more money into the game and allows more players to play professionally."
+      ]
+    },
+    {
+      "num": 64,
+      "stem": "Jim:\n– Although I strictly follow all the guidelines in the health magazines and consume the exact amounts of fat, protein and carbs daily, I can hardly lose any weight.\nSarah:\n– There is no good science to support these guidelines, and recent studies have disproven many of them.\nJim:\n– Why on earth have they insisted on telling the same lies for the last 50 years then?\nSarah:\n– ----\nJim:\n– Yeah, it's a shame that people pay no attention to individuality.",
+      "options": [
+        "As you know, some people believe pseudo-medical professionals and ignore the facts that are presented to them.",
+        "It's because we can't go far wrong if we eat a wide variety of fruit and vegetables and keep our gut microbes happy.",
+        "Actually, we are currently told to avoid saturated fats, pick low fat foods, and eat plenty of starchy vegetables.",
+        "Experimenting with different foods and trying intermittent fasting would be a much better idea to manage our weight.",
+        "Well, all I know is that they just overlook the fact that we are all unique and have different metabolic responses."
+      ]
+    },
+    {
+      "num": 65,
+      "stem": "John:\n– Package tours have some advantages and some disadvantages. As a frequent traveller, I know that for a fact.\nMelissa:\n– I think you say that in comparison to travelling on your own. What would the downsides of a package tour be?\nJohn:\n– ----\nMelissa:\n– So, I guess what you're saying is that if you're looking for something specific, you're better off being on your own.",
+      "options": [
+        "For one, you can't decide where to go with a group. On my last trip to Wales, I couldn't find a computer game store because the guide would always take us to the historical old towns!",
+        "First of all, you have a limited time for everything. But thanks to package tours, you'll get a chance to visit more places.",
+        "During my visit to Poland, my main complaint was that we weren't given enough time to get drinks, so I was dehydrated for the entirety of the tour.",
+        "When I was in Romania last year, I wanted to see some castles, but I ended up seeing just one because I wasn't told by the tour company that there would be entry fees!",
+        "I'm quite sociable when I feel comfortable or really want to be. It's just that, if I were given a choice, I'd choose to travel alone."
+      ]
+    },
+    {
+      "num": 66,
+      "stem": "Ashley:\n– Did you know that drinking chicken soup could actually help you avoid getting sick in the first place?\nGeorge:\n– ----\nAshley:\n– Too much inflammation can overwork your immune system, making you more prone to getting sick. And chicken is a good source of vitamin B6, which may help to block inflammatory proteins called cytokines.\nGeorge:\n– Then, I will include it in my diet more often for a sickness-free winter.",
+      "options": [
+        "I know that. Also, the protein in chicken is needed to produce virus-fighting antibodies. What else must we do?",
+        "Yes, there is a delicious way to fight germs: consuming these superfoods will have you feeling healthy and happy. Do you know any other foods that fight illnesses?",
+        "I know that chicken is a good source of B vitamins and trace minerals. How many portions do we need to consume in a week?",
+        "Interesting! I know that by eating certain foods you can recover from an illness, but not with chicken soup. How does it keep us healthy?",
+        "Really? Roasting chicken in the oven gets rid of the fat. What is the best way to preserve the minerals and vitamins, though?"
+      ]
+    },
+    {
+      "num": 67,
+      "stem": "Emma:\n– Did you know that there is a field of research called 'erisology', the study of disagreements?\nMona:\n– ----\nEmma:\n– Well, they say if you're someone who has difficulty in articulating your argument well, making your opponents explain what they think in detail in order to weaken their extreme views could really help your case.\nMona:\n– It's worth a try. I hope it'd work as it has this huge bearing on me for years.",
+      "options": [
+        "Really! Before I get into any confrontation, I simulate the speech I'll be giving in my mind and it really helps me have a strong stance when the time comes.",
+        "I think, to have a constructive argument, one needs to be open-minded and supportive of others; otherwise, it would just be people shouting at each other.",
+        "Wow! It sounds like something I could make use of since I'm awful at standing by my beliefs when I'm contradicted. I get all nervous and start to stagger.",
+        "Oh Gosh! I usually say the things I regret just for the sake of winning that argument. Sometimes I feel I need to work on how to express my ideas in a respectful manner.",
+        "Well, I guess it's a branch of psychology. But I don't think you can draw precise conclusions. The direction of a conflict depends on the person you're arguing with."
+      ]
+    }
+  ]
+}

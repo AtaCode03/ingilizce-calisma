@@ -1,0 +1,82 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 74,
+      "stem": "Until the 17th century, the Ottoman Empire was one of the most powerful countries in the world. Then it dramatically lost its power because it failed to keep up with Europe's scientific and technological gains, especially in the 18th century. For successive sultans, development of the Empire's army was the top priority. To achieve this goal, many officers, scientists and experts, mostly from Europe, were brought in to aid the Ottoman modernisation. ---- Under Ottoman Sultan Mustafa III, the Royal School of Naval Engineering was established to educate chart masters and ship builders.",
+      "options": [
+        "A new artillery school was established by Sultan Mahmoud I, and Alexander Comte de Bonneval from France was named administrator.",
+        "The Ottoman ideology was further disseminated through a network of provincial centres in western and central Anatolia that hosted princes' courts.",
+        "After 1861, Turkish secondary education was affected by the telegraph as a number of technical high schools were opened.",
+        "The madrasas and all other religious schools maintained by the religious establishment were taken over by the Ministry of Education.",
+        "Foreign professors signed contracts obliging them to focus all of their activities on the requirements of their faculties."
+      ]
+    },
+    {
+      "num": 75,
+      "stem": "Game theory is the science of interactive decision-making. It was created in 1944 with the publication of John von Neumann and Oskar Morgenstern's Games and Economic Behavior. Widely hailed when it was published, the book became an instant classic. Its impact was enormous. ---- Soon afterward, applications, extensions, and modifications of the framework presented by Neumann and Morgenstern began to appear in other fields, including sociology, psychology, and through political science, international relations and security studies.",
+      "options": [
+        "In retrospect, it is not surprising that game theory was readily adapted into security studies.",
+        "Two states locked in an economic conflict, for instance, obviously have an interest in securing the best possible terms of trade.",
+        "A game can be thought of as any situation in which an outcome depends on the choices of two or more decision-makers.",
+        "Game theorists have developed a number of distinct ways to represent a game structure.",
+        "Almost immediately, game theory began to penetrate economics—as one might well expect."
+      ]
+    },
+    {
+      "num": 76,
+      "stem": "(I) In the late 18th century, the progressive increase in literacy throughout Britain, especially for the lower classes, created a greater demand for reading materials. (II) Books had been a luxury item, but pamphlets and very small books were sold cheaply. (III) Due to heavy working conditions, the lower classes had less leisure time to spend on reading although there was a significant increase in the literacy rate. (IV) The establishment of commercial lending libraries and reading societies made printed materials available to the educated poor at a small cost. (V) Journals and newspapers, which in Britain had been burdened with an expensive stamp tax, became widely available and circulated for free in lending libraries and coffeehouses.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 77,
+      "stem": "(I) Historically, humans have looked upon bats with fear and revulsion. (II) Laboratory and field studies have revealed much about the fascinating biology and behaviour of bats, though. (III) Many people now recognise that bats are not a menace to humans, and that they play integral roles in various ecosystems. (IV) Despite the shift in many peoples' attitudes toward bats, they are still persecuted in some regions: roosts are destroyed and forest habitats are logged. (V) The highest diversity of bat species occurs in the neotropics, where some localities have more species of bats than all other mammal species combined.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 78,
+      "stem": "(I) The contradictions, paradoxes and ironies of California are almost as immense as the state itself. (II) It is a state more blessed than any other with beautifully preserved natural landmarks, but one that also contains some of the ugliest urban sprawl in the country. (III) It is rich in history, and yet its people are among the most forward-looking in the US. (IV) It is more than three times the size of England and bigger than any US state except Alaska and Texas. (V) It is home to the highest point in the contiguous United States, Mount Whitney, and also the lowest point in the Western Hemisphere, Death Valley National Park, which sits almost 90 metres below sea level.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 79,
+      "stem": "(I) Over 200 million people worldwide are affected by vision loss due to degeneration of a layer of cells in the eyes called the retinal pigment epithelium (RPE). (II) But researchers have successfully transplanted human retinal cells into monkeys' eyes, giving hope for this method as a treatment for blindness. (III) Using stem cells could provide an unlimited source of transplants, and could ensure that the transplants are matched to the recipients, the researchers say. (IV) In this proof-of-concept study, an international group of scientists took stem cells from the donated eyes of human adults and turned them into retinal cells. (V) They then transplanted these cells into the eyes of monkeys, where they survived for three months with no serious side effects, such as attack from the immune system or light sensitivity.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 80,
+      "stem": "(I) Intrapersonal intelligence is characterised by the ability to access and understand one's own internal experiences, including a range of emotions, and to draw on internal experiences as a means of making decisions about, and guiding, one's behaviour. (II) People with strong intrapersonal intelligence also have an accurate understanding of how they fit in relation to other people and have a strong sense of self. (III) They have the ability to be both creative and intimate, and they possess the capacity to be alone. (IV) As is the case with interpersonal intelligence, the frontal lobe is involved with personality. (V) Because this particular intelligence is psychically manifested, language, music, or other creative expression is often used to describe the experiences of an intrapersonally intelligent person.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    }
+  ]
+}

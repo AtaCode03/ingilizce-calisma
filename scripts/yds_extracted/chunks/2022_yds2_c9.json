@@ -1,0 +1,82 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 74,
+      "stem": "One of the distinguishing characteristics of human beings is that they have always been mobile. From its origins on the African continent, the human species has traversed the earth and populated every continent but Antarctica. ---- Radical changes came in the 19th century with the invention of steam-powered locomotives, and towards the end of the century, the first automobiles powered by internal combustion engines were created in several industrially developed countries.",
+      "options": [
+        "For most of human existence, land travel was entirely dependent on human and animal muscle power.",
+        "Car ownership has expanded to such an extent that in many industrial nations the ratio of cars to people exceeds one to two.",
+        "The automobile is a prime example of how the aggregated pursuit of individual freedom can produce the opposite result.",
+        "Early motorists eagerly took advantage of such freedom, embarking on long journeys despite miserable road conditions.",
+        "People acquire and use cars to enhance their mobility, but when they do so in large numbers the result is heavy traffic."
+      ]
+    },
+    {
+      "num": 75,
+      "stem": "Our eyes have a single lens, which focuses light onto a curved screen called a retina. All mammals have eyes like these, and so do other vertebrates or animals with backbones. Because we have two eyes, we see the same scene from slightly different viewpoints, and this enables us to judge depth. This is very important for animals that hunt, which is why almost all of them have forward-pointing eyes as well. ---- This allows them to keep a lookout all around, so that they get the earliest possible warning of approaching danger. Chameleons get the best of both worlds. Their eyes can swivel independently, so they can look in two quite different directions at once.",
+      "options": [
+        "But we are not alone because like humans, many animals rely on the two senses.",
+        "Eyes like these are no good for telling the difference between light and dark.",
+        "Plant-eaters, on the other hand, often have eyes that point sideways.",
+        "They gather light and then focus it, so the animal can form an image of the surrounding scene.",
+        "A human eye has up to 200,000 receptors, but some birds have five times more."
+      ]
+    },
+    {
+      "num": 76,
+      "stem": "(I) The casual visitor to Istanbul, especially if one comes in the summer, might find it difficult to believe that the Bosphorus can be a dangerous body of water. (II) Yet, anyone who has observed its erratic currents and counter-currents, the various winds that aid or hinder navigation, or the dense fogs that cover it, will realise that it is indeed a part of the treacherous sea. (III) The frequent sharp and unexpected bends in the Bosphorus Strait, and the occasional storms can make the passage quite difficult at times. (IV) Nearly every year, ships collide with one another on the Bosphorus or run aground on its banks, smashing into the houses along its shores. (V) Since it is an international waterway, the Bosphorus Strait is busy day and night with traffic from cargo ships, oil-tankers, and cruise ships as well as local ferries and fishing boats.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 77,
+      "stem": "(I) When humans first gave up the dangerous and uncertain life of the hunter and gatherer for the more predictable and stable life of the farmer and herder, the change in human society was so significant that it justly has been called the Neolithic Revolution. (II) This fundamental change in the nature of daily life first occurred in Mesopotamia – a Greek word that means ‘the land between the rivers’. (III) Mesopotamia is at the core of the region often called the Fertile Crescent, a land mass that forms a huge arc from the mountainous border between Turkey and Syria through Iraq to Iran’s Zagros Mountains. (IV) There, humans first learned how to use the wheel and the plow and how to control floods and construct irrigation canals, which paved the way for the Neolithic Revolution. (V) As the region that gave birth to three of the world’s great modern faiths – Judaism, Christianity, and Islam – the Near East has long been of interest to historians.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 78,
+      "stem": "(I) In midlife, the sense of self is much more defined than it was in earlier periods. (II) A good deal of life has already been lived, and the unfolding of that life has cemented the adult's sense of who they are, where they have been, and where they are likely to go. (III) Because of this, middle-aged adults are likely to have a greater sense of self-assurance than adolescents and younger adults. (IV) Likewise, middle aged adults are often surprised by the speed that the present retreats into the past. (V) To the extent that adults have had experiences of success, of mastering challenges, and accomplishing goals, they have also made gains in confidence.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 79,
+      "stem": "(I) The obi (OH-bee) is the waist wrapper that is always worn with the kimono and is essential to Japanese dress. (II) The kimono, a long robe with wide sleeves worn as an outer garment, has no fastenings of its own. (III) The wider and more decorated obi became fashionable in the eighteenth century. (IV) A kimono's length can be adjusted by how much it is folded over when the obi is tied and its width can be varied by how much it is wrapped and how tightly the obi is tied. (V) The obi adds padding to the middle so that the body is tubular looking, the preferred silhouette in Japan.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 80,
+      "stem": "(I) Thanks to conservation efforts, wild tiger numbers are increasing in Bhutan, China, India, Nepal, and Russia, the WWF reports. (II) Poaching for fur and destruction of habitat have greatly reduced tiger populations and it has been placed on the endangered species list. (III) The boost in numbers has been particularly promising in India where the estimated number of animals has more than doubled, up to 3,350 since 2006. (IV) “Ten years ago, tigers were in such a perilous state, that there was a very real risk of them becoming extinct in the wild,” said Becci May, regional manager at WWF UK. (V) This is an achievement that not only offers a future for tigers in the wild, but for the landscapes they inhabit and the communities living alongside this iconic big cat.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    }
+  ]
+}

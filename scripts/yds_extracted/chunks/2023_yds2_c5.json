@@ -1,0 +1,102 @@
+{
+  "passages": [
+    {
+      "id": "p43_46",
+      "text": "There is currently no single test that can be given to diagnose Attention Deficit Hyperactivity Disorder (ADHD). Since some biological and psychological disorders can appear similar to ADHD, these should be taken into consideration and ruled out before a diagnosis of ADHD is made. A comprehensive evaluation is necessary to establish a diagnosis of ADHD. This includes information and observations from parents, teachers, school psychologists, and pediatricians. Parents see their children at home and in small social groups. Classroom teachers can be of assistance since they see how well children perform school work and how children interact with their peers. School psychologists can make behavioural observations in multiple settings and interview the child. Pediatricians provide needed medical information. Completion of behavioural checklists is also part of a comprehensive evaluation. The checklists rate the seriousness of ADHD symptoms and are completed by primary caregivers such as parents or guardians and classroom teachers. Items on the checklist include behaviours such as having no sense of fair play, temper outbursts, unpredictable behaviour, and excessive demands for attention. In addition to this information, a thorough evaluation is needed of the child’s current level of academic, social, and emotional functioning. Careful consideration and review of all the information gathered is needed before the evaluation is complete."
+    },
+    {
+      "id": "p47_50",
+      "text": "Many birds treated at an Australian animal hospital are carrying chlamydia. The discovery raises concerns about spillover to people and other animals. Human chlamydia is caused by infection with bacteria called Chlamydia trachomatis. Birds can be infected with a similar strain called Chlamydia psittaci that causes a flu-like illness and can spread to people. C. psittaci has been detected in more than 460 bird species globally, but little is known about the prevalence of chlamydia in Australian birds. To investigate, Martina Jelocnik, at the University of the Sunshine Coast, in Queensland, Australia, and her colleagues, tested 564 birds belonging to 107 species that were admitted to a wildlife hospital in Beerwah, Queensland. In total, 29 percent of the birds tested positive to chlamydia. Some were infected with C. psittaci and some with Chlamydia pecorum, a strain that typically affects koalas. Three strains not previously seen in Australia – Chlamydia abortus, Chlamydia ibidis, and Chlamydia pneumoniae – were also detected, as were three strains that are new to science. There are already some reports of C. psittaci spreading from Australian birds into people. In one case, 16 people contracted the bacteria through exposure to bird droppings while gardening, and one died. “At this stage, the health consequences of the new findings are unclear,” says Jelocnik. “We’re at the initial stages of tackling the issue of chlamydia, and we only have a very limited understanding of what causes the disease,” she suggests."
+    }
+  ],
+  "questions": [
+    {
+      "num": 43,
+      "stem": "It is clear from the passage that the diagnosis of ADHD requires ----.",
+      "options": [
+        "the patient to be first diagnosed with a particular biological or psychological disorder",
+        "the patient to undergo tests that are actually used to diagnose different disorders",
+        "a deeper understanding of the biological factors that lead to ADHD",
+        "the elimination of other disorders that can produce similar symptoms",
+        "the evaluation of the biological and psychological phenomena affecting it"
+      ]
+    },
+    {
+      "num": 44,
+      "stem": "According to the passage, what is the function of behavioural checklists?",
+      "options": [
+        "To determine the severity of ADHD symptoms through the observation of various behaviours",
+        "To provide teachers with assistance in handling children with ADHD",
+        "To confirm how ADHD complicates other disorders",
+        "To help improve the academic performance of children with ADHD",
+        "To enable caregivers to provide emotional, social, and academic support for children with ADHD"
+      ]
+    },
+    {
+      "num": 45,
+      "stem": "The passage mainly emphasises that ----.",
+      "options": [
+        "diagnosing ADHD requires the collaborative work of the parties involved",
+        "a team of professionals are needed to increase the chances of treating ADHD",
+        "primary caregivers who handle children with ADHD face many challenges",
+        "the underlying causes of ADHD change dramatically from child to child",
+        "the severity of ADHD symptoms may be lessened despite poor academic performance"
+      ]
+    },
+    {
+      "num": 46,
+      "stem": "Which could be the best title for the passage?",
+      "options": [
+        "Does ADHD Have Symptoms Mistaken for Other Disorders?",
+        "Why is the Diagnosis of ADHD a Complex Process?",
+        "How Should Caregivers Behave towards Children with ADHD?",
+        "Does ADHD Have a Big Impact on School Success?",
+        "How Do Children with ADHD Differ from Their Peers?"
+      ]
+    },
+    {
+      "num": 47,
+      "stem": "It is pointed out in the passage that C. psittaci ----.",
+      "options": [
+        "is a strain which researchers have failed to detect whether it affects people and causes death",
+        "is mainly found in Australian birds and thought to spread to other birds in different parts of the world",
+        "has led to the discovery of some new strains, which are also deadly in some other animals",
+        "is a type of bacteria that could also attack people when contracted from infected birds",
+        "causes a flu-like illness, which have been observed in 460 bird species throughout Australia"
+      ]
+    },
+    {
+      "num": 48,
+      "stem": "The study conducted by Jelocnik has revealed that ----.",
+      "options": [
+        "the global spread of C. psittaci has largely been caused by Australian birds",
+        "psittaci is particularly observed in birds when they are in contact with other animals",
+        "the strains that have been newly discovered in Australia have infected people as well",
+        "many birds contracted C. psittaci after they were admitted to the wildlife hospital in Beerwah",
+        "some birds have been infected by the same strain that strikes koalas"
+      ]
+    },
+    {
+      "num": 49,
+      "stem": "It can be understood from the passage that Jelocnik ----.",
+      "options": [
+        "has proved that C. psittaci is fatal for infected people while newly-found strains pose no serious risk to human health",
+        "has found out that birds could also be infected by C. trachomatis, which is responsible for human chlamydia",
+        "has identified new strains of bacteria in Australia, which have also not been observed in the entire world before",
+        "has analysed bird droppings to determine which of the newly-found strains is more prevalent in Australian birds",
+        "has discovered some new strains of bacteria in koalas, which can also result in death in humans"
+      ]
+    },
+    {
+      "num": 50,
+      "stem": "Which could be inferred from the passage?",
+      "options": [
+        "Newly-detected strains in birds have spread to other animals at an alarming rate, so the issue of chlamydia must be tackled globally.",
+        "The detection of new strains all around the world has heightened concerns about spillover to people in particular.",
+        "Researchers have been able to handle only a very small part of the problem of chlamydia so far.",
+        "The reports of C. psittaci spreading from Australian birds into people show that most of the cases were seen in Queensland.",
+        "The discovery of novel bacteria eases worries since they have not been proven to be lethal."
+      ]
+    }
+  ]
+}

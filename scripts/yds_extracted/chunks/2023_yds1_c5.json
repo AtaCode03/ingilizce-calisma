@@ -1,0 +1,150 @@
+{
+  "passages": [
+    {
+      "id": "p43_46",
+      "text": "Rome's 11 aqueducts, some extending for more than 80 kilometres, transported enough water to feed the city's 591 public fountains, as well as countless private residences. However, experts have long been divided about how much water each aqueduct could actually convey. \"Many assumptions have been made based on some pretty unreliable ancient data concerning the size of the flows of Rome's aqueducts, giving some very inflated figures,\" says archaeologist Duncan Keenan-Jones of the University of Glasgow. \"We thought it was important to adopt a more scientific approach.\" Keenan-Jones is part of a team of scientists who evaluated the amount of residual mineral deposits in the Anio Novus aqueduct to accurately gauge the depth and flow rate of water. By analysing travertine –a type of limestone deposit– that was left on the aqueduct's interior walls and floor, the researchers calculated a flow rate of between 100,000 and 150,000 cubic meters per day, a number below traditional estimates. The amount of water actually reaching the city was hindered by the build-up of travertine on the aqueduct's interior, which considerably lessened the flow. \"Our work has shown that often, even shortly after the aqueducts were built, the flow rates were well below the capacity estimates,\" says Keenan-Jones. \"Ancient Rome had a lot of water, but not nearly as much as has often been claimed.\""
+    },
+    {
+      "id": "p47_50",
+      "text": "A persuasive message should have its greatest impact just after it is presented. It is counter-intuitive to think that its power might increase with the passage of time, and yet this is precisely what the sleeper effect suggests. An early finding in the Yale attitude changing programme was that films promoting more positive attitudes among American soldiers towards their British allies in the Second World War became more effective well after they had been viewed. Kelman and Howland reasoned that we initially associate the conclusion of a message with the quality of its argument and other cues such as the credibility of its source. Of these, memory of the argument becomes more enduring as time goes by. Were we to take a measure of the impact of an extreme message about a month later, the sleeper effect predicts that the less credible source would probably be as persuasive as the more credible source: the message survives but the source does not. Crano and Prislin have described the sleeper effect, usually associated with studies in mass communication, as an \"old chestnut\". Its reliability has long been questioned, but it has been replicated under quite strict conditions."
+    },
+    {
+      "id": "p51_54",
+      "text": "Throughout its history, the fertile region situated at the heart of central Europe, known today as Germany, has attracted repeated waves of migrants. With few natural barriers to the movement of peoples, it has been home to a variety of cultures. The most widespread and advanced culture that called Germany home during the prehistoric period was the Celts, a remarkable people who came to the region at some point during the Bronze Age and remained there until the classical period, when Greek and Roman writers described their civilisation. While their origins are obscure, some scholars argue that a people known as the Urnfeld culture, because they cremated their dead and buried them in urns, may have been the ancestors of the Celts who lived in central Europe. The Celts were a tribal society geared toward war. Celtic warriors, led by an aggressive military aristocracy, were feared throughout the classical world for the ferocity of their attacks and frequency of their raids. Their society was tribal and clan-based, founded upon a rigid hierarchy of warrior aristocrats, druids (practitioners of a mysterious animist religion), and commoners. Interestingly, Celtic women enjoyed more autonomy than either their Roman or Greek contemporaries, serving as warriors and even as rulers in some cases."
+    }
+  ],
+  "questions": [
+    {
+      "num": 43,
+      "stem": "Which of the following is true according to the passage?",
+      "options": [
+        "Residents in Rome kept records of their water consumption, which has allowed to make precise presumptions.",
+        "Roman engineers were aware of the fact that the amount of water was in decrease due to accumulation of travertine.",
+        "Experts have shared dissimilar opinions about the amount of water transported through each aqueduct.",
+        "In Rome, public fountains had the biggest share in the consumption of water resources.",
+        "The previous data combined with more scientific methods and approaches ensured the success of Duncan Keenan-Jones' study."
+      ]
+    },
+    {
+      "num": 44,
+      "stem": "According to the passage, water flowing through a channel ----.",
+      "options": [
+        "creates sediments which are formed on account of the materials used in aqueduct's structure",
+        "may leave some traces that might be used later on to make some estimates regarding the channels' capacity",
+        "will erode the materials that convey the water to the private residences in the course of time",
+        "can be measured precisely just by looking at an aqueduct's maximum water transport capacity",
+        "will become richer in minerals as the channel transporting it gets longer"
+      ]
+    },
+    {
+      "num": 45,
+      "stem": "The water flow rate assumptions based on ancient data is much higher than the assumptions based on more scientific approaches because ----.",
+      "options": [
+        "modern civil engineering allows building of more efficient water transportation systems",
+        "Roman citizens had different water consumption habits in the past",
+        "the composition of water was different at the time of the calculations",
+        "water resources around the city were irregular at those times",
+        "the former did not take travertine formation into consideration"
+      ]
+    },
+    {
+      "num": 46,
+      "stem": "The underlined word 'gauge' in the passage is closest in meaning to ----.",
+      "options": [
+        "stimulate",
+        "measure",
+        "alter",
+        "accelerate",
+        "compensate"
+      ]
+    },
+    {
+      "num": 47,
+      "stem": "According to the passage, the sleeper effect indicates that ----.",
+      "options": [
+        "the initial effect of a message fades away as time goes by",
+        "powerful messages need to be conveyed immediately",
+        "a straightforward message is the most persuasive one",
+        "as time passes, the exact message is better understood",
+        "in time, the impact of a message becomes more powerful"
+      ]
+    },
+    {
+      "num": 48,
+      "stem": "Why does the author mention the findings of the Yale attitude changing programme?",
+      "options": [
+        "To provide supportive evidence for the sleeper effect theory",
+        "To exemplify the sympathetic attitude of the American soldiers",
+        "To mention an effective military tactic used in World War II",
+        "To emphasise the impact of films on morale during a war",
+        "To show the importance of positive attitudes among allies"
+      ]
+    },
+    {
+      "num": 49,
+      "stem": "The underlined word 'enduring' in the passage is closest in meaning to ----.",
+      "options": [
+        "recurring",
+        "lasting",
+        "concealed",
+        "realistic",
+        "widespread"
+      ]
+    },
+    {
+      "num": 50,
+      "stem": "Based on the sleeper effect, in the long run, the credibility of the source ----.",
+      "options": [
+        "is not as important as the quality of the argument presented",
+        "becomes less influential compared to the recollection of the event",
+        "determines the credibility of the message that was conveyed",
+        "needs to be established by replicating the study under strict conditions",
+        "is more significant than what is remembered about the occasion"
+      ]
+    },
+    {
+      "num": 51,
+      "stem": "According to the passage, the territory of modern Germany ----.",
+      "options": [
+        "has always been barren and its people were unwelcoming towards migrants",
+        "attracted many waves of migration because of its dense population",
+        "has a rich cultural heritage due to its varied migrant background",
+        "moved from the fertile territory to the central regions of the continent",
+        "has natural barriers that made the migration challenging"
+      ]
+    },
+    {
+      "num": 52,
+      "stem": "As some scholars claim, the Celts, who inhabited Germany, ----.",
+      "options": [
+        "may have been the descendants of the Urnfeld culture which adopted the method of burning and burying their dead in urns",
+        "described Greek and Roman civilisations in their records, which have come down to the present time in buried urns",
+        "were widely accepted as the most developed culture of their time because of their tribal society structure",
+        "had to move from one region to the other from the Bronze Age until the classical period, when they settled in Europe",
+        "used to cremate their dead just as it was done in the Urnfeld culture"
+      ]
+    },
+    {
+      "num": 53,
+      "stem": "It is pointed out in the passage that the Celts ----.",
+      "options": [
+        "escaped wars and attacks because of their weak military clans that usually consisted of aristocracy",
+        "had a tribal social structure that dismisses the ones who were not able to fight",
+        "allowed their women to participate in wars that were basically against the aristocratic warriors",
+        "started to disappear after attacks and frequent raids into their territories during the classical era",
+        "had a particular strict aristocratic social structure and fought often"
+      ]
+    },
+    {
+      "num": 54,
+      "stem": "One can conclude from the passage that today's Germany ----.",
+      "options": [
+        "was mainly established by the cultures represented in detail by the Celtic and Urnfeld historians",
+        "still preserves the Celtic culture that first originated on this territory before the Bronze Age",
+        "has been home to several different cultures, one of which was the Celtic culture with its fearsome warriors",
+        "used to be the location of Urnfeld culture, which was feared for their violent attacks on the Celts",
+        "is believed to have been home simultaneously to the Celtic culture and the Urnfeld culture"
+      ]
+    }
+  ]
+}

@@ -23,10 +23,27 @@ def norm_title(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+OCR_REPLACEMENTS = [
+    ("Lord Bath. & is about 400 years old.", "Lord Bath. It is about 400 years old."),
+    ("Come lo ihc Old England Restaurant in Nailsca", "Come to the Old England Restaurant in Nailsea"),
+    ("Do you want lo book a table?", "Do you want to book a table?"),
+    ("Nailsca, near Bristol", "Nailsea, near Bristol"),
+    ("Our meals arc fantastic. They arc", "Our meals are fantastic. They are"),
+    ("have a good lime with", "have a good time with"),
+    ("Whi^h to more economical", "Which is more economical"),
+    ("correcl|y a nd satisfactorliy", "correctly and satisfactorily"),
+    ("envnonmenta;afety", "environmental safety"),
+    ("Why ar* the meals", "Why are the meals"),
+]
+
+
 def clean_ocr_text(s: str) -> str:
     s = re.sub(r"\s+", " ", s).strip()
     s = s.replace(" ,", ",").replace(" .", ".").replace(" ;", ";").replace(" ?", "?").replace(" !", "!")
     s = re.sub(r"(______\s*)+", "______ ", s)
+    for bad, good in OCR_REPLACEMENTS:
+        if bad in s:
+            s = s.replace(bad, good)
     return s.strip()
 
 
@@ -181,6 +198,12 @@ def extract_page_lines(page: fitz.Page, pdf_pno: int, book_page: int | None) -> 
                     "maxGap": max_gap,
                 }
             )
+    if pdf_pno == 18:
+        top = sorted([r for r in lines if r["y0"] < 100], key=lambda r: (round(r["y0"] / 4.0), r["x0"]))
+        left_col = sorted([r for r in lines if 100 <= r["y0"] < 470 and r["x0"] < 300], key=lambda r: (round(r["y0"] / 4.0), r["x0"]))
+        right_col = sorted([r for r in lines if 100 <= r["y0"] < 470 and r["x0"] >= 300], key=lambda r: (round(r["y0"] / 4.0), r["x0"]))
+        bottom = sorted([r for r in lines if r["y0"] >= 470], key=lambda r: (round(r["y0"] / 4.0), r["x0"]))
+        return top + left_col + right_col + bottom
     lines.sort(key=lambda r: (round(r["y0"] / 4.0), r["x0"]))
     return lines
 
@@ -236,22 +259,24 @@ def find_passage_starts(all_lines: list[dict], toc: list[dict]) -> list[dict]:
 
 
 def strip_margin_line_numbers(lines: list[dict]) -> list[dict]:
-    # Yalnızca soru olmayan gövde satırlarının sol marjını baz al (soru numaraları x'i aşağı çekmesin)
-    body_xs = [
-        ln["x0"]
-        for ln in lines
-        if len(ln["text"]) > 25 and not re.match(r"^(\d{1,2}|[a-e]|i{1,3}|iv)\s*[.)]", ln["text"].strip())
-    ]
-    if not body_xs:
-        return lines
-    body_xs.sort()
-    base_x = body_xs[len(body_xs) // 2]
+    # Sayfa bazında sol marj hesapla (tek/çift sayfa tarama kayması kenar numaralarını kaçırmasın)
+    by_page: dict[int, list[float]] = {}
+    for ln in lines:
+        if len(ln["text"]) > 25 and not re.match(r"^(\d{1,2}|[a-e]|i{1,3}|iv)\s*[.)]", ln["text"].strip()):
+            by_page.setdefault(ln["pdfPage"], []).append(ln["x0"])
+
+    page_base: dict[int, float] = {}
+    for pno, xs in by_page.items():
+        xs.sort()
+        page_base[pno] = xs[len(xs) // 2]
+
     out = []
     for ln in lines:
         t = ln["text"].strip()
-        if re.match(r"^\d{1,3}$", t) and ln["size"] < 20:
+        base_x = page_base.get(ln["pdfPage"])
+        if base_x is not None and re.match(r"^\d{1,3}$", t) and ln["size"] < 20:
             val = int(t)
-            if val % 5 == 0 and val <= 150 and ln["x0"] < base_x - 12:
+            if val % 5 == 0 and 5 <= val <= 150 and ln["x0"] < base_x - 10:
                 continue
         out.append(ln)
     return out
@@ -430,7 +455,18 @@ def parse_question_lines(q_lines: list[dict]) -> list[dict]:
         nonlocal cur_q
         if cur_q:
             cur_q["q"] = clean_ocr_text(cur_q["q"])
-            cur_q["options"] = [clean_ocr_text(o) for o in cur_q["options"]]
+            expanded_opts = []
+            for o in cur_q["options"]:
+                cleaned = re.sub(r"\s*______\s*(?=[a-e]\)\s)", " ", clean_ocr_text(o))
+                parts = [pt.strip() for pt in re.split(r"\s+(?=[a-e]\)\s)", cleaned) if pt.strip()]
+                if len(parts) >= 2:
+                    expanded_opts.extend(re.sub(r"\s*______\s*$", "", pt).strip() for pt in parts)
+                else:
+                    expanded_opts.append(clean_ocr_text(o))
+            cur_q["options"] = expanded_opts
+            if len(cur_q["options"]) == 1:
+                cur_q["q"] = clean_ocr_text(cur_q["q"] + " " + cur_q["options"][0])
+                cur_q["options"] = []
             if not cur_q["options"] and "tf" in classify_skill("", cur_sec["instruction"]):
                 cur_q["type"] = "tf"
                 cur_q["options"] = ["T (True)", "F (False)"]
@@ -447,8 +483,28 @@ def parse_question_lines(q_lines: list[dict]) -> list[dict]:
         if not t:
             continue
 
-        # A. / B. / C. bölüm başlığı
-        m_sec = re.match(r"^([A-F])\.\s*(.*)$", t)
+        # A. / B. / C. bölüm başlığı (OCR bazen ',' kullanır veya önceki soruya yapıştırır)
+        m_inline_sec = re.search(
+            r"\.?\s*([A-F])[.,]\s+((?:Mark|Answer|Choose|Complete|Fill|Match|Read|Write|Find|Study|What do|Below)\b.*)$",
+            t,
+        )
+        if m_inline_sec and m_inline_sec.start() > 0:
+            prefix_t = t[: m_inline_sec.start()].strip()
+            if prefix_t and cur_q is not None:
+                if cur_q["options"]:
+                    cur_q["options"][-1] += " " + prefix_t
+                else:
+                    cur_q["q"] = (cur_q["q"] + " " + prefix_t).strip()
+            flush_q()
+            push_sec()
+            cur_sec["label"] = m_inline_sec.group(1)
+            cur_sec["instruction"] = m_inline_sec.group(2).strip()
+            in_events_list = False
+            continue
+
+        m_sec = re.match(r"^([A-F])[.,]\s*((?:Mark|Answer|Choose|Complete|Fill|Match|Read|Write|Find|Study|What do|Below)\b.*)$", t)
+        if not m_sec:
+            m_sec = re.match(r"^([A-F])\.\s*(.*)$", t)
         if m_sec and not re.match(r"^(A\.M\.|P\.M\.|U\.S\.)", t, re.I) and (len(t) <= 3 or re.match(r"^[A-Z]", m_sec.group(2))):
             flush_q()
             push_sec()
@@ -695,6 +751,7 @@ def main():
         p_obj["chapter"] = f"Texts {band_start}–{band_end}"
         passages.append(p_obj)
 
+    passages = [p for p in passages if any(s["items"] for s in p["sections"])]
     ak = parse_answer_keys(doc, toc)
     attach_answers(passages, ak)
 

@@ -1,0 +1,102 @@
+{
+  "passages": [
+    {
+      "id": "p55_58",
+      "text": "Yoga can be performed by those of any age and condition, although not all poses should be attempted by everyone. All that is needed is a flat surface large enough to stretch out on, a mat or towel, and enough overhead space to fully raise the arms. It is a good activity for those who cannot go to gyms, who do not like other forms of exercise, or have very busy schedules. Teachers recommend waiting three or more hours after meals. Loose and comfortable clothing should be worn. People with injuries, medical conditions, or spinal problems should consult a doctor before beginning yoga. Those with medical conditions should find a teacher who is willing to give them individual attention. Pregnant women can benefit from yoga, but should always be guided by an experienced teacher. Certain yoga positions should not be performed with a fever. Beginners should exercise with care and concentration when performing yoga postures, and not try to stretch too much too quickly, as injury could result. Some yoga postures, like the headstand and full lotus position, can be difficult and require strength, flexibility, and gradual preparation, so beginners should get the help of a teacher before attempting them."
+    },
+    {
+      "id": "p59_62",
+      "text": "To produce foods that meet consumer needs, food manufacturers need to know the relative contributions of the various sensory qualities – tastes, odours, and textures – to the flavour of foods. Arguably, until this is known, it is difficult if not impossible to understand the consumers’ responses to the product. Such information can be used to guide product development and ensure a quality product by allowing measurement of the effects of different production methods, changes in ingredients, and storage. The process of describing and measuring the sensory qualities of foods and beverages is known as descriptive analysis (DA). To perform DA, small panels of typically ten or twelve individuals receive extensive training. For a long period of time, the panellists try to learn to be consistent in their use of specific labels to describe sensory qualities. Such a training is necessary because of our generally poor ability to identify odours and flavours. Even with common food flavours, correct identification can be as low as 50 percent. Despite being able to say that an odour or flavour is highly familiar, we are often at a loss to identify the correct name. This has been labelled the ‘tip of the nose’ phenomenon. In addition, to describe texture qualities, an entire vocabulary must be learned and applied appropriately. Importantly, training allows ‘concept alignment’ – essentially an agreement as to the meaning of sensory descriptors and what constitutes examples of the concept. For example, the panel might need to agree that the term ‘lemon odour’ refers to the odour of fresh lemon juice but not that of lemonade."
+    }
+  ],
+  "questions": [
+    {
+      "num": 55,
+      "stem": "According to the passage, yoga ----.",
+      "options": [
+        "should not be performed by anyone without consulting a doctor",
+        "provides its fans with the chance to try each position without limitations",
+        "can be performed much better when the stomach is full",
+        "includes positions that should be performed with care to avoid injury",
+        "should be avoided by people with medical problems"
+      ]
+    },
+    {
+      "num": 56,
+      "stem": "Which of the following does the author not focus on in the passage?",
+      "options": [
+        "The yoga postures that need special attention",
+        "How people with special conditions should behave while doing yoga",
+        "Who should be accompanied by an expert during sessions",
+        "What less experienced yoga performers should do",
+        "An age-based classification of yoga positions"
+      ]
+    },
+    {
+      "num": 57,
+      "stem": "Which of the following could be inferred about the nature of yoga?",
+      "options": [
+        "For yoga to be more effective, it is wise to use some specialised equipment essential for this form of exercise.",
+        "Yoga is a highly accessible exercise which appears appropriate for people from all walks of life.",
+        "There are certain questions about when yoga should be done so as to make the most of it.",
+        "Yoga performers benefit from this exercise enormously if they wear tightly fitting outfit during the sessions.",
+        "Yoga might be more appropriate for those who lead a less active life with lots of free time."
+      ]
+    },
+    {
+      "num": 58,
+      "stem": "Which of the following could be the best title for this passage?",
+      "options": [
+        "How to Organise Yoga Sessions",
+        "Useful Tips for a Smooth Start to Yoga",
+        "Preparing Your Body for Yoga Sessions",
+        "How to Perform Yoga Postures",
+        "Self-Imposed Restrictions on Yoga"
+      ]
+    },
+    {
+      "num": 59,
+      "stem": "According to the passage, in order to design products for consumer needs, food manufacturers need to ----.",
+      "options": [
+        "examine the role of sensory qualities in determining the flavour of foods",
+        "come up with different production methods to enhance the quality of foods",
+        "make the processes involved in food production available to consumers",
+        "enrich the flavour of foods by changing particular ingredients",
+        "create a system where consumers can give feedback on the quality foods"
+      ]
+    },
+    {
+      "num": 60,
+      "stem": "Which of the following is true about descriptive analysis?",
+      "options": [
+        "Correct identification of sensory qualities can take time because it requires comprehensive training.",
+        "A limited number of people designated for each panel prevents obtaining accurate results from the analysis.",
+        "Panellists are selected from individuals who have prior knowledge about product development.",
+        "Accurate labelling of food odours and flavours depends on the quality of foods and beverages.",
+        "The training for the analysis falls short in providing guidance on how to label some sensory qualities."
+      ]
+    },
+    {
+      "num": 61,
+      "stem": "The ‘tip of the nose’ phenomenon is used when ----.",
+      "options": [
+        "panellists cannot decide on how to describe the texture of a familiar food",
+        "targeted consumers do not accurately predict the taste or odour of a certain food",
+        "the product under analysis possesses a very strong scent",
+        "the sensory descriptors do not match the features of a product",
+        "panellists fail to correctly name an odour or flavour despite finding it familiar"
+      ]
+    },
+    {
+      "num": 62,
+      "stem": "What is the main purpose of the passage?",
+      "options": [
+        "To provide information on how an analysis of sensory qualities helps make economic profits",
+        "To argue over the best way to enhance customer satisfaction for foods and beverages",
+        "To discuss how to improve the accuracy level of the descriptive analysis",
+        "To predict the potential benefits of analysing sensory qualities of foods and beverages",
+        "To introduce a method to understand consumers’ needs regarding food products"
+      ]
+    }
+  ]
+}

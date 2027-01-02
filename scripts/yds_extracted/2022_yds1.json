@@ -1,0 +1,893 @@
+{
+  "passages": {
+    "p17_21": "Mercury is the least explored of the rocky planets. (17)---- technical difficulties, the planet has been visited by just two missions to date: Mariner 10 in the mid-1970s and the more recent Messenger spacecraft, which studied Mercury from orbit. Spacecraft (18)---- extremely fast to get to Mercury. When they reach the planet, they must suddenly slow down enough to get into orbit just as the Sun's gravity is trying to accelerate them even more. In addition, the Sun's pull is so strong near Mercury that orbits around the planet are unstable, and (19)---- to the Sun makes it hard for spacecraft to maintain a stable temperature. (20)----, Mariner 10 and Messenger have reached the planet successfully and studied its features and properties. A third major mission, the joint European–Japanese BepiColombo, may reveal more (21)---- this intriguing planet.",
+    "p22_26": "The heart mystified ancient physicians. (22)---- all cultures recognised the relationship between the heart and life itself, they differed vastly in their interpretations of what that relationship was. The Egyptians held the heart to be the base of intellect and emotion in life and the measure of that life's worth with a person's passage (23)---- the afterworld. Mesopotamian and Sumerian physicians used medical herbs and botanicals to treat ailments (24)---- pounding of the pulse and heart weakness. Ancient Chinese physicians speculated that the heart circulated all of the body's (25)---- substances, including air, through a complex network of vessels and passageways. Within the tenets of primitive Chinese medicine, the pulse spoke to the physician, its rhythms and patterns (26)---- the story of the body's health and illnesses.",
+    "p43_46": "Recreation is not neutral in its impact on ecosystems. The educational, physical, and mental health effects on individuals engaged in recreation on forest lands can have positive effects on sustainability of environmental and natural resources. Likewise, recreation can be detrimental. Wildlife can be adversely affected, as in some instances of harassment by off-road vehicle users, and of traffic on recreational road. Campsites and campgrounds can be expanded, resulting in the loss of vegetation and soil absorbency. Trees and other vegetation can be chopped down for firewood. Trails and roads can be impacted by use such that they fail and lead to problems of soil erosion and stream and lake pollution. Campers can introduce soap and other pollutants into lakes and streams. The sheer volume of recreational use means that people cover much of the landscape with recreational activity, and without careful and considered use, significant impacts to the environment can occur. A major challenge for forestland managers is to help people achieve their recreational goals, but in ways that minimise negative impacts on ecosystems. Many activities, from educational programs to the design of facilities, can be effective in this work. The benefits-based management paradigm helps focus on the benefits that are to be realised and the appropriate supportive management techniques.",
+    "p47_50": "Svante August Arrhenius was a Swedish chemist and one of the founders of the science of physical chemistry. At the age of three, Arrhenius taught himself to read, despite his parents' wishes, and by watching his father's addition of numbers in his account books, became an arithmetical prodigy. This amazing scientist was the first person to predict what the future atmosphere might look like in the wake of the Industrial Revolution. He spent many of his days (and likely nights) at the end of the 19th century calculating how the carbon released by burning coal (the major source of fuel at the time) might actually change the atmospheric carbon balance. In the end, he calculated that humanity could double the concentration of atmospheric carbon — in 3,000 years. The fact that Earth is now closing in on doubling that concentration just over 100 years after Arrhenius made his calculations has nothing to do with this great visionary's grasp of chemistry or math — it has everything to do with the fact that he had to base estimates on what he knew. The internal combustion engine was only a speculative invention, with none in use. No cars were on the road, and Arrhenius certainly had no idea about traffic jams, drive-through windows, or airplanes. Who could have imagined today’s level of fossil-fuel consumption 100 years ago?",
+    "p51_54": "Applied to various materials across many industries, nanotechnology is the science of the very small. Originally, it dealt with the engineering of nanoparticles to build mechanisms on an atomic level, but this has become only one definition, now referred to as MNT, or molecular nanotechnology. The meaning of nanotechnology has evolved to now include all scientific endeavours below ‘micro technology’, thereby encompassing any products and materials dealing with nanoscale operations. Due to the possibilities of nanotechnology in so many fields, the science has received increased attention from both businesses and masses in recent years. ‘Nano’ refers to the infinitesimal nanometre, one billionth of a metre; at this level, the components of molecules, atoms, and their parts are large enough to be physically manipulated, arranged, and built into layers. At the technical level, nanotechnology is interested in using these molecular construction abilities to create machines and computers at this nanoscale. In theory, these tiny systems will be capable of incredible speed and atomic precision performance. On a more universal and practical level, nanotechnology can arrange molecules to help create every day, life-size products with new qualities such as weather resistance, conductivity, and enhanced efficiency. However, the large scale investment in nanotechnology still outpaces its current profits, if not its expectations.",
+    "p55_58": "Yoga can be performed by those of any age and condition, although not all poses should be attempted by everyone. All that is needed is a flat surface large enough to stretch out on, a mat or towel, and enough overhead space to fully raise the arms. It is a good activity for those who cannot go to gyms, who do not like other forms of exercise, or have very busy schedules. Teachers recommend waiting three or more hours after meals. Loose and comfortable clothing should be worn. People with injuries, medical conditions, or spinal problems should consult a doctor before beginning yoga. Those with medical conditions should find a teacher who is willing to give them individual attention. Pregnant women can benefit from yoga, but should always be guided by an experienced teacher. Certain yoga positions should not be performed with a fever. Beginners should exercise with care and concentration when performing yoga postures, and not try to stretch too much too quickly, as injury could result. Some yoga postures, like the headstand and full lotus position, can be difficult and require strength, flexibility, and gradual preparation, so beginners should get the help of a teacher before attempting them.",
+    "p59_62": "To produce foods that meet consumer needs, food manufacturers need to know the relative contributions of the various sensory qualities – tastes, odours, and textures – to the flavour of foods. Arguably, until this is known, it is difficult if not impossible to understand the consumers’ responses to the product. Such information can be used to guide product development and ensure a quality product by allowing measurement of the effects of different production methods, changes in ingredients, and storage. The process of describing and measuring the sensory qualities of foods and beverages is known as descriptive analysis (DA). To perform DA, small panels of typically ten or twelve individuals receive extensive training. For a long period of time, the panellists try to learn to be consistent in their use of specific labels to describe sensory qualities. Such a training is necessary because of our generally poor ability to identify odours and flavours. Even with common food flavours, correct identification can be as low as 50 percent. Despite being able to say that an odour or flavour is highly familiar, we are often at a loss to identify the correct name. This has been labelled the ‘tip of the nose’ phenomenon. In addition, to describe texture qualities, an entire vocabulary must be learned and applied appropriately. Importantly, training allows ‘concept alignment’ – essentially an agreement as to the meaning of sensory descriptors and what constitutes examples of the concept. For example, the panel might need to agree that the term ‘lemon odour’ refers to the odour of fresh lemon juice but not that of lemonade."
+  },
+  "questions": [
+    {
+      "num": 1,
+      "stem": "Research suggests that people with diabetes who make relaxation techniques part of their usual routine experience significant ---- in their blood sugar levels.",
+      "options": [
+        "entanglements",
+        "improvements",
+        "references",
+        "deformities",
+        "obstructions"
+      ]
+    },
+    {
+      "num": 2,
+      "stem": "According to Piaget, an infant’s initial knowledge is limited to innate reflexes and is combined with an ---- to actively use and adapt these reflexes as a result of repeated interactions with objects.",
+      "options": [
+        "assertion",
+        "equivalent",
+        "inclination",
+        "ambiguity",
+        "estimation"
+      ]
+    },
+    {
+      "num": 3,
+      "stem": "Cortisol, a hormone that increases in response to stress, contributes to the fight-or-flight reflex that helps the body to respond to ---- situations.",
+      "options": [
+        "explicable",
+        "challenging",
+        "reversible",
+        "fulfilling",
+        "superfluous"
+      ]
+    },
+    {
+      "num": 4,
+      "stem": "An electric conductor is any material that can ---- conduct electricity, such as a metal, ionic solution, or ionised gas.",
+      "options": [
+        "adversely",
+        "innately",
+        "devastatingly",
+        "efficiently",
+        "accidentally"
+      ]
+    },
+    {
+      "num": 5,
+      "stem": "Sinkholes are natural, circular depressions that form when water erodes easily dissolved or soluble rock located beneath the ground surface, but they are also ---- by human activities.",
+      "options": [
+        "hindered",
+        "suppressed",
+        "induced",
+        "violated",
+        "evacuated"
+      ]
+    },
+    {
+      "num": 6,
+      "stem": "Like the Romans, the Aztec were a warlike people who founded a great empire and who ---- knowledge of other peoples to further their civilisation.",
+      "options": [
+        "pulled through",
+        "drew on",
+        "called off",
+        "rushed into",
+        "turned down"
+      ]
+    },
+    {
+      "num": 7,
+      "stem": "Chinese influence on Japan ---- in the 7th and 8th centuries as Japanese rulers ---- to build a Chinese style of bureaucracy and society.",
+      "options": [
+        "would peak / used to seek",
+        "has peaked / seek",
+        "was peaking / were seeking",
+        "had peaked / had sought",
+        "peaked / sought"
+      ]
+    },
+    {
+      "num": 8,
+      "stem": "Health experts emphasise that people ---- vitamins and minerals from their food unless they require an amount that ---- through diet and their doctors recommend certain supplements.",
+      "options": [
+        "used to get / might not be reached",
+        "should get / cannot be reached",
+        "are able to get / need not be reached",
+        "may get / must not be reached",
+        "have to get / should not be reached"
+      ]
+    },
+    {
+      "num": 9,
+      "stem": "The Greek philosopher Thales is said ---- a solar eclipse ---- back to May 28, 585 BCE, which famously brought a battle between the warring Lydians and Medes to a halt.",
+      "options": [
+        "to predict / to have dated",
+        "having predicted / having dated",
+        "to be predicted / being dated",
+        "to have predicted / dating",
+        "predicting / dated"
+      ]
+    },
+    {
+      "num": 10,
+      "stem": "The electricity produced by a generator travels ---- cables to a transformer, which changes electricity from low voltage to high voltage, and electricity can be transmitted ---- long distances using high voltage.",
+      "options": [
+        "against / to",
+        "along / over",
+        "into / with",
+        "for / at",
+        "between / on"
+      ]
+    },
+    {
+      "num": 11,
+      "stem": "Fashion dolls wore miniature examples of the latest fashions and, ---- the late medieval period onwards, were a favourite way of disseminating the latest information ---- fabric, colour, cut, and decoration.",
+      "options": [
+        "from / on",
+        "with / in",
+        "over / between",
+        "about / to",
+        "at / across"
+      ]
+    },
+    {
+      "num": 12,
+      "stem": "In linguistics, the distinction between a word’s sense and reference is a critical one, ---- it allows us to study the many cases where we happily use words, even though they do not naturally correspond to the way things are in the world.",
+      "options": [
+        "in order that",
+        "so that",
+        "because",
+        "if",
+        "once"
+      ]
+    },
+    {
+      "num": 13,
+      "stem": "---- there is nothing wrong with wanting to look good, there are some troubling ethical issues associated with aesthetic plastic surgery.",
+      "options": [
+        "Given that",
+        "Although",
+        "In case",
+        "Unless",
+        "Provided that"
+      ]
+    },
+    {
+      "num": 14,
+      "stem": "---- even kings and high statesmen have a daily life, when that concept is used in history, it refers to the lives of the ordinary people who became the protagonists of much historiography in the late 20th century.",
+      "options": [
+        "Whether",
+        "Seeing that",
+        "While",
+        "Unless",
+        "Until"
+      ]
+    },
+    {
+      "num": 15,
+      "stem": "Economic activity is the source of wealth for any country, so government control and regulation of the economy has a significant effect ---- on prosperity and growth ---- on political well-being.",
+      "options": [
+        "the more / the less",
+        "neither / nor",
+        "not only / but also",
+        "so / that",
+        "whether / or"
+      ]
+    },
+    {
+      "num": 16,
+      "stem": "The science says that products grown organically contain higher levels of the antioxidant compounds linked to good health ---- lower levels of pesticides and toxic metals.",
+      "options": [
+        "as well as",
+        "prior to",
+        "in terms of",
+        "on behalf of",
+        "as a result of"
+      ]
+    },
+    {
+      "num": 17,
+      "stem": "",
+      "options": [
+        "Due to",
+        "Together with",
+        "In comparison with",
+        "According to",
+        "Similar to"
+      ]
+    },
+    {
+      "num": 18,
+      "stem": "",
+      "options": [
+        "may travel",
+        "have to travel",
+        "would be travelling",
+        "could have travelled",
+        "must have travelled"
+      ]
+    },
+    {
+      "num": 19,
+      "stem": "",
+      "options": [
+        "visibility",
+        "density",
+        "proximity",
+        "reflectivity",
+        "clarity"
+      ]
+    },
+    {
+      "num": 20,
+      "stem": "",
+      "options": [
+        "In other words",
+        "Otherwise",
+        "Hence",
+        "Nonetheless",
+        "Likewise"
+      ]
+    },
+    {
+      "num": 21,
+      "stem": "",
+      "options": [
+        "for",
+        "around",
+        "beyond",
+        "over",
+        "about"
+      ]
+    },
+    {
+      "num": 22,
+      "stem": "",
+      "options": [
+        "As long as",
+        "Provided that",
+        "Since",
+        "Though",
+        "In order that"
+      ]
+    },
+    {
+      "num": 23,
+      "stem": "",
+      "options": [
+        "upon",
+        "by",
+        "into",
+        "from",
+        "over"
+      ]
+    },
+    {
+      "num": 24,
+      "stem": "",
+      "options": [
+        "similar to",
+        "in the hope of",
+        "in accordance with",
+        "regardless of",
+        "such as"
+      ]
+    },
+    {
+      "num": 25,
+      "stem": "",
+      "options": [
+        "deficient",
+        "vital",
+        "peculiar",
+        "adverse",
+        "obsolete"
+      ]
+    },
+    {
+      "num": 26,
+      "stem": "",
+      "options": [
+        "to be presented",
+        "to present",
+        "presenting",
+        "having been presented",
+        "to have presented"
+      ]
+    },
+    {
+      "num": 27,
+      "stem": "Even if the two-minute commute from bed to desk can be counted as one of the benefits of working from home, ----.",
+      "options": [
+        "it turns out to be real for many of us and extracting the maximum benefit is not going to be easy",
+        "it can also turn out to be a perilous sign of blurred boundaries between professional and personal lives",
+        "it is possible to communicate effectively with colleagues and managers from anywhere using technology",
+        "it might be tempting to adopt a student lifestyle of going to bed and waking up later than you are used to",
+        "it is often because you are spending too much time on activities that are not in line with your personal values"
+      ]
+    },
+    {
+      "num": 28,
+      "stem": "Just as archaeologists are contesting shipwreck hunters over historical disasters, ----.",
+      "options": [
+        "an underwater habitat named 'Aquarius' is sited off the Florida coast about 20m under water",
+        "the underwater riches that occur naturally as mineral deposits are being mined at shallow depths",
+        "marine biologists are trying to compete with the mining industry in preserving nature's secret treasure troves",
+        "scientists have attached cameras to Weddell seals to study the ecology of fishes living beneath the ice",
+        "the huge technological leap into deep waters in the past century enabled scientists to explore more minerals"
+      ]
+    },
+    {
+      "num": 29,
+      "stem": "While human populations have expanded since the Industrial Revolution, with technologies becoming increasingly capable of pervasive impacts, ----.",
+      "options": [
+        "biodiversity is no longer a rallying point for conservationists who are concerned about the rapid simplification of natural systems",
+        "actions that protect biodiversity reduce soil erosion and promote scientific interest",
+        "biodiversity can be naturally thought of as the result of a magnificent and eternal process of change",
+        "biodiversity is in decline, as a result of human activities, especially the fragmentation of forests and other wild habitats",
+        "protection of habitat is mainly treated by the recovery of some endangered and threatened species"
+      ]
+    },
+    {
+      "num": 30,
+      "stem": "Although platypus populations were formerly reduced by hunting for the fur trade, ----.",
+      "options": [
+        "serious concern is raised because the platypus range follows densely populated regions",
+        "effective government conservation efforts have resulted in a successful comeback",
+        "the species' habitat may be disrupted by dams, irrigation projects, or pollution",
+        "they spend most of their time on land and have a few physical traits that can be modified",
+        "some other less aquatic species can also be fairly common in suitable habitats"
+      ]
+    },
+    {
+      "num": 31,
+      "stem": "Since dam technology has advanced with increasing knowledge of design principles and a better understanding of foundation and material properties, ----.",
+      "options": [
+        "there is no longer a question regarding safety of construction and operational processes",
+        "it is estimated that about 150,000 dams around the world are still sustainable",
+        "national governments have already become involved in providing standardised regulations",
+        "the major issue is to monitor deterioration as the structures and equipment get older",
+        "dam failures cause loss of life and property damage in downstream reaches"
+      ]
+    },
+    {
+      "num": 32,
+      "stem": "----, traditional ways of adorning the body changed as Native Americans had more contact with European traders and White settlers.",
+      "options": [
+        "As much as Native Americans wore jewellery and other body decorations to honour spirits or to indicate social status",
+        "Although Native American body decoration practices and jewellery designs were practiced for many hundreds of years",
+        "Because the Native American jewellery had social and religious significance, as well as decorative qualities",
+        "Providing Native Americans across the North American continent adorned their bodies in a variety of different ways",
+        "Given that Native American body decoration was very important to the religious and social life of tribal members"
+      ]
+    },
+    {
+      "num": 33,
+      "stem": "----, Telmatobius culeus has the slowest metabolism of all frogs, to lessen its demand for oxygen.",
+      "options": [
+        "As though its baggy skin contains vast amounts of capillaries that enable the amphibian to absorb oxygen from the water",
+        "Supposing that it has had to adapt its movement, metabolism, and even its skin",
+        "While it is the largest aquatic frog, reportedly reaching lengths of up to 60cm, with its legs outstretched",
+        "As long as it bobs up and down to create ripples that let oxygen-rich water flow over its skin",
+        "Because its many folds increase the skin's surface area to maximise oxygen intake"
+      ]
+    },
+    {
+      "num": 34,
+      "stem": "Many people go through a time period, in their early teens, when they are obsessed with that ‘choose your own adventure in life’ slogan, ----.",
+      "options": [
+        "but the older they get, the more they learn that the world refuses to let them control it",
+        "in case they feel pretty sure about what might happen and how harsh the outcomes will be",
+        "given that they find crying as an acknowledgement of how they feel in times of panic",
+        "as it is much easier for them to obey their parents' rules",
+        "however, the more they try to find certainty through science, the more it evades their curiosity"
+      ]
+    },
+    {
+      "num": 35,
+      "stem": "Child-care providers are simply viewed as supporters of employed parents, ----.",
+      "options": [
+        "as low wages and minimal employment benefits offered to them often cause them to quit their jobs",
+        "so children whose caregivers are encouraging can easily gain social skills like developing empathy for others",
+        "although child-care affordability is no longer an issue for low-income families in most European countries thanks to government funds",
+        "but they can also create early learning opportunities for children and contribute to their cognitive development",
+        "while parents do not generally need to monitor caregivers remotely if they are close relatives of the child"
+      ]
+    },
+    {
+      "num": 36,
+      "stem": "Some parts of Sicily offer the sense of isolation to those who want to cut themselves off from the World ----.",
+      "options": [
+        "though one can easily get mesmerised at the sight of the surviving columns from ancient theatres around",
+        "only if they enjoy the intoxicating scent of orange blossoms and red cactus blooming luxuriantly on even small rocks",
+        "unless they are ready to get overwhelmed by the beautiful surroundings that can inspire them to rest all day",
+        "because they are the places nestling on top of rocky promontories stunningly high above the Mediterranean",
+        "as they host a fascinating amalgam of vastly different traditions extending from the Greeks to Arabs"
+      ]
+    },
+    {
+      "num": 37,
+      "stem": "All plastic surgery procedures seek to restore patients’ appearances; however, reconstructive surgery focuses on patients with physical problems or deformities while aesthetic surgery generally focuses on patients who want to improve their appearance.",
+      "options": [
+        "Tüm plastik cerrahi yöntemleri hastaların görünüşünü düzeltmeyi hedefler fakat estetik cerrahi genellikle görünüşünü iyileştirmek isteyen hastalara odaklanırken rekonstrüktif cerrahi, fiziksel problemi veya şekil bozuklukları olan hastalara odaklanır.",
+        "Tüm plastik cerrahi yöntemleri hastaların görünüşünü düzeltmeyi hedeflese de görünüşünü iyileştirmek isteyen hastalara estetik cerrahi, fiziksel problemi veya şekil bozuklukları olan hastalara ise genellikle rekonstrüktif cerrahi odaklanır.",
+        "Görünüşünü iyileştirmek isteyen hastalara estetik cerrahi, fiziksel problemi veya şekil bozuklukları olan hastalara ise genellikle rekonstrüktif cerrahi odaklanır ancak tüm plastik cerrahi yöntemleri hastaların görünüşünü düzeltmeyi hedefler.",
+        "Tüm plastik cerrahi yöntemleri, fiziksel problemi veya şekil bozuklukları olan ve görünüşünü iyileştirmek isteyen hastalara odaklanır ancak genellikle hastaların görünüşünü düzeltmek rekonstrüktif cerrahinin, iyileştirmek ise estetik cerrahinin hedefidir.",
+        "Tüm plastik cerrahi yöntemleri hastaların görünüşünü iyileştirmeye odaklansa da rekonstrüktif cerrahi, fiziksel problemi veya şekil bozuklukları olan hastalara, estetik cerrahi ise genellikle görüntülerinde değişiklik isteyen hastalara odaklanır."
+      ]
+    },
+    {
+      "num": 38,
+      "stem": "The only reason that the present human population has avoided starvation is that the Green Revolution of the 1950s combined nitrogenous fertilizers and new strains of crops to dramatically increase food production in Third World nations.",
+      "options": [
+        "1950'lerdeki Yeşil Devrim ile beraber, Üçüncü Dünya ülkelerinde gıda üretimini büyük ölçüde artırmak için azotlu gübrelerin yeni nesil tahıllarla bir araya getirilmesinin tek nedeni, şu anki insan nüfusunun açlıktan korunmasını sağlamaktı.",
+        "Şu anki insan nüfusunun açlıktan korunmasının tek nedeni, 1950'lerdeki Yeşil Devrim'in Üçüncü Dünya ülkelerinde gıda üretimini büyük ölçüde artırmak için azotlu gübrelerle yeni nesil tahılları bir araya getirmesidir.",
+        "Üçüncü Dünya ülkelerinde gıda üretimini büyük ölçüde artırmak amacıyla 1950'lerdeki Yeşil Devrim tarafından azotlu gübrelerle yeni nesil tahıllar bir araya getirilmiştir ve bu, şu anki insan nüfusunun açlıktan korunmasının tek sebebidir.",
+        "Üçüncü Dünya ülkelerinde gıda üretimini büyük ölçüde artırmak için 1950'lerdeki Yeşil Devrim ile azotlu gübreler ve yeni nesil tahıllar bir araya getirilmişti ve bunun tek sebebi, şu anki insan nüfusunun açlıktan korunmasını sağlamaktı.",
+        "1950'lerdeki Yeşil Devrim aracılığıyla azotlu gübrelerin yeni nesil tahıllarla bir araya getirilmesi, şu anki insan nüfusunun açlıktan korunmasının tek sebebidir ve bu durum aynı zamanda Üçüncü Dünya ülkelerindeki gıda üretiminin büyük ölçüde artmasını sağlamıştır."
+      ]
+    },
+    {
+      "num": 39,
+      "stem": "Elastic thinking, the ability to abandon our ingrained assumptions and open ourselves to innovations, endows us with the ability to solve novel problems and overcome the psychological barriers that can impede us from looking beyond the existing order.",
+      "options": [
+        "Kemikleşmiş varsayımlarımızı terk ederek kendimizi yeniliklere açma yeteneği olan esnek düşünme, bizi yeni sorunları çözme yeteneği ile donatırken mevcut düzenin ötesine bakmamızı engelleyebilen psikolojik sınırları aşmamızı sağlar.",
+        "Esnek düşünme, kemikleşmiş varsayımlarımızı terk etme ve kendimizi yeniliklere açma yeteneği, bizi yeni sorunları çözme ve mevcut düzenin ötesine bakmamızı engelleyebilen psikolojik sınırları aşma yeteneği ile donatır.",
+        "Esnek düşünme, kemikleşmiş varsayımları terk edip kendimizi yeniliklere açma yeteneği, bizi yeni sorunları çözme yeteneği ile donatır ve mevcut düzenin ötesine bakmamızı engelleyebilen psikolojik sınırları aşmamızı sağlar.",
+        "Esnek düşünme, kemikleşmiş varsayımlarımızı terk etmemizi ve kendimizi yeniliklere açmamızı sağlayan yetenektir ve mevcut düzenin ötesine bakmamızı engelleyen psikolojik sınırları aşmamızı sağlayarak bizi yeni sorunları çözme yeteneği ile donatır.",
+        "Esnek düşünme, kemikleşmiş varsayımlarımızı terk etmemizi, kendimizi yeniliklere açmamızı ve yeni sorunları çözmemizi sağlayan yetenektir ve bizi mevcut düzenin ötesine bakmamızı engelleyen psikolojik sınırları aşma yeteneği ile donatır."
+      ]
+    },
+    {
+      "num": 40,
+      "stem": "Diş hekimliği derneklerinin kurulması, o zamana kadar çıraklık eğitim modelinin egemen olduğu 19. yüzyılın ortalarında diş hekimliği eğitiminin resmî bir yapıya kavuşmasında önemli bir rol oynamıştır.",
+      "options": [
+        "Dentistry training and education underwent a formalisation process with the establishment of dentistry societies in the mid-19th century, although the apprenticeship model of training played an important role until then.",
+        "The transition of dentistry training and education from the apprenticeship model of training to a formalisation process was made possible through the important role played by dentistry societies in the mid-19th century.",
+        "Although the apprenticeship model of training was dominant until the mid-19th century, dentistry training and education played an important role when dentistry societies were formed.",
+        "The formation of dental societies played an important role in the formalisation of dentistry training and education in the mid-19th century, until when the apprenticeship model of training was dominant.",
+        "Were it not for the formalisation of dentistry training and education which played an important role in the formation of dental societies in the mid-19th century, the training of dentistry would still be dominated by the apprenticeship model."
+      ]
+    },
+    {
+      "num": 41,
+      "stem": "Kendi başına yeterli olmayıp dış ticarete bağımlı olmak, İrlanda’nın dünya pazarlarındaki dalgalanmalara ve kendi temel ihraç pazarlarındaki tüketim değişikliklerine karşı olan savunmasızlığını önemli derecede artırdı.",
+      "options": [
+        "Since Ireland depended on external trade, and not on its own capabilities, its vulnerability to fluctuations in world markets and to consumption changes in its principal export markets increased.",
+        "For being tied to external trade rather than to its own strength, Ireland became vulnerable to global market fluctuations and to consumption changes in its main export markets.",
+        "As Ireland is external trade-dependent and not self-sufficient, its susceptibility to global markets’ fluctuations and to its key export markets’ consumption changes was increased drastically.",
+        "Because Ireland is dependent on external trade rather than being self-sustaining, it became susceptible to global market fluctuations and consumption changes in its leading export markets.",
+        "Being dependent on external trade, and not self-sustaining, vastly increased Ireland's vulnerability to fluctuations in world markets and to changes in consumption in its major export markets."
+      ]
+    },
+    {
+      "num": 42,
+      "stem": "Çok uluslu bir araştırma ortamı sizi başlangıçta farklı bakış açılarını dikkate almaya zorlar ve en sonunda fikirlerinizi çok daha anlaşılır şekilde ifade etmenize yardımcı olur.",
+      "options": [
+        "A multinational research environment is what forces the consideration of different perspectives to begin with and helps you to communicate your ideas more clearly in the end.",
+        "A multinational research environment forces you to consider different perspectives to begin with and helps you to communicate your ideas more clearly in the end.",
+        "A multinational research environment not only forces you to consider different perspectives, but also helps you to communicate your ideas quite clearly in the end.",
+        "In the beginning, you are forced to consider different perspectives in a multinational research environment and this helps you to communicate your ideas quite clearly in the end.",
+        "Being forced to consider different perspectives as you begin with a multinational research environment helps you to communicate your ideas in a pretty clearer way in the end."
+      ]
+    },
+    {
+      "num": 43,
+      "stem": "Which of the following is not among the ways in which recreation negatively impacts the environment?",
+      "options": [
+        "Having more people interested in recreational activities means traffic in recreational roads.",
+        "Campsites and campgrounds can be lost, so it might be necessary to build new ones.",
+        "Opening space for recreational activities could result in the loss of forests.",
+        "The use of some pollutants could lead to the pollution of natural water.",
+        "Wild animals can be disturbed by people who drive their cars into natural areas."
+      ]
+    },
+    {
+      "num": 44,
+      "stem": "Which of the following cannot be inferred about recreational activities?",
+      "options": [
+        "The flora might be harmed while expanding the sites for recreational activities.",
+        "People are likely to behave irresponsibly while participating in recreational activities.",
+        "Recreational activities might have some far-reaching impacts on the environment.",
+        "Recreational activities are usually organised to ensure the sustainability of environmental programs.",
+        "Offering facilities can help reduce the negative impact of recreational activities on the environment."
+      ]
+    },
+    {
+      "num": 45,
+      "stem": "According to the passage, forestland managers ----.",
+      "options": [
+        "think that educational programs and building environments might not be enough for sustainable recreational practices",
+        "try hard to strike a balance between creating room for recreational activities and protecting the environment",
+        "take advantage of appropriate supportive management techniques to help people make the most out of recreational facilities",
+        "often find themselves attempting to expand the range of recreational activities in natural areas",
+        "experience great difficulty in organising educational programs to raise people's environmental awareness"
+      ]
+    },
+    {
+      "num": 46,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "It looks as though recreational activities are harmful for the environment, due to some exaggerated impacts on the environment.",
+        "Recreation appears to be an innocent activity for people and also harmless for the environment, although the latter might be affected to certain extent.",
+        "Although recreational activities might have positive impacts on human beings, they seem to exert a wide variety of negative effects on the environment.",
+        "As recreation proves harmful for the environment, managers should avoid launching new recreational programs for the community.",
+        "Although recreation might be detrimental to the environment, it should be encouraged due to its positive effects on campers' physical and mental health."
+      ]
+    },
+    {
+      "num": 47,
+      "stem": "It can be understood from the passage that young Arrhenius ----.",
+      "options": [
+        "did not actually like being forced to watch his father working with numbers",
+        "had to work and struggle for a long time to be recognised as an arithmetical prodigy",
+        "was not supported much by his father, who was also a chemist",
+        "had always wanted to be the founder of physical chemistry",
+        "was not encouraged by his parents to learn how to read"
+      ]
+    },
+    {
+      "num": 48,
+      "stem": "It is clear from the passage that Arrhenius was primarily interested in finding out about ----.",
+      "options": [
+        "the relationship between the atmosphere and carbon release",
+        "the ways of releasing reduced amounts of carbon into the atmosphere",
+        "the amount of carbon in the atmosphere way before the Industrial Revolution",
+        "the future technological developments of the Industrial Revolution",
+        "the more efficient methods of burning industrial coal"
+      ]
+    },
+    {
+      "num": 49,
+      "stem": "According to the passage, Arrhenius's prediction turned out to be wrong because ----.",
+      "options": [
+        "the amount and variety of carbon-releasing products have increased beyond his imagination",
+        "the concept of fossil-fuel consumption was not available to him at the time",
+        "he thought the number of cars on roads would always remain the same",
+        "he was not very good with disciplines like chemistry and maths",
+        "even technologies like the internal combustion engine had not been invented yet"
+      ]
+    },
+    {
+      "num": 50,
+      "stem": "What is the author’s attitude towards Arrhenius?",
+      "options": [
+        "Critical",
+        "Admiring",
+        "Neutral",
+        "Indifferent",
+        "Sceptical"
+      ]
+    },
+    {
+      "num": 51,
+      "stem": "It is understood from the passage that nanotechnology ----.",
+      "options": [
+        "has not received full recognition among scientific circles",
+        "has limitations on its applications in some engineering fields",
+        "embodies a wide range of applications",
+        "differs from micro technology in its functions",
+        "is a newly-emerging technique in engineering"
+      ]
+    },
+    {
+      "num": 52,
+      "stem": "Which of the following statements about nanotechnology is true?",
+      "options": [
+        "Molecular construction abilities at nanoscale does not require any further improvement for machines to operate efficiently.",
+        "It is still difficult to physically manipulate molecules and atoms at the ‘nano’ level, yet the field is improving.",
+        "The present universal and practical applications of nanotechnology for everyday life are limited.",
+        "Both businesses and people have become more and more interested in the field of nanotechnology.",
+        "The components of molecules and atoms at the ‘nano’ level move at incredible speeds and are very precise."
+      ]
+    },
+    {
+      "num": 53,
+      "stem": "Which inference about nanotechnology can be made based on the passage?",
+      "options": [
+        "The science of nanotechnology needs more investors if it is to succeed at a practical level.",
+        "The profits made through the use of nanotechnology applications are greater than expected.",
+        "The investments in the universal and practical application of nanotechnology are limited.",
+        "Investors need to see more profitable applications before they consider increasing funding.",
+        "Investors in nanotechnology are optimistic about the future of this scientific field."
+      ]
+    },
+    {
+      "num": 54,
+      "stem": "What is the main purpose of this passage?",
+      "options": [
+        "To encourage people to invest in this field of science",
+        "To describe how useful this technology will be in the future",
+        "To give a brief description of the field",
+        "To exemplify how all-encompassing the field is",
+        "To reinforce the importance of this field for daily life applications"
+      ]
+    },
+    {
+      "num": 55,
+      "stem": "According to the passage, yoga ----.",
+      "options": [
+        "should not be performed by anyone without consulting a doctor",
+        "provides its fans with the chance to try each position without limitations",
+        "can be performed much better when the stomach is full",
+        "includes positions that should be performed with care to avoid injury",
+        "should be avoided by people with medical problems"
+      ]
+    },
+    {
+      "num": 56,
+      "stem": "Which of the following does the author not focus on in the passage?",
+      "options": [
+        "The yoga postures that need special attention",
+        "How people with special conditions should behave while doing yoga",
+        "Who should be accompanied by an expert during sessions",
+        "What less experienced yoga performers should do",
+        "An age-based classification of yoga positions"
+      ]
+    },
+    {
+      "num": 57,
+      "stem": "Which of the following could be inferred about the nature of yoga?",
+      "options": [
+        "For yoga to be more effective, it is wise to use some specialised equipment essential for this form of exercise.",
+        "Yoga is a highly accessible exercise which appears appropriate for people from all walks of life.",
+        "There are certain questions about when yoga should be done so as to make the most of it.",
+        "Yoga performers benefit from this exercise enormously if they wear tightly fitting outfit during the sessions.",
+        "Yoga might be more appropriate for those who lead a less active life with lots of free time."
+      ]
+    },
+    {
+      "num": 58,
+      "stem": "Which of the following could be the best title for this passage?",
+      "options": [
+        "How to Organise Yoga Sessions",
+        "Useful Tips for a Smooth Start to Yoga",
+        "Preparing Your Body for Yoga Sessions",
+        "How to Perform Yoga Postures",
+        "Self-Imposed Restrictions on Yoga"
+      ]
+    },
+    {
+      "num": 59,
+      "stem": "According to the passage, in order to design products for consumer needs, food manufacturers need to ----.",
+      "options": [
+        "examine the role of sensory qualities in determining the flavour of foods",
+        "come up with different production methods to enhance the quality of foods",
+        "make the processes involved in food production available to consumers",
+        "enrich the flavour of foods by changing particular ingredients",
+        "create a system where consumers can give feedback on the quality foods"
+      ]
+    },
+    {
+      "num": 60,
+      "stem": "Which of the following is true about descriptive analysis?",
+      "options": [
+        "Correct identification of sensory qualities can take time because it requires comprehensive training.",
+        "A limited number of people designated for each panel prevents obtaining accurate results from the analysis.",
+        "Panellists are selected from individuals who have prior knowledge about product development.",
+        "Accurate labelling of food odours and flavours depends on the quality of foods and beverages.",
+        "The training for the analysis falls short in providing guidance on how to label some sensory qualities."
+      ]
+    },
+    {
+      "num": 61,
+      "stem": "The ‘tip of the nose’ phenomenon is used when ----.",
+      "options": [
+        "panellists cannot decide on how to describe the texture of a familiar food",
+        "targeted consumers do not accurately predict the taste or odour of a certain food",
+        "the product under analysis possesses a very strong scent",
+        "the sensory descriptors do not match the features of a product",
+        "panellists fail to correctly name an odour or flavour despite finding it familiar"
+      ]
+    },
+    {
+      "num": 62,
+      "stem": "What is the main purpose of the passage?",
+      "options": [
+        "To provide information on how an analysis of sensory qualities helps make economic profits",
+        "To argue over the best way to enhance customer satisfaction for foods and beverages",
+        "To discuss how to improve the accuracy level of the descriptive analysis",
+        "To predict the potential benefits of analysing sensory qualities of foods and beverages",
+        "To introduce a method to understand consumers’ needs regarding food products"
+      ]
+    },
+    {
+      "num": 63,
+      "stem": "Tiffany:\n– I'm reading an article about organisations and wondering what NGO stands for.\nPatrick:\n– It's the abbreviation for ‘non-governmental organisation’. It's a specific type of voluntary organisation.\nTiffany:\n– ----\nPatrick:\n– Basically an NGO is a part of the voluntary sector, so in general they're private, non-profit-distributing and self-governing.\nTiffany:\n– The article also claims it's possible to distinguish between NGOs based in developed countries and those based in developing countries.",
+      "options": [
+        "I can understand the scale and importance of the voluntary sector is vast.",
+        "How are they distinct from government and commercial organisations?",
+        "I must ask then if it's necessary to divide organisations into such categories.",
+        "Are governments funding the voluntary sector to deliver public services?",
+        "Why do NGOs based in developing countries restrict themselves to specific geographic areas?"
+      ]
+    },
+    {
+      "num": 64,
+      "stem": "Thomas:\n– Yesterday I read about the effects of high caffeine intake, and as you’re addicted to coffee and tea, I thought I needed to share this with you.\nKatie:\n– Actually everyone knows about some of the harmful effects of excessive caffeine consumption, but I'm curious about what you’ll say.\nThomas:\n– As I've learned, high caffeine intake can trigger calcium loss from bones, increase blood pressure and affect fertility in women.\nKatie:\n– ----\nThomas:\n– Actually, the article I read mentioned replacing coffee with tea which has a lower level of caffeine. If you really need coffee, then limit it to two cups daily.",
+      "options": [
+        "Some of these are new to me and they are quite worrying, but I don't know how to avoid these risks.",
+        "I heard that people suffering from migraine are sensitive to caffeine intake. Did you read anything about that?",
+        "Besides these, one needs to pay attention to healthier eating habits such as drinking more water, and cutting out or limiting their sugar intake.",
+        "But coffee makes me stay awake while studying for my exams late at night. Do you mean that I need to find more appropriate times to study?",
+        "Getting a list showing the amounts of caffeine in drinks may be a good start for overcoming the addiction, but I don't know where to find one."
+      ]
+    },
+    {
+      "num": 65,
+      "stem": "Alan:\n– I never got the appeal of this ‘takeaway culture’ with coffee. You’re supposed to take your time and enjoy every last sip when it comes to drinking something as aromatic as coffee.\nJudy:\n– ----\nAlan:\n– What do you mean by that?\nJudy:\n– Well, you have to be on the run for work or some kind of errand all the time. You're not given a choice other than either taking the coffee with you or not having it at all.\nAlan:\n– You've a point. But then again, I’d rather have the opportunity to sit with a friend over coffee and get away from the worries of the day than just rush into new ones.",
+      "options": [
+        "Coffee has never been on the top of my list of things to try when I'm in a new environment. I prefer something I can consume faster, like soda.",
+        "I believe where you live plays a big role in such matters. If you live in the city centre, everything is more accessible.",
+        "Why not try other drinks, then? You can find all kinds of beverages in every corner of the city nowadays.",
+        "You seem to be going through some hectic times. But you have the chance to sit down at that café next to your workplace during the lunch break.",
+        "I think it has more to do with the fast-paced lifestyle modern societies impose on you than with anything else."
+      ]
+    },
+    {
+      "num": 66,
+      "stem": "Mary:\n– Could you please lend me some money? I’m badly in need of some for my weekend trip.\nJohn:\n– Well, yes. But I'll have to exchange some cryptocurrency to do that.\nMary:\n– ----\nJohn:\n– Yeah, that’s right, but you know things are changing, so am I.",
+      "options": [
+        "In fact, I don’t like spending money on new and risky things. I don’t want to lose my hard-earned cash on something that may fail.",
+        "I can’t understand how on earth you could do such a thing on terribly important educational issues.",
+        "I didn’t know that you used cryptocurrency. I thought you’d never rely on something that you couldn’t hold in your hands.",
+        "I know that you’re a star when it comes to finance, so I’m sure you’ll make it in investing.",
+        "I’m sorry. I’ve spent all my money on a new course on cryptocurrency. That’s why I have to do this."
+      ]
+    },
+    {
+      "num": 67,
+      "stem": "Sarah:\n– Talking about festivities, what do you know about Chinese New Year?\nBill:\n– Well, it can take place anytime in the first two months of the year with people dining with relatives and enjoying outdoor spectacles such as firecrackers, fireworks and dragon dancing.\nSarah:\n– ----\nBill:\n– That has something to do with the rising of the second new moon after the winter solstice and can occur anywhere between the 21 January and 20 February.",
+      "options": [
+        "Wouldn’t it be extraordinary to participate in such festive activities even in February?",
+        "Don’t you think it would be better to avoid having festivals for such a long duration?",
+        "Then, where is the logic in not holding Chinese New Year on the same day every year?",
+        "Isn’t it also known as the Spring Festival to usher out the old year and bring in the new?",
+        "Aren’t these major celebrations held on New Year’s Eve and New Year's Day?"
+      ]
+    },
+    {
+      "num": 68,
+      "stem": "Caterpillars’ flesh contains more protein than chicken, so it is no surprise they are on the menu of so many insectivorous animals.",
+      "options": [
+        "The flesh of caterpillars includes as much protein as chicken flesh does; therefore, one should not be surprised to learn that insect-eating animals like to eat them.",
+        "Caterpillar flesh consists of higher amounts of protein compared to chicken flesh, which is unsurprisingly why they constitute a part of many insectivorous animals’ diet.",
+        "It should be no surprise that, rather than eating chicken flesh which includes little protein, insect-eating animals feed on protein-rich caterpillar flesh.",
+        "Due to higher amounts of protein in chicken, compared to caterpillar flesh, it is no surprise that chickens constitute a regular part of many insectivorous animals’ diet.",
+        "Surprisingly enough, unlike chicken flesh, which contains a lower amount of protein, caterpillar flesh is an important item in the diet of insect-eating animals."
+      ]
+    },
+    {
+      "num": 69,
+      "stem": "Culturally shared ideas about language and its users are known as language ideologies, and they can profoundly shape attitudes toward speakers who do not speak prestigious dialects.",
+      "options": [
+        "It is probable that culturally shared ideas about a language and its users, also known as language ideologies, deeply affect the approaches to people who do not speak high-status dialects.",
+        "Because culturally shared ideas about a language and its users are also known as language ideologies, the attitudes towards the speakers who do not speak prestigious dialects are totally shaped by these ideologies.",
+        "Speakers often embrace language ideologies which can extremely affect their culturally shared ideas about language and the speakers who do not use highly-regarded dialects.",
+        "People who do not speak highly-valued dialects most likely adopt attitudes promoted by language ideologies, which are also known as culturally shared ideas about language and its users.",
+        "Attitudes towards speakers who do not speak high-status dialects are constantly altered because of the culturally shared ideas about language and its speakers, also known as language ideologies."
+      ]
+    },
+    {
+      "num": 70,
+      "stem": "Since the Middle Ages, humans have had a close relationship with honeybees as we have captured and reared them for their valuable and delicious honey.",
+      "options": [
+        "Since the Middle Ages, the relationship between humans and honeybees has been so close that humans have caught and raised them for their priceless and tasty honey.",
+        "Since the Middle Ages, humans have caught and raised honeybees for their precious and tasty honey, so they have had a close relationship with these animals.",
+        "The roots of the enduring connection between humans and honeybees have been dated before the Middle Ages, when we started to catch and rear them for their precious and tasty honey.",
+        "Human beings’ close relationship with honeybees goes back to the Middle Ages although these animals were first captured and raised for their priceless and tasty honey.",
+        "Since the Middle Ages, it is human beings who have been in direct contact with honeybees upon catching and rearing them for their precious and tasty honey."
+      ]
+    },
+    {
+      "num": 71,
+      "stem": "While choosing a creative pastime activity, the important thing is to make sure that it is unrelated to tasks or surroundings that feel like work if you want to give your mind a rest.",
+      "options": [
+        "Even if you are in a work-related surrounding to complete a task, it is important to spare time and do a creative pastime activity unrelated to work to refresh your mind.",
+        "Making a creative choice in your pastime activity is important if you want to achieve mental rest when you are away from work-related tasks and surroundings.",
+        "Though adopting a creative pastime activity to soothe your mind is an important thing, you need to make sure it is not connected to work-related tasks or surroundings.",
+        "Choosing a creative pastime activity is important if you want to ease your mind from the tasks and surroundings you associate with work.",
+        "It is essential to avoid tasks or surroundings that resemble work when deciding which creative pastime activity to take on if you wish to ensure mental rest."
+      ]
+    },
+    {
+      "num": 72,
+      "stem": "Science has a gender problem and we need a culture change. It is in everyone’s interest to correct the issue and prevent women scientists, officers, and workers from experiencing failure as they try to advance their careers. Discrimination against women is often unintended. ---- Our failure to eliminate the inequities facing women in science would represent a failure for women and men alike, as well as for any kind of enterprise from medical research to the tourism industry.",
+      "options": [
+        "Therefore, we can fix the salary equity problem by inviting decision makers into action for removing the concerns about women being disadvantaged.",
+        "However, the stereotypes we carry unconsciously lead to biases, which have powerful effects on satisfaction, productivity, and career advancement of both genders.",
+        "In brief, we know that flexible work arrangements can improve satisfaction and even performance of females who are doing well in their careers.",
+        "Still, workforce diversity should be a critical element for designing a desired working environment to allow both men and women to do their best.",
+        "At least, women are encouraged to claim compensation for career-pausing actions which favour their male colleagues and make them more advantaged."
+      ]
+    },
+    {
+      "num": 73,
+      "stem": "The geographical knowledge of Muslims had reached a very high level of development by the 10th century. It is in this development that the work of al-Bîrûnî is significant. Al-Bîrûnî presented a critical summary of the total geographical knowledge up to his own time. He made some remarkable theoretical advances in general, physical, and human geography. Al-Bîrûnî did not confine himself to a simple description of the subject matter with which he was concerned. ---- Thus, al-Bîrûnî has been considered as one of the great leaders of his time because of his relative freedom from prejudice and his intellectual curiosity.",
+      "options": [
+        "Although his interests ranged from mathematics to moral philosophy, al-Bîrûnî became interested in geography at a young age.",
+        "Al-Bîrûnî noticed the peculiarities of the Indian monsoon, observed the time of its breaking, and described its westward and northward movements.",
+        "He compared it with relevant materials and evidence, and evaluated it critically, offering alternative solutions.",
+        "In the study of physical phenomena, including landforms, weather, and geology, al-Bîrûnî adopted the methods of the physical sciences.",
+        "He knew Persian but preferred Arabic, because the latter was more suitable for academic pursuit."
+      ]
+    },
+    {
+      "num": 74,
+      "stem": "Until the 17th century, the Ottoman Empire was one of the most powerful countries in the world. Then it dramatically lost its power because it failed to keep up with Europe's scientific and technological gains, especially in the 18th century. For successive sultans, development of the Empire's army was the top priority. To achieve this goal, many officers, scientists and experts, mostly from Europe, were brought in to aid the Ottoman modernisation. ---- Under Ottoman Sultan Mustafa III, the Royal School of Naval Engineering was established to educate chart masters and ship builders.",
+      "options": [
+        "A new artillery school was established by Sultan Mahmoud I, and Alexander Comte de Bonneval from France was named administrator.",
+        "The Ottoman ideology was further disseminated through a network of provincial centres in western and central Anatolia that hosted princes' courts.",
+        "After 1861, Turkish secondary education was affected by the telegraph as a number of technical high schools were opened.",
+        "The madrasas and all other religious schools maintained by the religious establishment were taken over by the Ministry of Education.",
+        "Foreign professors signed contracts obliging them to focus all of their activities on the requirements of their faculties."
+      ]
+    },
+    {
+      "num": 75,
+      "stem": "Game theory is the science of interactive decision-making. It was created in 1944 with the publication of John von Neumann and Oskar Morgenstern's Games and Economic Behavior. Widely hailed when it was published, the book became an instant classic. Its impact was enormous. ---- Soon afterward, applications, extensions, and modifications of the framework presented by Neumann and Morgenstern began to appear in other fields, including sociology, psychology, and through political science, international relations and security studies.",
+      "options": [
+        "In retrospect, it is not surprising that game theory was readily adapted into security studies.",
+        "Two states locked in an economic conflict, for instance, obviously have an interest in securing the best possible terms of trade.",
+        "A game can be thought of as any situation in which an outcome depends on the choices of two or more decision-makers.",
+        "Game theorists have developed a number of distinct ways to represent a game structure.",
+        "Almost immediately, game theory began to penetrate economics—as one might well expect."
+      ]
+    },
+    {
+      "num": 76,
+      "stem": "(I) In the late 18th century, the progressive increase in literacy throughout Britain, especially for the lower classes, created a greater demand for reading materials. (II) Books had been a luxury item, but pamphlets and very small books were sold cheaply. (III) Due to heavy working conditions, the lower classes had less leisure time to spend on reading although there was a significant increase in the literacy rate. (IV) The establishment of commercial lending libraries and reading societies made printed materials available to the educated poor at a small cost. (V) Journals and newspapers, which in Britain had been burdened with an expensive stamp tax, became widely available and circulated for free in lending libraries and coffeehouses.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 77,
+      "stem": "(I) Historically, humans have looked upon bats with fear and revulsion. (II) Laboratory and field studies have revealed much about the fascinating biology and behaviour of bats, though. (III) Many people now recognise that bats are not a menace to humans, and that they play integral roles in various ecosystems. (IV) Despite the shift in many peoples' attitudes toward bats, they are still persecuted in some regions: roosts are destroyed and forest habitats are logged. (V) The highest diversity of bat species occurs in the neotropics, where some localities have more species of bats than all other mammal species combined.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 78,
+      "stem": "(I) The contradictions, paradoxes and ironies of California are almost as immense as the state itself. (II) It is a state more blessed than any other with beautifully preserved natural landmarks, but one that also contains some of the ugliest urban sprawl in the country. (III) It is rich in history, and yet its people are among the most forward-looking in the US. (IV) It is more than three times the size of England and bigger than any US state except Alaska and Texas. (V) It is home to the highest point in the contiguous United States, Mount Whitney, and also the lowest point in the Western Hemisphere, Death Valley National Park, which sits almost 90 metres below sea level.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 79,
+      "stem": "(I) Over 200 million people worldwide are affected by vision loss due to degeneration of a layer of cells in the eyes called the retinal pigment epithelium (RPE). (II) But researchers have successfully transplanted human retinal cells into monkeys' eyes, giving hope for this method as a treatment for blindness. (III) Using stem cells could provide an unlimited source of transplants, and could ensure that the transplants are matched to the recipients, the researchers say. (IV) In this proof-of-concept study, an international group of scientists took stem cells from the donated eyes of human adults and turned them into retinal cells. (V) They then transplanted these cells into the eyes of monkeys, where they survived for three months with no serious side effects, such as attack from the immune system or light sensitivity.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 80,
+      "stem": "(I) Intrapersonal intelligence is characterised by the ability to access and understand one's own internal experiences, including a range of emotions, and to draw on internal experiences as a means of making decisions about, and guiding, one's behaviour. (II) People with strong intrapersonal intelligence also have an accurate understanding of how they fit in relation to other people and have a strong sense of self. (III) They have the ability to be both creative and intimate, and they possess the capacity to be alone. (IV) As is the case with interpersonal intelligence, the frontal lobe is involved with personality. (V) Because this particular intelligence is psychically manifested, language, music, or other creative expression is often used to describe the experiences of an intrapersonally intelligent person.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    }
+  ]
+}

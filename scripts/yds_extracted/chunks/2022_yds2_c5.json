@@ -1,0 +1,150 @@
+{
+  "passages": [
+    {
+      "id": "p43_46",
+      "text": "Nearly three-fourths of all commercial forest land in the United States is privately owned by farmers, forest investment groups, other types of non-industrial owners, or industrial firms engaged in the business of growing and harvesting timber for conversion to wood products. The objectives and practices of private owners are extremely diverse. A small, non-industrial owner may harvest timber infrequently, emphasise recreational activity, and treat forest assets as an immediate source of cash. A large public corporation has a financial responsibility to maximise the value of the forest and any associated facilities. Monetary objectives are therefore important in making forest management decisions: Timber is commonly harvested annually on a sustained yield basis; harvested sites are planted with genetically-improved trees. Recreational activity such as hunting and fishing may be permitted and generate significant income. Many states and local governments have enacted laws that regulate the practice of private forestry. Historically, the primary objectives were to assure long-term timber supply, protect streams, control soil erosion, minimise wildfire, and provide for compatible land uses. Since the 1980s, wildlife habitat and biological diversity have become important regulatory objectives in some states. Therefore, management planning for a specific property requires a detailed review of the owner's objectives, resources, and any legal constraints regarding land uses."
+    },
+    {
+      "id": "p47_50",
+      "text": "The first alphabetic system was probably used by a Semitic-speaking people perhaps as early as 1700 BCE in ancient Syria, and the earliest preserved alphabetic text, in cuneiform, comes from the site of the ancient city-state of Ugarit on the present-day Syrian coast. With only consonants represented, the early alphabets were designed for the writing of Arabic, Hebrew and Phoenician. Around 1000 BCE, ancient Greeks came into contact with the Phoenician system and somewhat later used it as a basis for developing their own, adding vowel symbols to adapt the alphabet to the different structure of their language. About two centuries later, the Greek alphabet, in turn, served as a model for the Etruscans of central Italy, whose alphabet influenced the Romans to develop their own Latin or Roman alphabet. Although the so-called Latin alphabet is used for the writing of the great majority of European languages, the Cyrillic alphabet, current in parts of eastern Europe and the former Soviet Union, was derived directly from the Greek alphabet, which in many ways it still resembles."
+    },
+    {
+      "id": "p51_54",
+      "text": "During the 20th century, numerous technological breakthroughs in pharmaceutical therapy made it possible to cure or at least alleviate most of the diseases that have killed or debilitated millions of people each year. But the ability to purchase those medicines is concentrated in relatively affluent nations, where the vast majority of pharmaceutical sales occur. The term access to medicines; therefore, encompasses the array of problems faced by the world's lowest-income inhabitants, who often cannot afford or do not have access to medications that could greatly reduce the disease burden under which they suffer. The problems include deficient medical infrastructure, imbalances between prices and ability to pay, and the lack of incentive to develop medicines that would treat diseases endemic to low-income nations. By expanding access to available health interventions, and especially essential medicines, doctors could save 10.5 million lives. Lack of access to medicines and complementary health-care in turn perpetuates a vicious spiral: poor health impairs productivity and economic development, while low productivity keeps the citizens of the least-developed nations too poor to afford appropriate health-care. Progress is being made in increasing the supply of affordably priced medicines to low-income nations, but much remains to be done. Overcoming the remaining barriers to access to medicines could alleviate diseases worldwide and contribute to economic development."
+    }
+  ],
+  "questions": [
+    {
+      "num": 43,
+      "stem": "Which of the following is true about forest land in the US?",
+      "options": [
+        "Property rights of forest land are reserved for business corporations with particular characteristics.",
+        "Forest land is usually worked on for a similar set of aims by business corporations involved in forestry.",
+        "Private sector interested in working on forest land has a much larger share than the public enterprise.",
+        "Those establishments which aim to provide people with leisure-time options usually fail to make a considerable amount of money.",
+        "Large-scale businesses involved in forestry boast about high-quality services provided to people who wish to spend time on forest land."
+      ]
+    },
+    {
+      "num": 44,
+      "stem": "According to the passage, harvesting timber ----.",
+      "options": [
+        "is followed by reforestation through the use of genetically-enhanced trees",
+        "can lead to less profit than when the land is used for leisure-time activities",
+        "lacks legal regulations in certain states in terms of the wood quality",
+        "can be undertaken after some special permissions are granted by the regulatory bodies",
+        "prevents people from getting involved in some free-time activities"
+      ]
+    },
+    {
+      "num": 45,
+      "stem": "Which of the following is true regarding the focus of change in goals regulated by administrators?",
+      "options": [
+        "Different environmentally oriented issues have been taken into consideration as major goals in forestry.",
+        "In recent years, administrators have diverted their attention to how to produce a sufficient supply of timber.",
+        "Administrators have prioritised monetary goals regarding the use of timber in commercial sector across the US.",
+        "They tend to harvest timber and other products more frequently than they did a few decades ago.",
+        "Administrators have decided to take strict measures to protect forests against harm caused by leisure-time activities."
+      ]
+    },
+    {
+      "num": 46,
+      "stem": "Which of the following is true about the author?",
+      "options": [
+        "The author is critical of the private sector on the basis of their practices that cause harm to forests.",
+        "The author supports the policies introduced by some states as they are more environmentally friendly.",
+        "The author questions the practices done not only by the state but also by the private sector involved in forestry.",
+        "The author impartially describes the forestry sector in the US by highlighting policy changes in recent years.",
+        "The author appears mildly confused by the complexities involved in how forests are handled by the state and private sector in the US."
+      ]
+    },
+    {
+      "num": 47,
+      "stem": "According to the text, Hebrew and Arabic alphabets ----.",
+      "options": [
+        "were highly inspired by Greek language",
+        "included no vowel symbols",
+        "influenced each other to a great extent",
+        "were better designed than the Phoenician alphabet",
+        "were barely efficient in Semitic languages"
+      ]
+    },
+    {
+      "num": 48,
+      "stem": "Which of the following is mentioned in the passage about the Cyrillic alphabet?",
+      "options": [
+        "It has a lot in common with the Greek alphabet.",
+        "It was the last alphabet to be developed.",
+        "It consists of more symbols than the Arabic alphabet.",
+        "It inspired the development of the Greek alphabet.",
+        "Its use is diminishing in eastern Europe and the former Soviet Union."
+      ]
+    },
+    {
+      "num": 49,
+      "stem": "It can be inferred from the passage that ----.",
+      "options": [
+        "the currently-used Latin alphabet needs to be further developed",
+        "the Roman alphabet was more user-friendly than the Phoenician system",
+        "languages used all around the world exhibit significant differences",
+        "the development of various alphabetic systems was a tedious process",
+        "each alphabetic system served as a model for others that followed"
+      ]
+    },
+    {
+      "num": 50,
+      "stem": "What is the main purpose of the author?",
+      "options": [
+        "To give information about the development of various languages",
+        "To compare and contrast the structure of different alphabetic systems",
+        "To explain how the current Latin alphabet was born and developed",
+        "To provide a brief history of the development of the alphabetic systems",
+        "To highlight that the current alphabetic system was originated in Syria"
+      ]
+    },
+    {
+      "num": 51,
+      "stem": "We understand from the passage that higher income nations ----.",
+      "options": [
+        "could reach medications and related products more easily",
+        "can also suffer heavily from lack of medicines for their citizens",
+        "approve medicines only when they have proved their efficacy",
+        "have done studies on global dissemination of health-care technologies",
+        "criticise pharmaceutical companies and the health-care system implicitly"
+      ]
+    },
+    {
+      "num": 52,
+      "stem": "According to the passage, one fundamental problem is ----.",
+      "options": [
+        "the unwillingness of pharmaceutical companies to give up intellectual property rights on their drugs",
+        "the lack of innovative drugs targeted specifically toward diseases prevalent in poorer countries",
+        "finding other resources to fund research for developing medicines to treat endemic diseases",
+        "governments' failure to distribute medicines to fight against the diseases that are common in low-income nations",
+        "that different types of fatal diseases get a larger share of medical attention"
+      ]
+    },
+    {
+      "num": 53,
+      "stem": "What can be an ultimate effect of a fair distribution of affordable medicine?",
+      "options": [
+        "Improvement of infrastructure",
+        "Production of medicine",
+        "Economic growth",
+        "Provision of complementary health-care",
+        "Fewer fatal diseases"
+      ]
+    },
+    {
+      "num": 54,
+      "stem": "The underlined word 'perpetuates' in the passage is closest in meaning to ----.",
+      "options": [
+        "excludes",
+        "terminates",
+        "plummets",
+        "maintains",
+        "contradicts"
+      ]
+    }
+  ]
+}

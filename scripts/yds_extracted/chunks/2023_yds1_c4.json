@@ -1,0 +1,71 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 37,
+      "stem": "Acupuncture generally helps alleviate the symptoms of chronic ailments, such as asthma, that cannot be completely cured by Western drugs, or that would produce an overdependence on those drugs.",
+      "options": [
+        "Akupunktur, genellikle Batı kökenli ilaçlarla tamamen tedavi edilemese de bu ilaçlara aşırı bağımlılık yaratan astım gibi kronik hastalıkların belirtilerinin hafifletilmesine yardımcı olur.",
+        "Akupunktur, Batı kökenli ilaçlarla tamamen tedavi edilemeyen ya da bu ilaçlara aşırı bağımlılık yaratan astım gibi kronik hastalıkların belirtilerinin hafifletilmesine genellikle yardımcı olur.",
+        "Batı kökenli ilaçlarla tamamen tedavi edilemeyen ya da bu ilaçlara aşırı bağımlılık yaratan astım gibi kronik hastalıkların belirtileri, genellikle akupunktur yardımıyla hafifletilir.",
+        "Astım gibi kronik hastalıklar, Batı kökenli ilaçlarla tamamen tedavi edilemeyebilir ya da bu ilaçlar aşırı bağımlılık yaratabilir ancak akupunktur, bu gibi hastalıkların belirtilerini hafifletmeye genellikle yardımcı olur.",
+        "Akupunkturun, belirtilerini hafifletmeye yardımcı olduğu hastalıklar, genellikle Batı kökenli ilaçlarla tamamen tedavi edilemeyen ya da bu ilaçlara aşırı bağımlılık yaratan astım gibi kronik hastalıklardır."
+      ]
+    },
+    {
+      "num": 38,
+      "stem": "In low-income countries, most food goes bad before ever getting to market but this waste can be minimised by improving professional training for farmers and producers, along with innovative technologies.",
+      "options": [
+        "Düşük gelirli ülkelerde çoğu yiyecek daha satışa sunulmadan bozulur ancak bu israf, yenilikçi teknolojilerin yanı sıra üretici ve çiftçilere sunulan meslekî eğitimi geliştirerek azaltılabilir.",
+        "Düşük gelirli ülkelerde çoğu yiyeceğin daha satışa sunulmadan bozuluyor olmasından ortaya çıkan israf, yenilikçi teknolojilerin yanı sıra çiftçi ve üreticilere verilen meslekî eğitimlerin geliştirilmesiyle azaltılabilir.",
+        "Düşük gelirli ülkelerdeki çoğu yiyecek satışa sunulmadan bozulur fakat bu israf, sadece geliştirilen yeni teknolojilerle değil çiftçi ve üreticilere verilen meslekî eğitimlerle de azaltılabilir.",
+        "Düşük gelirli ülkelerde, çoğu yiyecek satışa sunulmadan bozulur ancak bu israfı yenilikçi teknolojilerin yanı sıra üretici ve çiftçilere verilecek meslekî eğitimlerle azaltmak mümkündür.",
+        "Düşük gelirli ülkelerdeki çoğu yiyeceğin daha satışa sunulmadan bozulmasıyla oluşan bu israf yenilikçi teknolojilerin yanı sıra üretici ve çiftçilere sunulan meslekî eğitimi geliştirerek azaltılabilir."
+      ]
+    },
+    {
+      "num": 39,
+      "stem": "While some scientists think that we must protect ecosystems, not specific species, others believe that allowing a species to go extinct is wrong as genetic diversity can make ecosystems resilient to climate change.",
+      "options": [
+        "Bazı bilim insanları belli türleri değil ekosistemleri korumamız gerektiğini düşünürken diğerleri, genetik çeşitlilik, ekosistemleri iklim değişikliğine dayanıklı kılabildiği için bir türün yok olmasına izin vermenin yanlış olduğuna inanmaktadır.",
+        "Genetik çeşitlilik, ekosistemlerin iklim değişikliğine dayanıklı olmasını sağlar ve bu nedenle belli türler yerine ekosistemleri korumamız gerektiğini düşünenlerin aksine bazı bilim insanları bir türün yok olmasına izin vermenin yanlış olduğuna inanmaktadır.",
+        "Bazı bilim insanları belli türlerden ziyade ekosistemleri korumamız gerektiğine inansa da bir türün yok olmasına izin vermenin yanlış olduğunu düşünenler, genetik çeşitliliğin ekosistemleri iklim değişikliğine karşı dayanıklı kıldığını ileri sürmektedir.",
+        "Belli türler yerine ekosistemleri korumamız gerektiğine inanan bazı bilim insanlarının aksine diğerleri bunun yanlış olduğu görüşündedir çünkü bir türün yok olmasına izin verildiğinde genetik çeşitlilik yok olur ve ekosistemler iklim değişikliğine karşı dayanıksız hale gelir.",
+        "Bazı bilim insanları belli türleri değil ekosistemleri korumamız gerektiğine inanmaktadır ancak diğerlerine göre, iklim değişikliği ekosistemleri dayanıklı kılan genetik çeşitliliğin yok olmasına neden olduğu için bir türün yok olmasına izin vermek yanlıştır."
+      ]
+    },
+    {
+      "num": 40,
+      "stem": "Çevrimiçi alışverişin faydaları, evden çıkmadan istediğiniz zaman alışveriş yapabiliyor olmaktan ağır teslimatları çoğu zaman ücretsiz olarak kapınıza getirtme kolaylığına kadar çeşitlilik gösterir.",
+      "options": [
+        "The benefits of shopping online range from being able to shop whenever you want without leaving home, to the convenience of having heavy deliveries brought to your door often for free.",
+        "The advantage of shopping online is not only shopping whenever you like without leaving your home but also having heavy deliveries brought to your door generally for free.",
+        "Shopping online has a variety of benefits such as shopping whenever you want without leaving your home and easily having heavy deliveries brought to your door often for free.",
+        "From the advantage of shopping without leaving home to the comfort of having deliveries carried to your door whenever you want and often for free, the benefits of spending online vary substantially.",
+        "Being able to shop whenever you want and without leaving home as well as having heavy deliveries carried to your door often for free are among various benefits of shopping online."
+      ]
+    },
+    {
+      "num": 41,
+      "stem": "Kanaat önderleri toplumun içerisinde bilgi birikimleri ve kültürel nitelikleriyle diğer kişilerden daha önde olan ve bu nedenle de çevrelerindeki insanlar tarafından bilgilerine başvurulan kişilerdir.",
+      "options": [
+        "As opinion leaders are people who are more at the forefront than other people within a society due to their accumulation of knowledge and cultural qualifications, people in their surroundings consult these people on their knowledge.",
+        "Opinion leaders are people who are more at the forefront than other people within society due to their accumulation of knowledge and cultural qualifications, and thus consulted on their knowledge by the people in their surroundings.",
+        "Opinion leaders are consulted on their knowledge by the people in their surroundings given that they are more at the forefront than other people within society due to their accumulation of knowledge and cultural qualifications.",
+        "As a result of their accumulation of knowledge and cultural qualifications, opinion leaders are more at the forefront than other people within society, which leads people in their surroundings to consult them on their knowledge.",
+        "Opinion leaders are people who are consulted on their knowledge by the people in their surroundings due to their accumulation of knowledge and cultural qualifications, which puts them more at the forefront than other people within society."
+      ]
+    },
+    {
+      "num": 42,
+      "stem": "Ortaçağ Çinli bilim insanları yaşam süresini uzatacak bir içecek yapma umuduyla kimyasalları karıştırırken barutu kazara icat ettiler ancak yaklaşık yarım yüzyıl sonra, bu icat yaşamı kısaltan bir şeye dönüştü.",
+      "options": [
+        "Chinese scientists in medieval times were hoping to find a life-lengthening drink by mixing chemicals when they accidentally invented gunpowder; however, after nearly half a century this invention turned out to be something life-shortening.",
+        "Medieval Chinese scientists invented gunpowder by mistake when they were mixing chemicals with the aim of finding a life-lengthening drink; however, it took nearly half a century to realise that this invention is something life-shortening.",
+        "Although Chinese scientists in medieval times invented gunpowder by accident when they were mixing chemicals in the hope of finding a life-lengthening drink, after nearly half a century this invention turned out to be something life-shortening.",
+        "Gunpowder was invented accidentally by Chinese scientists in medieval times when they were mixing chemicals in the hope of finding a life-lengthening drink, but after nearly half a century this invention turned out to be something life-shortening.",
+        "Medieval Chinese scientists invented gunpowder by accident when they were mixing chemicals in the hope of finding a life-lengthening drink, but after nearly half a century this invention turned out to be something life-shortening."
+      ]
+    }
+  ]
+}

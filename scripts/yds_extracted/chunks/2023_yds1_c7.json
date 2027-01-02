@@ -1,0 +1,60 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 63,
+      "stem": "Silvia:\n– I am drowning in a sea of papers, documents, old photographs, and other research materials. What should I do?\nPeter:\n– I know, all that stuff can clutter your home or office and overwhelm you. There is a technique called 'keep or toss' to help you.\nSilvia:\n– What is that? Sounds like a game to me.\nPeter:\n– ----\nSilvia:\n– But what about things in between? I mean those which belong to neither category.\nPeter:\n– Keep them if you feel you will need them in the future.",
+      "options": [
+        "So many office workers used this technique in the 1950s in USA, but it's rather obsolete these days.",
+        "It's easy. Hold onto the necessary ones and throw away what you don't really need.",
+        "It comes from a Chinese philosophy of life which advises people not to collect things they don't really need.",
+        "To be honest, I don't know much about it. I guess we'd better search for it on the internet. Who knows, maybe it can help you.",
+        "I have been using it since I started my job to keep only the crucial ones for a couple of years."
+      ]
+    },
+    {
+      "num": 64,
+      "stem": "Jenny:\n– I can't stop worrying about things. Every time I do something, I get super anxious.\nSteve:\n– Worry is just a waste of time; it steals your joy.\nJenny:\n– I know it ruins my life, but I can't help it. It seems like a trait which is difficult to change. You know, I always see the grass greener on the other side of the fence. I can't look at the bright side.\nSteve:\n– ----\nJenny:\n– It's worth giving it a try. At least this way if I recognise my worries, they won't spiral out of control.",
+      "options": [
+        "If you frame your thoughts and let negativity take over, it'll be much more problematic.",
+        "It's the problem of overthinkers I guess. They think about issues over and over again, even by creating unrealistic scenarios.",
+        "It's OK to worry about the unpleasant outcomes of an event that had already happened. But why do you worry about the future? You never know what will happen.",
+        "There're some techniques to ease your worries. I know it may not be easy to stick to them but it'll pay off in the end.",
+        "Worrying doesn't change the result; it just complicates the issues further. You'll learn how to stop it when you realise this."
+      ]
+    },
+    {
+      "num": 65,
+      "stem": "Clive:\n– People say they're sick of targeted ads on social media because they feel like they are always being tracked. But, the more certain companies learn about us, the better they can create products and services that match our needs.\nAnna:\n– How about medical companies asking for consent to keep our medical data? We sign lengthy consent forms without fully understanding their terms or implications.\nClive:\n– ----\nAnna:\n– What if such confidential data is leaked and shared with third parties? I've heard about people prevented from purchasing life insurance or charged exorbitant fees by hospitals.\nClive:\n– Hmm, then these targeted ads could be a cause for concern.",
+      "options": [
+        "We may think we contribute to the field of medical science by doing so, but there're many people trying to deceive others.",
+        "They need this information for statistics and it helps them understand the prevalence of certain conditions. Why are you so suspicious of them?",
+        "I think seeing ads that match our needs is time-saving. Isn't it great not to go through the trouble of searching for exactly what you need?",
+        "Everything related to the internet is loaded with uncertainty anyway, which is why one has to do online shopping only from the most secure devices.",
+        "More and more people use applications that prevent ads, which I think will make a difference as to how much and what kind of information can be collected about us."
+      ]
+    },
+    {
+      "num": 66,
+      "stem": "Jamie:\n– As far as I see, you are quite good at communicating with your plants in the garden. You never return with an empty basket and your vase is always shining with new flowers.\nSandra:\n– Yeah, you have a point. And more importantly, it's not random. I always know the correct time to gather a new bunch of flowers from certain plants.\nJamie:\n– ----\nSandra:\n– Strikingly, the order of species leafing out any one garden is almost identical from year to year, with some species always starting the process early and others always late.\nJamie:\n– So, it means that a gardener just needs to observe her plants to learn their usual flowering times.",
+      "options": [
+        "How can you make sure that your plants will give you the same number of flowers every year?",
+        "How is it possible that you can be so sure of the best time to expect a plant to flower?",
+        "How do you keep your plants always in good condition to make them produce flowers?",
+        "How do you protect your plants from warming temperatures at certain times of the year?",
+        "How have you learnt which colours each plant flowers in a given time in your garden?"
+      ]
+    },
+    {
+      "num": 67,
+      "stem": "Sheila:\n– Look at this advert, Jerry. It is advertising a tour to Alaska, land of bitter cold temperatures and driving blizzards.\nJerry:\n– But that's not the whole reality. Alaska has its own attractions which grab tourists' attention.\nSheila:\n– Really? Like what?\nJerry:\n– The northern lights, pristine wilderness, and eight magnificent national parks, just to name a few.\nSheila:\n– ----\nJerry:\n– If so, you can read this atlas to gain more information about them.",
+      "options": [
+        "Still, many people don't seem to be interested in visiting such a cold place.",
+        "When you think about it, it's a pity that not many people prefer to visit this place.",
+        "I've also heard of its rich natural resources which make the place quite attractive for investors.",
+        "So, I reckon I need to raise my geographical knowledge on tourist destinations.",
+        "Alaska is one of the states of USA, not an independent country."
+      ]
+    }
+  ]
+}

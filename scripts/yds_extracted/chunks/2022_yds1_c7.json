@@ -1,0 +1,60 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 63,
+      "stem": "Tiffany:\n– I'm reading an article about organisations and wondering what NGO stands for.\nPatrick:\n– It's the abbreviation for ‘non-governmental organisation’. It's a specific type of voluntary organisation.\nTiffany:\n– ----\nPatrick:\n– Basically an NGO is a part of the voluntary sector, so in general they're private, non-profit-distributing and self-governing.\nTiffany:\n– The article also claims it's possible to distinguish between NGOs based in developed countries and those based in developing countries.",
+      "options": [
+        "I can understand the scale and importance of the voluntary sector is vast.",
+        "How are they distinct from government and commercial organisations?",
+        "I must ask then if it's necessary to divide organisations into such categories.",
+        "Are governments funding the voluntary sector to deliver public services?",
+        "Why do NGOs based in developing countries restrict themselves to specific geographic areas?"
+      ]
+    },
+    {
+      "num": 64,
+      "stem": "Thomas:\n– Yesterday I read about the effects of high caffeine intake, and as you’re addicted to coffee and tea, I thought I needed to share this with you.\nKatie:\n– Actually everyone knows about some of the harmful effects of excessive caffeine consumption, but I'm curious about what you’ll say.\nThomas:\n– As I've learned, high caffeine intake can trigger calcium loss from bones, increase blood pressure and affect fertility in women.\nKatie:\n– ----\nThomas:\n– Actually, the article I read mentioned replacing coffee with tea which has a lower level of caffeine. If you really need coffee, then limit it to two cups daily.",
+      "options": [
+        "Some of these are new to me and they are quite worrying, but I don't know how to avoid these risks.",
+        "I heard that people suffering from migraine are sensitive to caffeine intake. Did you read anything about that?",
+        "Besides these, one needs to pay attention to healthier eating habits such as drinking more water, and cutting out or limiting their sugar intake.",
+        "But coffee makes me stay awake while studying for my exams late at night. Do you mean that I need to find more appropriate times to study?",
+        "Getting a list showing the amounts of caffeine in drinks may be a good start for overcoming the addiction, but I don't know where to find one."
+      ]
+    },
+    {
+      "num": 65,
+      "stem": "Alan:\n– I never got the appeal of this ‘takeaway culture’ with coffee. You’re supposed to take your time and enjoy every last sip when it comes to drinking something as aromatic as coffee.\nJudy:\n– ----\nAlan:\n– What do you mean by that?\nJudy:\n– Well, you have to be on the run for work or some kind of errand all the time. You're not given a choice other than either taking the coffee with you or not having it at all.\nAlan:\n– You've a point. But then again, I’d rather have the opportunity to sit with a friend over coffee and get away from the worries of the day than just rush into new ones.",
+      "options": [
+        "Coffee has never been on the top of my list of things to try when I'm in a new environment. I prefer something I can consume faster, like soda.",
+        "I believe where you live plays a big role in such matters. If you live in the city centre, everything is more accessible.",
+        "Why not try other drinks, then? You can find all kinds of beverages in every corner of the city nowadays.",
+        "You seem to be going through some hectic times. But you have the chance to sit down at that café next to your workplace during the lunch break.",
+        "I think it has more to do with the fast-paced lifestyle modern societies impose on you than with anything else."
+      ]
+    },
+    {
+      "num": 66,
+      "stem": "Mary:\n– Could you please lend me some money? I’m badly in need of some for my weekend trip.\nJohn:\n– Well, yes. But I'll have to exchange some cryptocurrency to do that.\nMary:\n– ----\nJohn:\n– Yeah, that’s right, but you know things are changing, so am I.",
+      "options": [
+        "In fact, I don’t like spending money on new and risky things. I don’t want to lose my hard-earned cash on something that may fail.",
+        "I can’t understand how on earth you could do such a thing on terribly important educational issues.",
+        "I didn’t know that you used cryptocurrency. I thought you’d never rely on something that you couldn’t hold in your hands.",
+        "I know that you’re a star when it comes to finance, so I’m sure you’ll make it in investing.",
+        "I’m sorry. I’ve spent all my money on a new course on cryptocurrency. That’s why I have to do this."
+      ]
+    },
+    {
+      "num": 67,
+      "stem": "Sarah:\n– Talking about festivities, what do you know about Chinese New Year?\nBill:\n– Well, it can take place anytime in the first two months of the year with people dining with relatives and enjoying outdoor spectacles such as firecrackers, fireworks and dragon dancing.\nSarah:\n– ----\nBill:\n– That has something to do with the rising of the second new moon after the winter solstice and can occur anywhere between the 21 January and 20 February.",
+      "options": [
+        "Wouldn’t it be extraordinary to participate in such festive activities even in February?",
+        "Don’t you think it would be better to avoid having festivals for such a long duration?",
+        "Then, where is the logic in not holding Chinese New Year on the same day every year?",
+        "Isn’t it also known as the Spring Festival to usher out the old year and bring in the new?",
+        "Aren’t these major celebrations held on New Year’s Eve and New Year's Day?"
+      ]
+    }
+  ]
+}

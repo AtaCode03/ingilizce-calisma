@@ -1,0 +1,124 @@
+{
+  "passages": [
+    {
+      "id": "p17_21",
+      "text": "Mercury is the least explored of the rocky planets. (17)---- technical difficulties, the planet has been visited by just two missions to date: Mariner 10 in the mid-1970s and the more recent Messenger spacecraft, which studied Mercury from orbit. Spacecraft (18)---- extremely fast to get to Mercury. When they reach the planet, they must suddenly slow down enough to get into orbit just as the Sun's gravity is trying to accelerate them even more. In addition, the Sun's pull is so strong near Mercury that orbits around the planet are unstable, and (19)---- to the Sun makes it hard for spacecraft to maintain a stable temperature. (20)----, Mariner 10 and Messenger have reached the planet successfully and studied its features and properties. A third major mission, the joint European–Japanese BepiColombo, may reveal more (21)---- this intriguing planet."
+    },
+    {
+      "id": "p22_26",
+      "text": "The heart mystified ancient physicians. (22)---- all cultures recognised the relationship between the heart and life itself, they differed vastly in their interpretations of what that relationship was. The Egyptians held the heart to be the base of intellect and emotion in life and the measure of that life's worth with a person's passage (23)---- the afterworld. Mesopotamian and Sumerian physicians used medical herbs and botanicals to treat ailments (24)---- pounding of the pulse and heart weakness. Ancient Chinese physicians speculated that the heart circulated all of the body's (25)---- substances, including air, through a complex network of vessels and passageways. Within the tenets of primitive Chinese medicine, the pulse spoke to the physician, its rhythms and patterns (26)---- the story of the body's health and illnesses."
+    }
+  ],
+  "questions": [
+    {
+      "num": 17,
+      "stem": "",
+      "options": [
+        "Due to",
+        "Together with",
+        "In comparison with",
+        "According to",
+        "Similar to"
+      ]
+    },
+    {
+      "num": 18,
+      "stem": "",
+      "options": [
+        "may travel",
+        "have to travel",
+        "would be travelling",
+        "could have travelled",
+        "must have travelled"
+      ]
+    },
+    {
+      "num": 19,
+      "stem": "",
+      "options": [
+        "visibility",
+        "density",
+        "proximity",
+        "reflectivity",
+        "clarity"
+      ]
+    },
+    {
+      "num": 20,
+      "stem": "",
+      "options": [
+        "In other words",
+        "Otherwise",
+        "Hence",
+        "Nonetheless",
+        "Likewise"
+      ]
+    },
+    {
+      "num": 21,
+      "stem": "",
+      "options": [
+        "for",
+        "around",
+        "beyond",
+        "over",
+        "about"
+      ]
+    },
+    {
+      "num": 22,
+      "stem": "",
+      "options": [
+        "As long as",
+        "Provided that",
+        "Since",
+        "Though",
+        "In order that"
+      ]
+    },
+    {
+      "num": 23,
+      "stem": "",
+      "options": [
+        "upon",
+        "by",
+        "into",
+        "from",
+        "over"
+      ]
+    },
+    {
+      "num": 24,
+      "stem": "",
+      "options": [
+        "similar to",
+        "in the hope of",
+        "in accordance with",
+        "regardless of",
+        "such as"
+      ]
+    },
+    {
+      "num": 25,
+      "stem": "",
+      "options": [
+        "deficient",
+        "vital",
+        "peculiar",
+        "adverse",
+        "obsolete"
+      ]
+    },
+    {
+      "num": 26,
+      "stem": "",
+      "options": [
+        "to be presented",
+        "to present",
+        "presenting",
+        "having been presented",
+        "to have presented"
+      ]
+    }
+  ]
+}

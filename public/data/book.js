@@ -1,3 +1,5 @@
+/* Reader at Work I — PyMuPDF (fitz) ile PDF'ten paragraf & soru yapısına göre ayrıştırıldı.
+   Oluşturan: scripts/parse_book.py */
 window.BOOK = [
   {
     "num": 3,
@@ -5,7 +7,7 @@ window.BOOK = [
     "rawTitle": "LONGLEAT HOUSE",
     "bookPage": "2",
     "paragraphs": [
-      "Longleat House is 140 kilometres west of London, between the cities of Salisbury and Bath. The house is the home of Lord Bath. & is about 400 years old. Visitors can walk through and look at the beautiful rooms and they can see the antique furniture in the rooms. There is also 5 a Safari Park at Longleat House. Visitors can drive through the park and see many animals there.",
+      "Longleat House is 140 kilometres west of London, between the cities of Salisbury and Bath. The house is the home of Lord Bath. It is about 400 years old. Visitors can walk through and look at the beautiful rooms and they can see the antique furniture in the rooms. There is also a Safari Park at Longleat House. Visitors can drive through the park and see many animals there.",
       "Longleat House is open every day from 10 o'clock in the morning to 6 o'clock in the evening. The Safari Park is open only in the summer."
     ],
     "footnotes": [],
@@ -118,7 +120,7 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "What's there on 9th Street?",
+            "q": "What 's there on 9th Street?",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -419,10 +421,33 @@ window.BOOK = [
     "rawTitle": "THE OLD ENGLAND RESTAURANT & THE STATUE OF LIBERTY",
     "bookPage": "7",
     "paragraphs": [
-      "Nailsca, near Bristol ______ Tel: 148952",
-      "Come lo ihc Old England Restaurant in Nailsca for Many tourists visit this lunch and dinner! Enjoy our excellent international famous statue* every year. It food from China, India, and Italy. We have wonderful was a present from the French steaks, fish and chicken. Sit in our lovely garden and to the Americans. The statue is try our Italian spaghetti and tomato soup. Our on Liberty Island. There are restaurant is clean. Our meals arc fantastic. They arc ferryboats from Battery Park to never cold and always delicious. ______ Liberty Island. The trip to the",
-      "Come and have a good lime with your friends at our Statue of Liberty takes 15 nightclub. Listen to music and dance from 11 pm to 3 minutes. Tickets for the boat am. We serve interesting drinks from different trip are $6 for adults, $3 for countries. ______ children 3-7 years old and free",
-      "Do you want lo book a table? Phone NOW! We are for children under 3 years old. very busy at lunch-times! Remember - The Old Boats leave Battery Park seven England Restaurant is the restaurant for all occasions: days a week, every half hour birthdays, business lunches and evening meals, all at from 9:30 am to 3:30 pm. The reasonable prices. ______ statue is open until 5 pm. The Open for lunch: 12:00 - 2:00 pm. ______ last boat returns at 5:00 pm. Open for dinner: from 6:30 until midnight.",
+      "Nailsea, near Bristol",
+      "Tel: 148952",
+      "Come to the Old England Restaurant in Nailsea for lunch and dinner! Enjoy our excellent international food from China, India, and Italy. We have wonderful steaks, fish and chicken. Sit in our lovely garden and try our Italian spaghetti and tomato soup. Our restaurant is clean. Our meals are fantastic. They are never cold and always delicious.",
+      "Come and have a good time with your friends at our nightclub. Listen to music and dance from 11 pm to 3 am. We serve interesting drinks from different countries.",
+      "Do you want to book a table? Phone NOW! We are very busy at lunch-times! Remember - The Old England Restaurant is the restaurant for all occasions:",
+      "birthdays, business lunches and evening meals, all at reasonable prices.",
+      "Open for lunch: 12:00 - 2:00 pm.",
+      "Open for dinner: from 6:30 until midnight.",
+      "THE STATUE OF",
+      "LIBERTY",
+      "Many tourists visit this",
+      "famous statue* every year. It",
+      "was a present from the French",
+      "to the Americans. The statue is",
+      "on Liberty Island. There are",
+      "ferryboats from Battery Park to",
+      "Liberty Island. The trip to the",
+      "Statue of Liberty takes 15",
+      "minutes. Tickets for the boat",
+      "trip are $6 for adults, $3 for",
+      "children 3-7 years old and free",
+      "for children under 3 years old.",
+      "Boats leave Battery Park seven",
+      "days a week, every half hour",
+      "from 9:30 am to 3:30 pm. The",
+      "statue is open until 5 pm. The",
+      "last boat returns at 5:00 pm.",
       "'statue: heykel"
     ],
     "footnotes": [],
@@ -440,7 +465,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -499,7 +526,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Why ar* the meals at the Old England Restaurant fantastic?",
+            "q": "Why are the meals at the Old England Restaurant fantastic?",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -526,8 +553,8 @@ window.BOOK = [
     "rawTitle": "THE GARSTON FAMILY",
     "bookPage": "10",
     "paragraphs": [
-      "Mr. and Mrs. Garston live in a small village near London. They've got two dogs. Their names are Bruce and Spot. The dogs eat meat, biscuits and special dog food. Mr. Garston buys their food in London because the shops in their village don't sell dog food. The Garstons 5 have got neighbours, too, but they don't like Bruce and Spot because they've got a cat. The postman doesn't like the dogs, either.",
-      "Mr. Garston goes to London every day because he works there. He comes home at six. The dogs always wait for him. They stand near the door and bark. They are happy because they go for a long walk in the 10 evening with Mr. Garston."
+      "Mr. and Mrs. Garston live in a small village near London. They've got two dogs. Their names are Bruce and Spot. The dogs eat meat, biscuits and special dog food. Mr. Garston buys their food in London because the shops in their village don't sell dog food. The Garstons have got neighbours, too, but they don't like Bruce and Spot because they've got a cat. The postman doesn't like the dogs, either.",
+      "Mr. Garston goes to London every day because he works there. He comes home at six. The dogs always wait for him. They stand near the door and bark. They are happy because they go for a long walk in the evening with Mr. Garston."
     ],
     "footnotes": [],
     "sections": [
@@ -638,7 +665,8 @@ window.BOOK = [
       "world!",
       "ROOMS",
       "Claude Lclouch.",
-      "3.00 5.00 7.00 9.00 LONG LIVE LIFE ______ Minimum age: 14 years",
+      "3.00 5.00 7.00 9.00 LONG LIVE LIFE",
+      "Minimum age: 14 years",
       "Minimum age: 14 years",
       "2.00 4.00 6.00 8.00 10.00",
       "Starring",
@@ -714,7 +742,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "F2.F3.T4.F5.T",
+            "answerText": "F",
             "answer": 1
           },
           {
@@ -725,7 +753,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "3",
@@ -735,7 +765,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "4",
@@ -745,7 +777,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "5",
@@ -755,7 +789,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           }
         ]
       }
@@ -769,31 +805,57 @@ window.BOOK = [
     "bookPage": "13–15",
     "paragraphs": [
       "Second",
-      "CONFERENCE EXCHANGE MANAGER'S",
-      "OFFICES ______ Floor",
-      "ROOMB BUREAU ______ OFFICE",
-      "First ______ CONFERENCE ______ HAIR",
-      "SAUNA Floor ______ ROOM A ______ SALON",
-      "INTERNATIONAL COFFEE GIFT",
-      "BAR ______ SHOP ______ SHOP BOUTIQUE",
-      "Ground SWIMMING ______ FLOWER",
-      "RECEPTIONDESK",
-      "SHOP Floor",
+      "EXCHANGE",
+      "CONFERENCE",
+      "MANAGER'S",
+      "Floor",
+      "OFFICES",
+      "BUREAU",
+      "ROOMB",
+      "OFFICE",
+      "First",
+      "CONFERENCE",
+      "HAIR",
+      "SAUNA",
+      "Floor",
+      "ROOM A",
+      "SALON",
+      "COFFEE",
+      "GIFT",
+      "INTERNATIONAL",
+      "BAR",
+      "SHOP",
+      "SHOP",
+      "BOUTIQUE",
+      "Ground",
+      "FLOWER SWIMMING",
+      "RECEPTION DESK",
+      "SHOP",
+      "Floor",
       "POOL",
       "INTERNATIONAL",
-      "MAIN ENTRANCE ______ FRESTAURANT",
+      "MAIN ENTRANCE",
+      "F RESTAURANT",
       "1",
       "MEN'S",
       "CHANGING",
-      "ROOM ______ CAR Basement",
-      "WOMEN'S ______ PARK",
-      "CHANGING ______ KITCHEN",
       "ROOM",
-      "INTERNATIONAL",
-      "THE ______ HOTEL",
+      "CAR Basement",
+      "WOMEN'S",
+      "PARK",
+      "CHANGING",
+      "KITCHEN",
+      "ROOM",
+      "THE INTERNATIONAL HOTEL",
       "At your service...",
-      "Boutique. High quality clothes for ______ Exchange Bureau. You can men and women. ______ change your foreign currency and Car Park. Park your car in safety, ______ traveller's cheques in this hotel. in the hotel car park. ______ Closed on Sunday.",
-      "Coffee Shop. Snacks or meals ______ The International Bar from 8 am to midnight every day. ______ Open 11 am -1 am.",
+      "Boutique. High quality clothes for",
+      "Exchange Bureau. You can men and women.",
+      "change your foreign currency and",
+      "traveller's cheques in this hotel. Car Park. Park your car in safety, in the hotel car park.",
+      "Closed on Sunday.",
+      "Coffee Shop. Snacks or meals",
+      "The International Bar from 8 am to midnight every day.",
+      "Open 11 am -1 am.",
       "Flower Shop. Flowers delivered.",
       "The International Restaurant Open 9 am - 5.30 pm. Closed on",
       "Open 7-11 am for breakfast. Sunday.",
@@ -876,16 +938,31 @@ window.BOOK = [
     "rawTitle": "JOB ADVERTISEMENTS",
     "bookPage": "15",
     "paragraphs": [
-      "Reporter wanted ______ Driver, aged 30-50, wanted for Selton Times, aged \" ______ for school bus. Some 18-30. Must have a driving ______ cleaning also. Must be good licence. Typing necessary. ______ with children.",
-      "Interest in sport/theatre. ______ 7.00 am - 2.00 pm only. 40 hours/week. ______ Contact John Brown.",
-      "Tel: 756-4529 ______ Tel: 676-4327 The Selton Times",
-      "ELECTRONIC ENGINEER ______ OFFICE ASSISTANT Required, micro-computer ______ A varied and interesting position experience, driving licence ______ with a good telephone manner,",
-      "necessary. ______ good typing, nice personality and",
-      "Salary negotiable. ______ lots of common sense.",
-      "If you are 16 to 19 then send hand",
-      "P.K. Electronics ______ written details to: 41 Stoughton House,",
-      "Suffolk ______ Mr. B.K. Graves,",
-      "Tel: 431-2605 ______ H.G. White,",
+      "Reporter wanted",
+      "Driver, aged 30-50, wanted for Selton Times, aged \"",
+      "for school bus. Some 18-30. Must have a driving",
+      "cleaning also. Must be good licence. Typing necessary.",
+      "with children.",
+      "Interest in sport/theatre.",
+      "7.00 am - 2.00 pm only. 40 hours/week.",
+      "Contact John Brown.",
+      "Tel: 756-4529",
+      "Tel: 676-4327 The Selton Times",
+      "ELECTRONIC ENGINEER",
+      "OFFICE ASSISTANT",
+      "A varied and interesting position Required, micro-computer experience, driving licence",
+      "with a good telephone manner,",
+      "necessary.",
+      "good typing, nice personality and",
+      "Salary negotiable.",
+      "lots of common sense.",
+      "If you are 16 to 19 then send hand-",
+      "P.K. Electronics",
+      "written details to: 41 Stoughton House,",
+      "Mr. B.K. Graves,",
+      "Suffolk",
+      "Tel: 431-2605",
+      "H.G. White,",
       "Whitehall Road",
       "Peterborough"
     ],
@@ -904,7 +981,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -1019,9 +1098,12 @@ window.BOOK = [
     "rawTitle": "VARIOUS ADVERTISEMENTS",
     "bookPage": "17–18",
     "paragraphs": [
-      "21 Old Street London W2 1QB ______ sing their new song",
-      "Telex: 860 703 WEND ______ YOU'RE DRIVING ME CRAZY",
-      "at the We offer: ______ University of Texas * small classes (maximum 12 students/",
+      "21 Old Street",
+      "London W2 1QB",
+      "sing their new song Telephone: 01-402 7235 Telex: 860 703 WEND",
+      "YOU'RE DRIVING ME CRAZY",
+      "at the We offer:",
+      "University of Texas * small classes (maximum 12 students/",
       "Fri. and Sat.",
       "class)",
       "8:00 p.m.",
@@ -1030,11 +1112,15 @@ window.BOOK = [
       "Don't miss this concert.",
       "Certificate * accommodation service",
       "808 University Avenue, 555-6000 * central London location.",
-      "E D W A R DS C O L L E GE OF",
-      "E N G L I SH",
-      "and Further Studies ______ Opera Director: Richard James BA(hons.), MA, * General English ______ Coliseum (St Martins Lane",
+      "E D W A R D S C O L L E G E O F",
+      "E N G L I S H",
+      "and Further Studies",
+      "Opera Director: Richard James BA(hons.), MA, * General English",
+      "Coliseum (St Martins Lane",
       "VC2, 836 3161 cc240 5258): * Specialist English (Business,",
-      "English National Opera",
+      "English",
+      "National",
+      "Opera",
       "Import/Export, Hotel Operations)",
       "revives Madam Butterfly, * Computer Courses",
       "in Graham Vick's subtle",
@@ -1047,18 +1133,14 @@ window.BOOK = [
       "now playing at the Concert Hall",
       "WHY NOT GET A PEN-FRIEND?",
       "8:30 p.m.",
-      "We have contacts in many countries. ______ \"a great classical music group\""
+      "We have contacts in many countries.",
+      "\"a great classical music group\""
     ],
-    "footnotes": [
-      {
-        "word": "Telephone",
-        "meaning": "01-402 7235"
-      }
-    ],
+    "footnotes": [],
     "sections": [
       {
         "label": "",
-        "instruction": "Write to: ______ Susan Treynor FOREIGN FRIENDS AGENCY ______ of the Evening Star 23 Ramford Rd., Bristol, B53 7HZ ______ Admission $7.50 Mark the statements as True (T) or False (F).",
+        "instruction": "Write to: Susan Treynor FOREIGN FRIENDS AGENCY of the Evening Star 23 Ramford Rd., Bristol, B53 7HZ Admission $7.50 Mark the statements as True (T) or False (F).",
         "events": [],
         "items": [
           {
@@ -1069,7 +1151,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -1134,7 +1218,7 @@ window.BOOK = [
       "The Chinese live in Chinatown. There are many Chinese restaurants there. The houses, post boxes and telephones in the streets are very interesting. This part of the town is exactly like China.",
       "Fisherman's Wharf is another place where tourists want to go. You can find a table in a nice little restaurant near the sea there. You can eat sea food and look at the Golden Gate Bridge. You can watch the ships passing under it and the cars crossing it. The Golden Gate Bridge is the symbol of San Francisco.",
       "After you finish your meal, you can take a boat trip to Alcatraz. Alcatraz was a famous prison between 1866 and 1920, but only tourists go there now.",
-      "San Francisco is different from other American cities. It is more European. The sun always shines there and there are a lot of things you can do at night - you can go to the nightclubs, discos, restaurants, cinemas and theatres. That's why a lot of young people want to live in San Francisco. f^"
+      "San Francisco is different from other American cities. It is more European. The sun always shines there and there are a lot of things you can do at night - you can go to the nightclubs, discos, restaurants, cinemas and theatres. That's why a lot of young people want to live in San Francisco. f ^"
     ],
     "footnotes": [],
     "sections": [
@@ -1484,8 +1568,10 @@ window.BOOK = [
     "rawTitle": "LETTER FROM PAM",
     "bookPage": "24–25",
     "paragraphs": [
-      "Pam Robinson is^a stewardess. She is from the U.S.A. She works for a big airline company. She flies to a lot of countries. She wrote a letter to her father from Tokyo.",
-      "(Dear ______ 'father,",
+      "Pam Robinson is^a stewardess. She is from the U.S.A. She works for a big airline company. She flies to a lot of countries. She wrote a letter to her father from",
+      "Tokyo.",
+      "(Dear",
+      "'father,",
       "'We are. in Tokyo today and I'm happy Because I can unite to you.",
       "you kjiow, this is my second month in this job hut I likp it very much. I zoos in a Cot of different places Cast month. I zoos in 'England, Canada, and Turkey- I wanted to phone you from Istanbul but I didn't have any time.",
       "yesterday we were in Istanbul again. 'We were free for tweCve hours. *We didn't want to stay at the airport, first we went to a restaurant near the airport and had Cunch because we were very hungry. The food wasn't very good but it was cheap. Then we went to the city and saw a Cot of interesting places, too. The peopCe, the houses, the food! 'Everything is wonderful in Tokyo, too. I want to buy some things for you here.",
@@ -1675,10 +1761,18 @@ window.BOOK = [
     "rawTitle": "MAHATMA GANDHI",
     "bookPage": "27",
     "paragraphs": [
-      "Mahatma Gandhi was born in India in 1869. He became one of his country's leaders. Life was difficult when he was young. He got married at the age of thirteen; a common custom in India at that time. He studied law at the university. He went to London and became a lawyer. Then he returned to his country. A few years later, he went to work in South Africa. He organised demonstrations* and they sent him to prison several times. Twenty years later, he returned to India. There, he worked hard to help the poor. He played a very important role in the independence* of India. A fanatic killed him in 1948.",
-      "*demonstration: gösteri 'independence: bağımsızlık"
+      "Mahatma Gandhi was born in India in 1869. He became one of his country's leaders. Life was difficult when he was young. He got married at the age of thirteen; a common custom in India at that time. He studied law at the university. He went to London and became a lawyer. Then he returned to his country. A few years later, he went to work in South Africa. He organised demonstrations* and they sent him to prison several times. Twenty years later, he returned to India. There, he worked hard to help the poor. He played a very important role in the independence* of India. A fanatic killed him in 1948."
     ],
-    "footnotes": [],
+    "footnotes": [
+      {
+        "word": "demonstration",
+        "meaning": "gösteri"
+      },
+      {
+        "word": "independence",
+        "meaning": "bağımsızlık"
+      }
+    ],
     "sections": [
       {
         "label": "",
@@ -2013,8 +2107,8 @@ window.BOOK = [
     "rawTitle": "SUPER TANKER DISASTER",
     "bookPage": "31",
     "paragraphs": [
-      "\"THUftSbAY, JÂNÜAkV llth ______ No. 732 142",
-      "SUPER TANKER DISASTER!",
+      "\"THUftSbAY, JÂNÜAkV llth",
+      "No. 732 142 SUPER TANKER DISASTER!",
       "There was a bad accident in the English Channel at about two this morning. An English oil tanker crashed into an Italian cargo ship. They say that the accident happened because it was very stormy... (more on page 8)"
     ],
     "footnotes": [],
@@ -2053,9 +2147,12 @@ window.BOOK = [
     "rawTitle": "SELTON'S SECOND SHOPPING CENTRE",
     "bookPage": "32",
     "paragraphs": [
+      "No. 532 142",
+      "SELTON'S SECOND SHOPPING CENTRE",
       "OPENED YESTERDAY!",
       "The four-floor building has everything from books to shoes. You can find fashionable clothes for your family and friends. You can have breakfast, lunch and dinner at the lovely cafes and restaurants.",
-      "SeCton Stopping Centre Cafes & Restaurants open : Monday-Friday (7 am - 9 pm)",
+      "SeCton Stopping",
+      "Centre Cafes & Restaurants open : Monday-Friday (7 am - 9 pm)",
       "Saturday (7 am - 10 pm)",
       "Stores open : Monday-Friday (7 am - 8 pm) / Saturday (7 am - 10 pm)",
       "Centre closed on Sundays."
@@ -2227,8 +2324,24 @@ window.BOOK = [
     "paragraphs": [
       "Tom is a student at the Bailey School. This is his diary.",
       "1996/November",
-      "25 Monday ______ 26 Tuesday ______ 27 Wednesday",
-      "'Everythingischanging.Last This evening my friends and f Idon'tenjoyBeingwithJackieweek, there were no dosses in Were at the coffee bar and I She likes TV. I don't. Â(pt the mornings. 9(ow we have met Anna • a beautiful ______ every night! I was at thefolk. frendi dosses every morning American nurse. She's staying ctuB this evening • very good. ani dance twice a week, 'Jijght at the Mayfair 'Motet, just ______ I'm reading a fantastic Book, now we're studying 'Endgame, opposite the 'Bailey School'. about India called 'The Jewel a pCay By Samuel 'Beckett- It's ______ in the Crown By TaulScolt. I verySoring. ______ want tosee Anna again'."
+      "26 Tuesday",
+      "27 Wednesday 25 Monday",
+      "'Everything is changing. Last",
+      "This evening my friends and f",
+      "I don't enjoy Being with Jackieweek, there were no dosses in",
+      "Were at the coffee bar and I",
+      "She likes TV. I don't. Â(pt the mornings. 9(ow we have",
+      "met Anna • a beautiful",
+      "every night! I was at the folk. frendi dosses every morning",
+      "American nurse. She's staying",
+      "ctuB this evening • very good. ani dance twice a week, 'Jijght",
+      "at the Mayfair 'Motet, just",
+      "I'm reading a fantastic Book,",
+      "about India called 'The Jewel now we're studying 'Endgame,",
+      "opposite the 'Bailey School'.",
+      "a pCay By Samuel 'Beckett- It's",
+      "in the Crown By TaulScolt. I very Soring.",
+      "want to see Anna again'."
     ],
     "footnotes": [],
     "sections": [
@@ -2368,7 +2481,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -2398,7 +2513,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "5",
@@ -2408,7 +2525,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "6",
@@ -2418,7 +2537,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "7",
@@ -2428,7 +2549,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           }
         ]
       }
@@ -2443,7 +2566,7 @@ window.BOOK = [
     "paragraphs": [
       "Money =================================^^ There are one hundred pence (lOOp) in a pound (£1). People sometimes say \"p\" instead of \"pence\", for example, \"eighty p\". Not all banks change foreign money, but you can usually find at least one bank in each town that will do it",
       "Where To °*~j Hotels are very expensive in Britain. A cheaper solution is a ' bed and breakfast' in someone's home. Information centres or tourist offices can help you to find these. There are also youth hostels and campsites in many places.",
-      "Writing Home = = = = = = = = = = = = = = = = = = = = = = = = = = = =^ Stamps can only be bought in post offices; but nearly every village (or part of a town) has a post office. Often it is inside a small shop.",
+      "Writing Home = = = = = = = = = = = = = = = = = = = = = = = = = = = = ^ Stamps can only be bought in post offices; but nearly every village (or part of a town) has a post office. Often it is inside a small shop.",
       "Getting Around = Trains are quite good in Britain. If you are under 24 or over 65, or if you are travelling with a family, ask about 'railcards' for cheaper fares on the train. There are also coaches (long-distance buses) between some towns and cities; these are cheaper than trains. In towns and cities, there are usually buses, and in London there is also an underground. But the underground is not easy to use, so you should learn about it before you use it. You can get information about the system in all the stations in London.",
       "Eating Out ======================================^^ Restaurants are often expensive, and you cannot be sure the food will be good. But Indian and Chinese restaurants serve good meals, which are cheap. Pubs sometimes serve good food but it is usually quite expensive. Fast food shops - fish and chip shops, hamburger shops - are cheap, but the food is not always very good."
     ],
@@ -2465,7 +2588,7 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "If you don't have much money, you can stay at a 'bed and breakfast' place, at a ______ or at a ______ _j ______ .",
+            "q": "If you don't have much money, you can stay at a 'bed and breakfast' place, at a ______ or at a ______ _ j ______ .",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -2589,11 +2712,9 @@ window.BOOK = [
           },
           {
             "id": "3",
-            "q": "a) Which is cheaper, petrol or coal?",
-            "options": [
-              "b) Whi^h to more economical, a train or a truck?"
-            ],
-            "type": "mcq",
+            "q": "a) Which is cheaper, petrol or coal? b) Which is more economical, a train or a truck?",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
@@ -2711,8 +2832,8 @@ window.BOOK = [
     "rawTitle": "HOME SWEET HOME",
     "bookPage": "43–44",
     "paragraphs": [
-      "For many British people, a house is the most important thing in their lives. In fact, 60% of the population doesn't live in rented housing. They would rather have their own houses, but prices are going up all the time, and many young people have not got enough money to buy a 5 house. They live in small flats or in their parents' house (even when they are married).",
-      "Prices are especially high in the southeast of England. In the north, and in Scotland, prices are quite low. Young people often buy old houses, perhaps more than a hundred years old because they are not so 10 expensive. But they have to spend a lot of time and money on repairs and decoration.",
+      "For many British people, a house is the most important thing in their lives. In fact, 60% of the population doesn't live in rented housing. They would rather have their own houses, but prices are going up all the time, and many young people have not got enough money to buy a house. They live in small flats or in their parents' house (even when they are married).",
+      "Prices are especially high in the southeast of England. In the north, and in Scotland, prices are quite low. Young people often buy old houses, perhaps more than a hundred years old because they are not so expensive. But they have to spend a lot of time and money on repairs and decoration.",
       "r"
     ],
     "footnotes": [],
@@ -2755,11 +2876,9 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "a) Why do most young people buy old houses?",
-            "options": [
-              "b) What do they have to do then?"
-            ],
-            "type": "mcq",
+            "q": "a) Why do most young people buy old houses? b) What do they have to do then?",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
@@ -2802,18 +2921,20 @@ window.BOOK = [
     "bookPage": "45",
     "paragraphs": [
       "Dr. Keller is at a party at the United Nations.",
-      "Host: Dr. Keller, I'd like you to meet Mr. Hakada. Mr. Hakada is the",
-      "director of the United Nations University in Tokyo. Mr. Hakada,",
-      "this is Dr. Keller. She works for the World Health Organisation. Mr. Hakada: How do you do, Dr. Keller?",
-      "Dr. Keller: It's a pleasure to meet you, Mr. Hakada.",
-      "Mr. Hakada: Are you going to attend the World Health Conference in Toronto",
-      "this weekend?",
-      "Dr. Keller: No. I have \\o return to Geneva on Friday. Please tell me about",
-      "the UN University, Mr. Hakada. I know very little about it. Mr. Hakada: We do a lot of research at the UN University. We don't have a",
-      "campus but we have offices in Tokyo. Have you visited them?",
-      "Dr. Keller: No, I haven't.",
-      "Mr. Hakada: Would you like to see them when you come to Tokyo?",
-      "Dr. Keller: Yes, I'd like to. Thank you for the invitation."
+      "Dr. Keller, I'd like you to meet Mr. Hakada. Mr. Hakada is the Host:",
+      "director of the United Nations University in Tokyo. Mr. Hakada, this is Dr. Keller. She works for the World Health Organisation. Mr. Hakada:",
+      "How do you do, Dr. Keller?",
+      "Dr. Keller:",
+      "It's a pleasure to meet you, Mr. Hakada.",
+      "Mr. Hakada:",
+      "Are you going to attend the World Health Conference in Toronto this weekend?",
+      "Dr. Keller:",
+      "No. I have \\o return to Geneva on Friday. Please tell me about the UN University, Mr. Hakada. I know very little about it. Mr. Hakada:",
+      "We do a lot of research at the UN University. We don't have a campus but we have offices in Tokyo. Have you visited them? Dr. Keller:",
+      "No, I haven't.",
+      "Mr. Hakada:",
+      "Would you like to see them when you come to Tokyo? Dr. Keller:",
+      "Yes, I'd like to. Thank you for the invitation."
     ],
     "footnotes": [],
     "sections": [
@@ -2824,7 +2945,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "What does Mr. Hakada do? ______ * 1 — '^ •• ' W '•—-• • •' — t • ' '- '—' -'\" — -— '— • •*» • ' ••—•111- — — II!•! •*—..1 • •' I I -111 I llll I I — I.M.—",
+            "q": "What does Mr. Hakada do? ______ * 1 — '^ •• ' W ' • — - • ______ • ______ •' ______ — ______ t ______ • ______ ' ______ '- ______ '—' ______ - ' \" ______ — ______ -— '— ______ • •*» • ______ ' ______ • • — • 1 1 1 - ______ — ______ — ______ II ______ !•! ______ •*—. ______ .1 ______ • ______ •' ______ I ______ I - 1 1 1 I llll I I ______ — I. M. —",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -2846,8 +2967,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "She hiu to -stum to Geneva .>r. I:ii;*;iy.",
-            "answer": "She hiu to -stum to Geneva .>r. I:ii;*;iy."
+            "answerText": "She hiu to -stum to Geneva .>r. I :ii;*;iy.",
+            "answer": "She hiu to -stum to Geneva .>r. I :ii;*;iy."
           },
           {
             "id": "4",
@@ -2895,9 +3016,9 @@ window.BOOK = [
     "bookPage": "46–47",
     "paragraphs": [
       "Laura Denison, famous singer and star of Top Twenty, was born in Bristol in 1953. Her parents originally came from Ireland. Laura's father was a customs officer on the Bristol docks. Unfortunately, he died a few years ago.",
-      "5 ______ Laura, who is an only child, grew up in the suburbs of Bristol. She started her education at a local school and then moved to a large, modern comprehensive school in another part of the city.",
-      "After leaving school when she was 18, Laura went to Bristol University to study history and economics. She stayed there for three 10 years. When she was at the university, she joined a university music group, and started to sing. It was at this time that she wrote her famous song The Price of Peace'. When she finished university she joined another group and began to earn money with her performances and songs.",
-      "15 When she was 21, she married Tony Harper, who was a student at that time. They have two children - a boy and a girl. When they got married they rented a beautiful farm house in a suburb of Bristol. They are still there but only a few days ago they decided to leave Britain and move to Los Angeles."
+      "Laura, who is an only child, grew up in the suburbs of Bristol. She started her education at a local school and then moved to a large, modern comprehensive school in another part of the city.",
+      "After leaving school when she was 18, Laura went to Bristol University to study history and economics. She stayed there for three years. When she was at the university, she joined a university music group, and started to sing. It was at this time that she wrote her famous song The Price of Peace'. When she finished university she joined another group and began to earn money with her performances and songs.",
+      "When she was 21, she married Tony Harper, who was a student at that time. They have two children - a boy and a girl. When they got married they rented a beautiful farm house in a suburb of Bristol. They are still there but only a few days ago they decided to leave Britain and move to Los Angeles."
     ],
     "footnotes": [],
     "sections": [
@@ -3086,26 +3207,99 @@ window.BOOK = [
     "paragraphs": [
       "Some children in England don't go to school but they study at home. Do you think it's right?",
       "Our reporter, Jean Anderson, went to talk to some children. The Richardsons live in a big old house, 20 kilometres from London. The family is large - two girls and three boys. Our reporter visited them on a Wednesday morning. The children were at home. She heard music inside the house, a piano and a guitar. A normal family? A normal day? Yes, but in one way the Kichardsons are very different. The children don't go to school. Their parents, Marian and Roger, teach them at home.",
-      "H 1. What is Jean Anderson's job?",
-      "2. How many children have Marian and Roger got?",
-      "3. Why were the children at home on a Wednesday morning?",
-      "4. Who teaches them?",
-      "5. Where do the children study?",
-      "Jean Anderson spoke to Marian Richardson. Marian said:",
-      "\"My husband and I don't like the schools in our town. We don't think the teachers are very good. The children don't learn much. Some children at these schools can't readTIt's terrible. Go to the schools and look: the children fight; smoke and drink. Roger and I are both teachers. We can teach them more at home.\"",
-      "I",
-      "6. Mark the statements as True (T) or False (F).",
-      "a) Mrs. Richardson likes the teachers in the town.",
-      "b) Mrs. Richardson's children smoke and drink.",
-      "7. What can't some of the children do at the schools in their town?",
-      "Jean Anderson also spoke to Ginny. Ginny is one of the daughters of the family. She said: \"We all love music. I play the piano and Donald plays the guitar. My parents are very good at music and languages. The schools here are very bad. We learn more at home. I think we're lucky.\"",
-      "I",
-      "8. Mark the statement as True (T) or False (F).",
-      "Ginny is happy because she thinks she learns more at home.",
-      "9. What does Ginny think about the schools in the town?"
+      "H"
     ],
     "footnotes": [],
-    "sections": [],
+    "sections": [
+      {
+        "label": "",
+        "instruction": "",
+        "events": [],
+        "items": [
+          {
+            "id": "1",
+            "q": "What is Jean Anderson's job?",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "She is a reporter",
+            "answer": "She is a reporter"
+          },
+          {
+            "id": "2",
+            "q": "How many children have Marian and Roger ______ got?",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "They vc got two daughters and three sons. • They have got five children",
+            "answer": "They vc got two daughters and three sons. • They have got five children"
+          },
+          {
+            "id": "3",
+            "q": "Why were the children at home ______ on a Wednesday morning?",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "Because they don't f.o to school/they study at home/their parents teach them at home.",
+            "answer": "Because they don't f.o to school/they study at home/their parents teach them at home."
+          },
+          {
+            "id": "4",
+            "q": "Who teaches them?",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "Their parents/Marian and Roger teach them.",
+            "answer": "Their parents/Marian and Roger teach them."
+          },
+          {
+            "id": "5",
+            "q": "Where do the children study? Jean Anderson spoke to Marian Richardson. Marian said: \"My husband and I don't like the schools in our town. We don't think the teachers are very good. The children don't learn much. Some children at these schools can't readTIt's terrible. Go to the schools and look: the children fight; home.\" I smoke and drink. Roger and I are both teachers. We can teach them more at",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "They study at home",
+            "answer": "They study at home"
+          },
+          {
+            "id": "6",
+            "q": "Mark the statements as True (T) or False (F).",
+            "options": [
+              "a) Mrs. Richardson likes the teachers in the town.",
+              "b) Mrs. Richardson's children smoke and drink."
+            ],
+            "type": "mcq",
+            "skill": "tf",
+            "answerText": "»)P b)F"
+          },
+          {
+            "id": "7",
+            "q": "What can't some of the children do at the schools in their town? Jean Anderson also spoke to Ginny. Ginny is one of the daughters of the family. She said: \"We all love music. I play the piano and Donald plays the guitar. My parents are very good at music and languages. The schools here I are very bad. We learn more at home. I think we're lucky.\"",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "They can't read. i.T",
+            "answer": "They can't read. i.T"
+          },
+          {
+            "id": "8",
+            "q": "Mark the statement as True (T) or False (F). Ginny is happy because she thinks she learns more at home.",
+            "options": [],
+            "type": "open",
+            "skill": "tf"
+          },
+          {
+            "id": "9",
+            "q": "What does Ginny think about the schools in the town?",
+            "options": [],
+            "type": "open",
+            "skill": "detail",
+            "answerText": "(She thinks) they are very bad.",
+            "answer": "(She thinks) they are very bad."
+          }
+        ]
+      }
+    ],
     "chapter": "Texts 31–60"
   },
   {
@@ -3188,8 +3382,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "a 2-c 3 c 4b S. d",
-            "answer": "a 2-c 3 c 4b S. d"
+            "answerText": "a 2-c 3 c 4 b S. d",
+            "answer": "a 2-c 3 c 4 b S. d"
           },
           {
             "id": "2",
@@ -3239,7 +3433,7 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "______ was the name of Lennon's first group.",
+            "q": "was the name of Lennon's first group.",
             "options": [
               "a) The Silver Beatles",
               "b) The Beatles",
@@ -3263,7 +3457,7 @@ window.BOOK = [
           },
           {
             "id": "4",
-            "q": "In 1965 ______ _. ______ r",
+            "q": "In 1965 ______ r _.",
             "options": [
               "a) Lennon left for the United States",
               "b) Lennon wrote his second book",
@@ -3300,7 +3494,13 @@ window.BOOK = [
       "But I was wrong. A friend took me out to dinner last Saturday. We got off the bus at Cornwell Central, and walked down George Road to the post office. Then we turned left into a little street called West Lane, we walked a few metres, and we entered a small restaurant.",
       "The Rajah Restaurant has six tables, and there wasn't anyone there when we arrived. We had a wonderful Indian meal there. The Tandoori chicken was very tasty, and the curries were hot and delicious. The wine was good and cheap, the fruit salad was really exotic and the meal cost only £12 for two.",
       "Try it - but hurry. You can't seat 14.000 people at only six tables!",
-      "A. — \" ^ — ——"
+      "A.",
+      "—",
+      "\"",
+      "^",
+      "—",
+      "—",
+      "—"
     ],
     "footnotes": [],
     "sections": [
@@ -3311,12 +3511,9 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Where can you eat in Cornwell? a)",
-            "options": [
-              "b) ______ : ______ .",
-              "c) The Rajah Restaurant."
-            ],
-            "type": "mcq",
+            "q": "Where can you eat in Cornwell? a) b) ______ : ______ . c) The Rajah Restaurant.",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
@@ -3398,12 +3595,35 @@ window.BOOK = [
     "rawTitle": "RADIO TIMES READER HOLIDAYS",
     "bookPage": "54",
     "paragraphs": [
-      "Warm winter sunshine on the friendly Visit Egypt to experience an exciting island of Malta- from only £149 for a blend of ancient and modern, of week and £179 for a fortnight. ______ beautiful wild deserts and vibrant And just look what is included in the towns and cities- all lying under a price! ______ cloudless blue sky for most of the year! *Half board accommodation with ______ Prices from only £385 for a full 7-day English breakfast at the excellent ______ tour.",
-      "3-star San Pawl Hotel ______ *Half board accommodation *No supplements for singles ______ \"Visits to Cairo, Alexandria and many \"Special trips to Handicrafts Centre ______ other famous sites and other interesting places ______ •Fantastic trips on the River Nile and *Bottle of wine in room on arrival ______ to the famous pyramids •Entertainment in hotel ______ \"Fully guided tours throughout your \"Services of our courier ______ stay *Superb travel bag ______ \"Scheduled flights from Heathrow",
+      "EGYPT MALTA",
+      "Visit Egypt to experience an exciting Warm winter sunshine on the friendly island of Malta- from only £149 for a",
+      "blend of ancient and modern, of week and £179 for a fortnight.",
+      "beautiful wild deserts and vibrant",
+      "towns and cities- all lying under a And just look what is included in the",
+      "cloudless blue sky for most of the year! price!",
+      "*Half board accommodation with",
+      "Prices from only £385 for a full 7-day",
+      "tour.",
+      "English breakfast at the excellent",
+      "*Half board accommodation 3-star San Pawl Hotel *No supplements for singles",
+      "\"Visits to Cairo, Alexandria and many \"Special trips to Handicrafts Centre",
+      "other famous sites",
+      "•Fantastic trips on the River Nile and and other interesting places *Bottle of wine in room on arrival",
+      "to the famous pyramids",
+      "\"Fully guided tours throughout your •Entertainment in hotel",
+      "stay \"Services of our courier *Superb travel bag",
+      "\"Scheduled flights from Heathrow",
       "and Manchester Malta - clear blue seas, fascinating",
-      "*Superb travel bag free sights, warm weather, welcoming ______ Egypt - superb climate, friendly people (many speak English). ______ extrovert people, a land with an Spectacular excursions and a great ______ unparalleled and fascinating history. 3-star hotel as your base. ______ This excellent tour will let you",
+      "*Superb travel bag free sights, warm weather, welcoming",
+      "Egypt - superb climate, friendly people (many speak English).",
+      "extrovert people, a land with an Spectacular excursions and a great",
+      "unparalleled and fascinating history.",
+      "This excellent tour will let you 3-star hotel as your base.",
       "discover for yourself as much as Rights from Heathrow - every week",
-      "possible of this unforgettable country. on Friday from 3/11/95 to 29/3/96. ______ Departures are on Thursdays from 5-12 Manchester flights also available at a November and 18 February to 10 supplement. ______ March.",
+      "possible of this unforgettable country. on Friday from 3/11/95 to 29/3/96.",
+      "Departures are on Thursdays from 5-12 Manchester flights also available at a",
+      "November and 18 February to 10 supplement.",
+      "March.",
       "'Do join us on one of OUT superB 'Jt&cCio limes Reader Motidays."
     ],
     "footnotes": [],
@@ -3474,10 +3694,15 @@ window.BOOK = [
     "rawTitle": "SEAFORD SCHOOL & BEDGEBURY SCHOOL",
     "bookPage": "55",
     "paragraphs": [
+      "\"",
+      "SEAFORD SCHOOL",
+      "\"~",
+      "Bedgebury School",
       "1 3/4 hours by train from London",
       "(Ages 13 - 16) Residential",
       "(115kms)",
-      "Bedgebury School is situated in a Ages: 10-15 ______ 25 July - 14 August",
+      "Bedgebury School is situated in a Ages: 10-15",
+      "25 July - 14 August",
       "beautiful town 55 kms from",
       "London. It is a private school with The seaside town of Seaford is on England's south",
       "large grounds and superb Action' coast. It is an excellent location from which to",
@@ -3488,8 +3713,18 @@ window.BOOK = [
       "* A lake for watersports In the grounds of the main school are the large,",
       "*A modern indoor sports centre open-air heated swimming pool (with lifeguard),",
       "*Hard and grass tennis courts six tennis courts and football fields.",
-      "The combination of bracing sea air and energetic ______ All these facilities are located activities makes for healthy appetites! ______ within the private grounds of the Other Activities: ______ school.",
-      "* Computers * Riding ______ The students sleep in simply Special Features: ______ furnished rooms with 5 beds. Boys * For sports enthusiasts - excellent facilities. ______ and girls have rooms on different * A wealth of interesting places to visit nearby: ______ floors and are under the supervision cathedrals, unusual museums and country parks. of resident teachers."
+      "All these facilities are located The combination of bracing sea air and energetic",
+      "within the private grounds of the activities makes for healthy appetites!",
+      "Other Activities:",
+      "school.",
+      "* Computers * Riding",
+      "The students sleep in simply",
+      "furnished rooms with 5 beds. Boys Special Features:",
+      "* For sports enthusiasts - excellent facilities.",
+      "and girls have rooms on different * A wealth of interesting places to visit nearby:",
+      "floors and are under the supervision",
+      "of resident teachers.",
+      "cathedrals, unusual museums and country parks."
     ],
     "footnotes": [],
     "sections": [
@@ -3609,8 +3844,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "It is a small town / Its population is 13.Ü00 and thee is little or no heavy industry. B IT 2. T V F",
-            "answer": "It is a small town / Its population is 13.Ü00 and thee is little or no heavy industry. B IT 2. T V F"
+            "answerText": "It is a small town / Its population is 13.Ü00 and thee is little or no heavy industry. B I T 2. T V F",
+            "answer": "It is a small town / Its population is 13.Ü00 and thee is little or no heavy industry. B I T 2. T V F"
           }
         ]
       },
@@ -3763,9 +3998,9 @@ window.BOOK = [
     "bookPage": "60–61",
     "paragraphs": [
       "Disneyland and Disney World are the two most famous entertainment parks in the world. Disneyland is in California and Disney World is in Florida, U.S.A. These were built by Walt Disney.",
-      "Walt Disney started to make cartoon films in 1923 with his brother 5 Roy. First he made 'Alice in Wonderland' and then, in 1928, Mickey Mouse was created. He was very interested in technology so all his work was technically excellent and very enjoyable. He believed in providing good, clean entertainment and fun for all the family. He wanted a world which would give him a lot of fun when he was a boy 10 and so he built it for others to enjoy in Disneyland, which was opened in Anaheim, California in 1955. It has four parts: Adventureland, Frontierland, Fantasyland and Tomorrowland.",
-      "In 1960 Walt Disney bought a big piece of land near Florida and started to build his second great entertainment park. This was called 15 \"Disney World\". It was finished in 1971 and cost 400 million dollars. This place is a little different from Disneyland. It has got hotels and shopping centres as well as entertainment places. So people can eat, sleep and enjoy doing things in the same place.",
-      "A few years ago two other small cities were planned near Disney 20 World. One of them is called Lake Buena Vista. This has been completed and people have started to move in. They are still building ihe second city so people will not move in until 1995.",
+      "Walt Disney started to make cartoon films in 1923 with his brother Roy. First he made 'Alice in Wonderland' and then, in 1928, Mickey Mouse was created. He was very interested in technology so all his work was technically excellent and very enjoyable. He believed in providing good, clean entertainment and fun for all the family. He wanted a world which would give him a lot of fun when he was a boy and so he built it for others to enjoy in Disneyland, which was opened in Anaheim, California in 1955. It has four parts: Adventureland, Frontierland, Fantasyland and Tomorrowland.",
+      "In 1960 Walt Disney bought a big piece of land near Florida and started to build his second great entertainment park. This was called \"Disney World\". It was finished in 1971 and cost 400 million dollars. This place is a little different from Disneyland. It has got hotels and shopping centres as well as entertainment places. So people can eat, sleep and enjoy doing things in the same place.",
+      "A few years ago two other small cities were planned near Disney World. One of them is called Lake Buena Vista. This has been completed and people have started to move in. They are still building ihe second city so people will not move in until 1995.",
       "Walt Disney died of cancer in 1966, but people still remember him when they visit his parks today."
     ],
     "footnotes": [],
@@ -4036,7 +4271,8 @@ window.BOOK = [
       "Oct. 20*, 1996",
       "(Dear (BoB & Carol,",
       "I wanted to write to you some time ago, But -we've Been very Busy this month, with plans for a new home. Our flat's simply too small for us now that the children are older.",
-      "first we looted for a larger flat in town and found a modern 3-Bcdroomed flat quite near here. It wasn't far from 'Peter's office, so he liked it very much. The children were also happy Because some of their friends lived next door. (But when I saw the flat, I kjiew I didn't want it. It was on the eighth floor of a large B(ock.offlats and you know I'm afraid of high places, ft was also on a Busy main road.",
+      "first we looted for a larger flat in town and found a modern 3-Bcdroomed flat quite near here. It wasn't far from 'Peter's office, so he liked it very much. The children were also happy Because some of their friends lived next door. (But when I saw the flat, I kjiew I didn't want it.",
+      "It was on the eighth floor of a large B(ock.offlats and you know I'm afraid of high places, ft was also on a Busy main road.",
       "Then last week.we saw an advertisement in the evening paper for a really cheap house in the country. 'But it was a Bit far from town, so (Peter didn't lilçe the idea at first. (But, we visited the place last weekend, and the children and I liked it immediately. It's over a hundred years old, so we must modernise it completely, But I don't mind that Because it has got four large Bedrooms. It's really Big. The children loved it Because there's a Big garden to play in. There's a very good private school nearBy and I think, we'll send Chris and Claire there. The children and I were so enthusiastic that (Peter finally agreed.",
       "'We're planning to move there next month. Luckily several friends have offered to help us. I'm sure we'll Be very happy there.",
       "(Hoping to see you in our new home soon.",
@@ -4244,7 +4480,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "4",
@@ -4355,26 +4593,6 @@ window.BOOK = [
         ]
       }
     ],
-    "chapter": "Texts 31–60"
-  },
-  {
-    "num": 58,
-    "title": "Inverness",
-    "rawTitle": "INVERNESS",
-    "bookPage": "69",
-    "paragraphs": [
-      "Inverness is a small town situated in beautiful countryside in the north-east of Scotland. It is an important centre for visits to many parts of the Highlands, which is the famous mountainous area in Scotland. Inverness is a small town but it has got an excellent transport system. There are trains to all the main cities of Scotland (Inverness - Aberdeen 1.5 hours, Inverness - Dundee 3 hours, Inverness - Glasgow 4 hours, Inverness - Edinburgh 4.5 hours). Dalcross Airport (about 8 miles east of the town) offers flights to many parts of the country. The buses leaving from Faraline Park serve the town and the surrounding area. Many of the big banks have branches in Inverness so changing money is not a problem for tourists. As well as these essential services, the town has cultural and entertainment facilities. There are theatres and cinemas, and some hotels organise Highland entertainment during the summer months.",
-      "Inverness is an old town, but there are not many buildings left from the old times. However, there are still some buildings in the town which are very old, such as the houses on Douglas Row. And Church Street has some interesting old churches.",
-      "Inverness is situated at the northern end of the Caledonian Canal. The canal was opened in 1822. Sailing boats used the canal to travel between the Irish sea and the North Sea. The canal provided a safe and fast journey for them. When steamships became popular instead of sailing boats, people stopped using the canal for transport because these steamships were too large and could not travel down the canal. Nowadays, there are sightseeing trips for tourists down the canal.",
-      "There are many good eating places in Inverness. There are plenty of restaurants and hotels which offer meals to non-residents. They have delicious local dishes at cheap prices; try some 'haggis' and a glass of malt whisky before you leave. There are also all kinds of sea food.",
-      "Places pf Interest",
-      "Inverness Castle (1834) - It is now a court house.",
-      "Museum and Art Gallery - You can see the collection about the history of the Highlands in the Museum. In the Art Gallery artists exhibit their paintings, sculptures and photographs, which change frequently.",
-      "Abertaff House (1592) - The Highland Association uses this building now. This association tries to help people to learn Gaelic, the language which about 80,000 Scottish people speak. They are also interested in the country's national clothes, food and musical instruments.",
-      "St Andrew's Cathedral (1869) - It is richly decorated with fine windows and pillars."
-    ],
-    "footnotes": [],
-    "sections": [],
     "chapter": "Texts 31–60"
   },
   {
@@ -4795,9 +5013,9 @@ window.BOOK = [
     "rawTitle": "VIDEO CLIPS",
     "bookPage": "77",
     "paragraphs": [
-      "Did you see Michael Jackson's twenty-minute pop video 'Thriller'? He had to spend over $ 800,000 to make it, and it became very famous all over the world. Unknown singers and groups can become rich in one night when their pop videos get on the American MTV channel. 5 The Birmingham group 'Duran Duran' became famous only after their first video. That made all the difference.",
-      "Videos became the biggest thing in the pop music world in the 1960s. British record companies are now spending more than £ 12 million a year on videos of new records. With these videos, singers and 10 groups get on TV. People can also buy these videos in shops. These two things make singers and groups famous. They can't become famous if thev don't make a good video.",
-      "Record companies send Jools Holland, the director of a British TV pop music programme, hundreds of videos very year. \"I must say that 15 most pop singers are very bad actors\" says Jools, \"but thev don't look bad when record companies spend thousands of pounds on these videos. We've got some excellent film directors in Britain. Their videos are very good - much better than the American ones.\" Jools Holland gets all kinds of videos: some cost more than £50.000 for three 20 minutes of film; others, from new groups cost £500 or less."
+      "Did you see Michael Jackson's twenty-minute pop video 'Thriller'? He had to spend over $ 800,000 to make it, and it became very famous all over the world. Unknown singers and groups can become rich in one night when their pop videos get on the American MTV channel. The Birmingham group 'Duran Duran' became famous only after their first video. That made all the difference.",
+      "Videos became the biggest thing in the pop music world in the 1960s. British record companies are now spending more than £ 12 million a year on videos of new records. With these videos, singers and groups get on TV. People can also buy these videos in shops. These two things make singers and groups famous. They can't become famous if thev don't make a good video.",
+      "Record companies send Jools Holland, the director of a British TV pop music programme, hundreds of videos very year. \"I must say that most pop singers are very bad actors\" says Jools, \"but thev don't look bad when record companies spend thousands of pounds on these videos. We've got some excellent film directors in Britain. Their videos are very good - much better than the American ones.\" Jools Holland gets all kinds of videos: some cost more than £50.000 for three minutes of film; others, from new groups cost £500 or less."
     ],
     "footnotes": [],
     "sections": [
@@ -4842,10 +5060,10 @@ window.BOOK = [
     "bookPage": "81–82",
     "paragraphs": [
       "Everybody loves oranges. They are sweet and juicy. They are in sections, that is, separate parts, so it is easy to eat them. Some oranges do not have any seeds, i.e. parts which grow into a new part. Some have a thick skin but others have a thin skin.",
-      "5 ______ The orange tree is beautiful. It has a lot of shiny green leaves. The small white flowers smell very sweet. An orange tree has flowers and fruit at the same time.",
-      "There were orange trees twenty million years ago. The oranges were very small, not like the ones today. The orange tree probably came from 10 China. Many different kinds of wild oranges grow there today. In other words, these oranges grow in nature. The Chinese started to raise, or grow, orange trees around 2400 B.C.; Chinese art has lovely old pictures of oranges and orange trees.",
-      "Farmers in other parts of Asia, such as India and Pakistan, and the 15 Middle East, learned to raise oranges from the Chinese. Then they taught the Europeans. The Spanish planted orange trees in North and South America, called the New World. They took them to Florida first. Oranges are a very important crop (farm product) in Florida today.",
-      "\"Orange\" is both a fruit and a colour. The colour of oranges is very 20 beautiful. Therefore, in English we use the name of the fruit for the colour."
+      "The orange tree is beautiful. It has a lot of shiny green leaves. The small white flowers smell very sweet. An orange tree has flowers and fruit at the same time.",
+      "There were orange trees twenty million years ago. The oranges were very small, not like the ones today. The orange tree probably came from China. Many different kinds of wild oranges grow there today. In other words, these oranges grow in nature. The Chinese started to raise, or grow, orange trees around 2400 B.C.; Chinese art has lovely old pictures of oranges and orange trees.",
+      "Farmers in other parts of Asia, such as India and Pakistan, and the Middle East, learned to raise oranges from the Chinese. Then they taught the Europeans. The Spanish planted orange trees in North and South America, called the New World. They took them to Florida first. Oranges are a very important crop (farm product) in Florida today.",
+      "\"Orange\" is both a fruit and a colour. The colour of oranges is very beautiful. Therefore, in English we use the name of the fruit for the colour."
     ],
     "footnotes": [],
     "sections": [
@@ -4859,7 +5077,7 @@ window.BOOK = [
             "q": "'sections' (line 2)",
             "options": [
               "a) Clue:",
-              "b) Sections are ______ ."
+              "b) Sections are."
             ],
             "type": "mcq",
             "skill": "detail"
@@ -4935,7 +5153,9 @@ window.BOOK = [
             "id": "1",
             "q": "Line 2, 'them' refers to",
             "options": [
-              "a) skins b) seeds c) oranges"
+              "a) skins",
+              "b) seeds",
+              "c) oranges"
             ],
             "type": "mcq",
             "skill": "reference"
@@ -5000,7 +5220,10 @@ window.BOOK = [
             "id": "1",
             "q": "Some oranges do not have ______ .",
             "options": [
-              "a) sections b) flowers c) seeds d) a skin"
+              "a) sections",
+              "b) flowers",
+              "c) seeds",
+              "d) a skin"
             ],
             "type": "mcq",
             "skill": "detail"
@@ -5029,9 +5252,9 @@ window.BOOK = [
     "bookPage": "83–84",
     "paragraphs": [
       "Before the postage stamp, it was difficult to send a letter to another country. The sender paid for the letter to travel in his or her own country. Then the person in the other country paid for the other part of the trip. If a letter crossed several countries, the problem was bigger.",
-      "Rowland Hill, a British teacher, had the idea of a postage stamp with 5 gum on the back. The British Post Office made the first stamps in 1840. They were the Penny Black and the Twopence Blue. A person bought a stamp and put it on a letter. The post office delivered the letter, or took the letter to the person. When the person got the letter, it was prepaid That is, the sender paid for it earlier.",
-      "10 ______ Postage stamps became popular in Great Britain immediately. Other countries started making their own postage stamps very quickly.",
-      "However, there were still problems with international mail. Some countries did not want to accept letters with the stamps of other countries. Finally, in 1874 a German organized the Universal Postal 15 System (the UPS). Each country in the UPS agreed to accept letters with prepaid postage from the other members. Today the offices of the UPS are only in Switzerland. Almost every country in the world is a member of this organization. It takes care of any international mail 20 problems.",
+      "Rowland Hill, a British teacher, had the idea of a postage stamp with gum on the back. The British Post Office made the first stamps in 1840. They were the Penny Black and the Twopence Blue. A person bought a stamp and put it on a letter. The post office delivered the letter, or took the letter to the person. When the person got the letter, it was prepaid That is, the sender paid for it earlier.",
+      "Postage stamps became popular in Great Britain immediately. Other countries started making their own postage stamps very quickly.",
+      "However, there were still problems with international mail. Some countries did not want to accept letters with the stamps of other countries. Finally, in 1874 a German organized the Universal Postal System (the UPS). Each country in the UPS agreed to accept letters with prepaid postage from the other members. Today the offices of the UPS are only in Switzerland. Almost every country in the world is a member of this organization. It takes care of any international mail problems.",
       "Today post offices in every country sell beautiful stamps. Collecting stamps is one of the most popular hobbies in the world, and every stamp collector knows about the Penny Black and the Twopence Blue."
     ],
     "footnotes": [],
@@ -5046,7 +5269,7 @@ window.BOOK = [
             "q": "'delivered' (line 7)",
             "options": [
               "a) Clue:",
-              "b) The expression \"delivered the letter\" means ______ ."
+              "b) The expression \"delivered the letter\" means."
             ],
             "type": "mcq",
             "skill": "detail",
@@ -5104,7 +5327,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "T 2.F.3.N1 4.F",
+            "answerText": "T",
             "answer": 0
           },
           {
@@ -5115,7 +5338,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F.3.N1",
+            "answer": 1
           },
           {
             "id": "3",
@@ -5135,7 +5360,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           }
         ]
       },
@@ -5173,8 +5400,8 @@ window.BOOK = [
     "rawTitle": "VOLCANOES",
     "bookPage": "85",
     "paragraphs": [
-      "Earthquakes and volcanoes frighten people but they also give them great pleasure. Although volcanoes are mostly beautiful mountains, thev have destroyed cities, forests and farmland throughout history. The word volcano comes from the name of the island of Vulcano, just 5 north of Sicily. In classical times, people thought k was the home of Vulcan - the god of destruction. Science has improved greatly. However, we still know very little about volcanoes.",
-      "A volcano is a kind of chimney, or vent. This chimney goes down to a liquid deep in the earth, called 'magma'. Three types of material 10 come out of this vent: a hot liquid (lava'), pieces of rock and great quantities of gas. The lava and rock often collect around the vent and form the volcano's 'cone'.",
+      "Earthquakes and volcanoes frighten people but they also give them great pleasure. Although volcanoes are mostly beautiful mountains, thev have destroyed cities, forests and farmland throughout history. The word volcano comes from the name of the island of Vulcano, just north of Sicily. In classical times, people thought k was the home of Vulcan - the god of destruction. Science has improved greatly. However, we still know very little about volcanoes.",
+      "A volcano is a kind of chimney, or vent. This chimney goes down to a liquid deep in the earth, called 'magma'. Three types of material come out of this vent: a hot liquid (lava'), pieces of rock and great quantities of gas. The lava and rock often collect around the vent and form the volcano's 'cone'.",
       "Scientists often classify, i.e. group, volcanoes according to the type of vent and kind of explosion."
     ],
     "footnotes": [],
@@ -5190,15 +5417,17 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "the god of destruction 2. chimney",
-            "answer": "the god of destruction 2. chimney"
+            "answerText": "the god of destruction",
+            "answer": "the god of destruction"
           },
           {
             "id": "2",
             "q": "'vent' (line 8):",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "chimney",
+            "answer": "chimney"
           },
           {
             "id": "3",
@@ -5231,15 +5460,17 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "reference",
-            "answerText": "the god of destruction 2. chimney",
-            "answer": "the god of destruction 2. chimney"
+            "answerText": "the god of destruction",
+            "answer": "the god of destruction"
           },
           {
             "id": "2",
             "q": "Line 3, 'they' refers to",
             "options": [],
             "type": "open",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "chimney",
+            "answer": "chimney"
           },
           {
             "id": "3",
@@ -5316,14 +5547,14 @@ window.BOOK = [
     "rawTitle": "CONTAINERS",
     "bookPage": "86–88",
     "paragraphs": [
-      "We can find containers in our homes, schools, and places of work. For example, food and nonfood products are sold in containers. A favourite container of students and teachers is the wastebasket. Of course, containers are an important part of many professions: painters, 5 doctors, biologists, photographers, chemists, and others use many kinds of specialized containers.",
-      "In this short article, it is not possible to discuss all kinds of containers. Therefore, let us look at some of the simple and basic 10 containers. We will name them, identify their shapes and the materials they are made of, and say a few words about lids and tops.",
-      "Cans A can is a metal container. It is usually cylindrical in shape, and may have a paper label on the outside. The name of the product is printed on 15 the label or on the metal itself. Cans open in different ways, depending on the product. We need a can opener to open some cans; this utensil cuts the metal. Paint cans have lids. Beverage cans have a pop top or a ring top. Spray cans have a push-button top. Cans are durable containers. In other words, they are strong and long-lasting.",
-      "20 Boxes and Cartons Boxes and cartons are similar containers. Cartons are usually made of card-board (heavy paper) and, as a result, are not very durable. Boxes can be made of cardboard, paper, wood, metal, or plastic. Boxes and cartons have rectangular or square sides. Some of these containers, 25 such as jewelry boxes and egg cartons, have tops that open and close with hinges. Other boxes and cartons have removable tops (i.e.,*you can take these tops off).",
-      "Jars A jar is a glass or ceramic container. It has a wide mouth (top opening) 30 and no neck. Some jars have tops or covers called screw-on-lids and others have lids that fit inside the mouth. Some jars (e.g., jars you see in supermarkets) are very practical because they hold many different products, and because we can clean them and use them again. Jars are durable but breakable. In other words, they are easy to break by 35 accident.",
-      "Bottles A bottle, like a jar, is a container that is usually made of glass. These days, however, plastic bottles are also very common. Bottles are different from jars in one important way: a bottle has a small mouth and 40 a neck, but a jar has a wide mouth and no neck. Bottles have caps or tops which either screw on or snap on. Bottles hold beverages (juice, soda, etc.) and other liquid food such as soup. They are also used to contain photographic, industrial, and medical chemicals.",
-      "Bags 45 A bag is a flexible container. That is, it is soft and movable. Many bags are made of paper, foil, or thin plastic. Such bags are not durable containers - we usually throw them away. We close bags in several ways, for example, by folding them, by tying them with something, and, in the case of plastic bags, by knotting them. Bags come in many 50 sizes and contain many different products.",
-      "The containers mentioned in this article are just a few of many hundreds of different containers. We have not talked about tubes, tubs, bins, baskets, vats, vases, casks, drums, flasks, trays, or tanks. We have not mentioned containers that we use in cooking and serving food. 55 We have not talked about containers by profession: painters use cans for paint; photographers use bottles and trays for chemicals; chemists use beakers and test tubes. What containers do you have around you in your everyday life? What containers do you use in your profession? Can you imagine a world without containers?"
+      "We can find containers in our homes, schools, and places of work. For example, food and nonfood products are sold in containers. A favourite container of students and teachers is the wastebasket. Of course, containers are an important part of many professions: painters, doctors, biologists, photographers, chemists, and others use many kinds of specialized containers.",
+      "In this short article, it is not possible to discuss all kinds of containers. Therefore, let us look at some of the simple and basic containers. We will name them, identify their shapes and the materials they are made of, and say a few words about lids and tops.",
+      "Cans A can is a metal container. It is usually cylindrical in shape, and may have a paper label on the outside. The name of the product is printed on the label or on the metal itself. Cans open in different ways, depending on the product. We need a can opener to open some cans; this utensil cuts the metal. Paint cans have lids. Beverage cans have a pop top or a ring top. Spray cans have a push-button top. Cans are durable containers. In other words, they are strong and long-lasting.",
+      "Boxes and Cartons Boxes and cartons are similar containers. Cartons are usually made of card-board (heavy paper) and, as a result, are not very durable. Boxes can be made of cardboard, paper, wood, metal, or plastic. Boxes and cartons have rectangular or square sides. Some of these containers, such as jewelry boxes and egg cartons, have tops that open and close with hinges. Other boxes and cartons have removable tops (i.e.,*you can take these tops off).",
+      "Jars A jar is a glass or ceramic container. It has a wide mouth (top opening) and no neck. Some jars have tops or covers called screw-on-lids and others have lids that fit inside the mouth. Some jars (e.g., jars you see in supermarkets) are very practical because they hold many different products, and because we can clean them and use them again. Jars are durable but breakable. In other words, they are easy to break by accident.",
+      "Bottles A bottle, like a jar, is a container that is usually made of glass. These days, however, plastic bottles are also very common. Bottles are different from jars in one important way: a bottle has a small mouth and a neck, but a jar has a wide mouth and no neck. Bottles have caps or tops which either screw on or snap on. Bottles hold beverages (juice, soda, etc.) and other liquid food such as soup. They are also used to contain photographic, industrial, and medical chemicals.",
+      "Bags A bag is a flexible container. That is, it is soft and movable. Many bags are made of paper, foil, or thin plastic. Such bags are not durable containers - we usually throw them away. We close bags in several ways, for example, by folding them, by tying them with something, and, in the case of plastic bags, by knotting them. Bags come in many sizes and contain many different products.",
+      "The containers mentioned in this article are just a few of many hundreds of different containers. We have not talked about tubes, tubs, bins, baskets, vats, vases, casks, drums, flasks, trays, or tanks. We have not mentioned containers that we use in cooking and serving food. We have not talked about containers by profession: painters use cans for paint; photographers use bottles and trays for chemicals; chemists use beakers and test tubes. What containers do you have around you in your everyday life? What containers do you use in your profession? Can you imagine a world without containers?"
     ],
     "footnotes": [],
     "sections": [
@@ -5485,7 +5716,9 @@ window.BOOK = [
               "d) glass containers"
             ],
             "type": "mcq",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -5540,9 +5773,9 @@ window.BOOK = [
     "rawTitle": "LUMINOUS AND NON-LUMINOUS BODIES",
     "bookPage": "89–90",
     "paragraphs": [
-      "Light, like heat, is a form of energy and there is a close connection between the two. Most bodies (i.e. objects) which emit, or send out, light also emit heat. The Sun, for example, emits both light and heat energy. So does an electric lamp or a fire. We can see these bodies 5 because they give out light. They are called luminous bodies. The Moon, however, is not a luminous body because it does not produce light. We can see the Moon in the sky only because it reflects the light from the Sun. This means the Sun sends out light to the Moon and the Moon sends the Sun's light back to Earth. So, the Moon is a good 10 example of a non-luminous body. Because it is non-luminous, it does not produce heat. When there is no sunlight, it is very cold there. The temperature can be 129°C below zero. A piece of iron or glass is also non-luminous.",
+      "Light, like heat, is a form of energy and there is a close connection between the two. Most bodies (i.e. objects) which emit, or send out, light also emit heat. The Sun, for example, emits both light and heat energy. So does an electric lamp or a fire. We can see these bodies because they give out light. They are called luminous bodies. The Moon, however, is not a luminous body because it does not produce light. We can see the Moon in the sky only because it reflects the light from the Sun. This means the Sun sends out light to the Moon and the Moon sends the Sun's light back to Earth. So, the Moon is a good example of a non-luminous body. Because it is non-luminous, it does not produce heat. When there is no sunlight, it is very cold there. The temperature can be 129°C below zero. A piece of iron or glass is also non-luminous.",
       "W fiat are transparent, translucent and opaque substances?",
-      "15 ______ So, light is an important source of energy. We can see things only because there is light from luminous bodies. But light cannot pass through every substance. For example, we can see through clear glass or water but we cannot see anything behind a wall. Substances such as clear glass, water or some kinds of plastic are called transparent 20 substances. That is, light can pass through them, and we can see what is on the other side. These transparent substances can be used for different purposes. For example, windows are made of glass because we want to be able to see what is outside. But some substances are not clear; in other words, they are not transparent. We cannot see the 25 objects behind them but we can only see the light. These are called translucent substances. Some types of glass are like this. There are also substances called opaque. Light cannot pass through such substances and we cannot see anything behind them."
+      "So, light is an important source of energy. We can see things only because there is light from luminous bodies. But light cannot pass through every substance. For example, we can see through clear glass or water but we cannot see anything behind a wall. Substances such as clear glass, water or some kinds of plastic are called transparent substances. That is, light can pass through them, and we can see what is on the other side. These transparent substances can be used for different purposes. For example, windows are made of glass because we want to be able to see what is outside. But some substances are not clear; in other words, they are not transparent. We cannot see the objects behind them but we can only see the light. These are called translucent substances. Some types of glass are like this. There are also substances called opaque. Light cannot pass through such substances and we cannot see anything behind them."
     ],
     "footnotes": [],
     "sections": [
@@ -5559,7 +5792,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -5643,7 +5878,9 @@ window.BOOK = [
               "c) an electric lamp, a fire"
             ],
             "type": "mcq",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -5665,7 +5902,8 @@ window.BOOK = [
               "c) plastic"
             ],
             "type": "mcq",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "b. 4. c"
           },
           {
             "id": "4",
@@ -5689,7 +5927,9 @@ window.BOOK = [
               "d) Light cannot pass through them."
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "a",
+            "answer": 0
           }
         ]
       }
@@ -5702,9 +5942,9 @@ window.BOOK = [
     "rawTitle": "COAL",
     "bookPage": "91–92",
     "paragraphs": [
-      "Coal is a hard black substance which we take from below the surface of the earth and burn as fuel. People have known the burning property of coal for centuries. We know, for example, that the Chinese used it for smelting copper (Cu) at least 3000 years ago. In Europe, they 5 started using coal in the 12th century in England. But people used coal the most after the invention of the steam engine, during the 18th and 19th centuries. Towards the end of the 19th century, coal was the leading fuel of the world. Today, coal, petroleum and natural gas are fuels of equal importance. One advantage of coal is that we can find it 10 closer to the surface than petroleum and natural gas. Therefore, we can mine coal: that is, take it from under the earth, less expensively. A second advantage of coal is that there is more of it than there is of the other two fuels.",
-      "There are four kinds of coal in the world. These are lignite, 15 subbituminous coal, bituminous coal and anthracite. Lignite gives little heat and contains about 75% elementary carbon. Subbituminous coal contains less moisture than lignite and produces (gives out) more heat. Bituminous coal contains less than 86% carbon. Anthracite is the coal with the highest carbon content (86 % or more) and gives the most heat. 20 Anthracite also bums slowly and thus maintains - keeps - a uniform and constant fire. These properties of anthracite make il the most preferable kind of coal, especially for domestic uses» in other words, for uses in our homes. One disadvantage of anthracite, however, is that there is less of it than there is of the other kinds of coal.",
-      "25 ______ We can use coal directly in domestic fires, to smelt iron (Fe) in turbines, or to produce steam in steam engines. Our coal supply is large. There is still lots of coal under the ground. We'll probably have enough of it for about 400 years."
+      "Coal is a hard black substance which we take from below the surface of the earth and burn as fuel. People have known the burning property of coal for centuries. We know, for example, that the Chinese used it for smelting copper (Cu) at least 3000 years ago. In Europe, they started using coal in the 12th century in England. But people used coal the most after the invention of the steam engine, during the 18th and 19th centuries. Towards the end of the 19th century, coal was the leading fuel of the world. Today, coal, petroleum and natural gas are fuels of equal importance. One advantage of coal is that we can find it closer to the surface than petroleum and natural gas. Therefore, we can mine coal: that is, take it from under the earth, less expensively. A second advantage of coal is that there is more of it than there is of the other two fuels.",
+      "There are four kinds of coal in the world. These are lignite, subbituminous coal, bituminous coal and anthracite. Lignite gives little heat and contains about 75% elementary carbon. Subbituminous coal contains less moisture than lignite and produces (gives out) more heat. Bituminous coal contains less than 86% carbon. Anthracite is the coal with the highest carbon content (86 % or more) and gives the most heat. Anthracite also bums slowly and thus maintains - keeps - a uniform and constant fire. These properties of anthracite make il the most preferable kind of coal, especially for domestic uses» in other words, for uses in our homes. One disadvantage of anthracite, however, is that there is less of it than there is of the other kinds of coal.",
+      "We can use coal directly in domestic fires, to smelt iron (Fe) in turbines, or to produce steam in steam engines. Our coal supply is large. There is still lots of coal under the ground. We'll probably have enough of it for about 400 years."
     ],
     "footnotes": [],
     "sections": [
@@ -5805,7 +6045,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -5964,8 +6206,8 @@ window.BOOK = [
     "rawTitle": "CARS OF THE FUTURE",
     "bookPage": "93–94",
     "paragraphs": [
-      "What kind of cars will we be driving in the year 2015? Rather different ones from those that we know today. The next twenty years will bring greater change in car models than the past fifty years. Tomorrow's cars will not look like those of today. The most important 5 cause that will lead to a change in the design of cars will be environmental. That is, tomorrow's cars will be designed not to cause air pollution. They will be electrically powered; in other words, they will run on electricity entirely and therefore, be environmentally clean.",
-      "Besides the problem of pollution, there is also the problem of heavy 10 traffic and traffic accidents today. The last two may also be avoided if computers drive the cars instead of drivers. As a passenger, all you will have to do will be to get in the car and say where you want to go. The computer will do the rest and take you there. This, however, will require the construction of special intelligent roads, as tomorrow's 15 models won't be able to move on ordinary roads. These roads will contain special strips that can supply (provide) electrical power to the vehicles as they drive along them. The special equipment in cars will pick up the necessary fuel during long journeys from a power source which will exist in the road. As computers - not drivers - will provide 20 safe driving, there will be fewer accidents; or, maybe, there won't be any accidents at all."
+      "What kind of cars will we be driving in the year 2015? Rather different ones from those that we know today. The next twenty years will bring greater change in car models than the past fifty years. Tomorrow's cars will not look like those of today. The most important cause that will lead to a change in the design of cars will be environmental. That is, tomorrow's cars will be designed not to cause air pollution. They will be electrically powered; in other words, they will run on electricity entirely and therefore, be environmentally clean.",
+      "Besides the problem of pollution, there is also the problem of heavy traffic and traffic accidents today. The last two may also be avoided if computers drive the cars instead of drivers. As a passenger, all you will have to do will be to get in the car and say where you want to go. The computer will do the rest and take you there. This, however, will require the construction of special intelligent roads, as tomorrow's models won't be able to move on ordinary roads. These roads will contain special strips that can supply (provide) electrical power to the vehicles as they drive along them. The special equipment in cars will pick up the necessary fuel during long journeys from a power source which will exist in the road. As computers - not drivers - will provide safe driving, there will be fewer accidents; or, maybe, there won't be any accidents at all."
     ],
     "footnotes": [],
     "sections": [
@@ -6093,9 +6335,9 @@ window.BOOK = [
     "rawTitle": "USING ELECTRICITY",
     "bookPage": "94–95",
     "paragraphs": [
-      "Our homes are full of devices - machines - that run on electricity, but we don't use electricity in our homes only. We need it in schools, hospitals, banks, factories, etc.. Electricity brings us health and comfort. For example, at home we use it for heating electric fires, irons 5 and toasters.",
-      "We also use electricity to produce shaft power, i.e., power that we use to run electric motors. For example, washing machines, refrigerators and mixers use this kind of power. Also vehicles such as subway trains, trolley buses and electric locomotives have motors that 10 run on electricity.",
-      "There are also some very special lamps that produce ultraviolet rays and infrared rays. We use both ravs in medical treatments. One of the most valuable and important uses of electricity is in producing X-rays. When we look at an X-ray, we can see the inside of the human body, 15 and in this way the physicians, or doctors, can give a more accurate; that is, correct, diagnosis of an illness. In other words, when a doctor looks at an X-ray he. can tell you what kind of an illness you have."
+      "Our homes are full of devices - machines - that run on electricity, but we don't use electricity in our homes only. We need it in schools, hospitals, banks, factories, etc.. Electricity brings us health and comfort. For example, at home we use it for heating electric fires, irons and toasters.",
+      "We also use electricity to produce shaft power, i.e., power that we use to run electric motors. For example, washing machines, refrigerators and mixers use this kind of power. Also vehicles such as subway trains, trolley buses and electric locomotives have motors that run on electricity.",
+      "There are also some very special lamps that produce ultraviolet rays and infrared rays. We use both ravs in medical treatments. One of the most valuable and important uses of electricity is in producing X-rays. When we look at an X-ray, we can see the inside of the human body, and in this way the physicians, or doctors, can give a more accurate; that is, correct, diagnosis of an illness. In other words, when a doctor looks at an X-ray he. can tell you what kind of an illness you have."
     ],
     "footnotes": [],
     "sections": [
@@ -6149,33 +6391,30 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "a) Line 1, 'devices' means ______ .",
-            "options": [
-              "b) Clue:"
-            ],
-            "type": "mcq",
+            "q": "a) Line 1, 'devices' means ______ . b) Clue:",
+            "options": [],
+            "type": "open",
             "skill": "vocab",
-            "answerText": "a) machines b) - ... -"
+            "answerText": "a) machines b) - ... -",
+            "answer": "a) machines b) - ... -"
           },
           {
             "id": "2",
-            "q": "a) Line 15, 'physicians' means ______ .",
-            "options": [
-              "b) Clue:"
-            ],
-            "type": "mcq",
+            "q": "a) Line 15, 'physicians' means ______ . b) Clue:",
+            "options": [],
+            "type": "open",
             "skill": "vocab",
-            "answerText": "a) doctors b) .or"
+            "answerText": "a) doctors b) .or",
+            "answer": "a) doctors b) .or"
           },
           {
             "id": "3",
-            "q": "a) Line 15, 'accurate' means",
-            "options": [
-              "b) Clue:"
-            ],
-            "type": "mcq",
+            "q": "a) Line 15, 'accurate' means b) Clue:",
+            "options": [],
+            "type": "open",
             "skill": "vocab",
-            "answerText": "a) correct b); that is,"
+            "answerText": "a) correct b); that is,",
+            "answer": "a) correct b); that is,"
           }
         ]
       },
@@ -6195,19 +6434,18 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "Which vehicles use shaft power? (Give two examples.) a)",
-            "options": [
-              "b) ______ :"
-            ],
-            "type": "mcq",
+            "q": "Which vehicles use shaft power? (Give two examples.) a) b) ______ :",
+            "options": [],
+            "type": "open",
             "skill": "detail",
-            "answerText": "(i.; b) oubway trains, trolley buses, electric locomotives. (Any two.)"
+            "answerText": "(i.; b) oubway trains, trolley buses, electric locomotives. (Any two.)",
+            "answer": "(i.; b) oubway trains, trolley buses, electric locomotives. (Any two.)"
           }
         ]
       },
       {
         "label": "D",
-        "instruction": "Complete the sentences. A physician can look at an X-ray and diagnose an illness because an X-ray shows (1) ______ . (2) ______ and (3) ______ . ______ are devices which we use at our homes.",
+        "instruction": "Complete the sentences. A physician can look at an X-ray and diagnose an illness because an X-ray shows (1). (2) and (3). are devices which we use at our homes.",
         "events": [],
         "items": []
       }
@@ -6220,11 +6458,11 @@ window.BOOK = [
     "rawTitle": "POLYMER BATTERIES FOR ELECTRIC VEHICLES",
     "bookPage": "96–97",
     "paragraphs": [
-      "There is an interest in developing electric cars for two reasons. One reason is that there is only a certain amount of fuel in the world and ij will eventually finish. Another is that electric cars will not cause air pollution; i.e. the air will be clean. Why aren't there electric cars on the 5 roads then?",
-      "Although there are trucks, vans and other vehicles which run on electricity, the auto industry cannot yet produce electric passenger cars in order to sell on the market. This is because of the batteries in the cars today. These are lead-acid batteries and they do not provide the 10 necessary power for an electric car. In other words, the car cannot go a long distance with such a battery. Besides, you must replace it in time. Most engineers believe that the lead-acid battery is too heavy and too expensive. Therefore, scientists have developed another type of battery.",
-      "This development may now be the first important step in the mass 15 production of electric automobiles. The new type is a conductive polymer battery. It is made of a material which is similar to plastic. However, it has a metallic appearance and the ability to conduct electricity. This new plastic battery is three times stronger than the ordinary car battery and weighs less than 5 kilograms. In addition, car 20 builders can form it into any shape. This means you can place the battery anywhere in the car; for example, under the roof, behind the door panels or even under the seat. Besides its capacity to take various shapes, it is also cheap because of the polymers used.",
-      "Several types of conductive polymer batteries are ready to be tested. 25 One disadvantage is that the polymer battery can be toxic - it can even kill people; therefore, it must be insulated well.",
-      "Many researchers agree that it is important to solve the energy problem; so the conductive polymer battery may be an important first step in electric vehicle development. They believe that such vehicles will 30 replace the ones which we use today."
+      "There is an interest in developing electric cars for two reasons. One reason is that there is only a certain amount of fuel in the world and ij will eventually finish. Another is that electric cars will not cause air pollution; i.e. the air will be clean. Why aren't there electric cars on the roads then?",
+      "Although there are trucks, vans and other vehicles which run on electricity, the auto industry cannot yet produce electric passenger cars in order to sell on the market. This is because of the batteries in the cars today. These are lead-acid batteries and they do not provide the necessary power for an electric car. In other words, the car cannot go a long distance with such a battery. Besides, you must replace it in time. Most engineers believe that the lead-acid battery is too heavy and too expensive. Therefore, scientists have developed another type of battery.",
+      "This development may now be the first important step in the mass production of electric automobiles. The new type is a conductive polymer battery. It is made of a material which is similar to plastic. However, it has a metallic appearance and the ability to conduct electricity. This new plastic battery is three times stronger than the ordinary car battery and weighs less than 5 kilograms. In addition, car builders can form it into any shape. This means you can place the battery anywhere in the car; for example, under the roof, behind the door panels or even under the seat. Besides its capacity to take various shapes, it is also cheap because of the polymers used.",
+      "Several types of conductive polymer batteries are ready to be tested. One disadvantage is that the polymer battery can be toxic - it can even kill people; therefore, it must be insulated well.",
+      "Many researchers agree that it is important to solve the energy problem; so the conductive polymer battery may be an important first step in electric vehicle development. They believe that such vehicles will replace the ones which we use today."
     ],
     "footnotes": [],
     "sections": [
@@ -6352,14 +6590,12 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "Write three of the advantages of a conductive polymer battery.",
-            "options": [
-              "a) ______ : b)",
-              "c) ______ . ______ :"
-            ],
-            "type": "mcq",
+            "q": "Write three of the advantages of a conductive polymer battery. a) ______ : b) c) ______ . ______ :",
+            "options": [],
+            "type": "open",
             "skill": "detail",
-            "answerText": "(Any three.) a) It's three times stronger than the ordinary car battery. b) It weighs less than S kilograms. c) Car builders can form it into, any shape. / You can place the battery anywhere in the car; for example / Its capacity to take various shapes. d) It's cheap (because of the polymers used.)"
+            "answerText": "(Any three.) a) It's three times stronger than the ordinary car battery. b) It weighs less than S kilograms. c) Car builders can form it into, any shape. / You can place the battery anywhere in the car; for example / Its capacity to take various shapes. d) It's cheap (because of the polymers used.)",
+            "answer": "(Any three.) a) It's three times stronger than the ordinary car battery. b) It weighs less than S kilograms. c) Car builders can form it into, any shape. / You can place the battery anywhere in the car; for example / Its capacity to take various shapes. d) It's cheap (because of the polymers used.)"
           }
         ]
       }
@@ -6372,9 +6608,9 @@ window.BOOK = [
     "rawTitle": "EFFECTS OF CIGARETTE SMOKING",
     "bookPage": "98–99",
     "paragraphs": [
-      "There are three harmful substances in cigarettes: tar, carbon monoxide and nicotine. Cigarette smokers who inhale the smoke, or breathe it in, can develop lung cancer. Other smokers who only take the smoke into their mouths can suffer from throat, tongue and larynx 5 cancers. The substance which causes cancer is the tar in cigarettes. Cigarette manufacturers have tried to develop low tar brands of cigarettes to reduce the dangers. Certain forms of filters in addition to the cigarette's own filter can also help. However, nothing can completely eliminate, i.e., remove, the tar without changing the taste of 10 the cigarette completely.",
-      "The effects of carbon monoxide are perhaps more serious because they can cause permanent damage - damage which lasts for a very long time - on others besides the smokers themselves. Increased carbon monoxide intake automatically means reduced oxygen intake, and 15 consequently a lower oxygen content in the blood and the brain. An oxygen-starved brain (a brain without enough oxygen) begins to die.",
-      "It is true that cigarette smokers need cigarettes. Of course they do not actively choose to harm themselves and others, but they are forced to do so because of their dependence on the strong and fast-acting stimulant 20 called nicotine. In other words, they can't do without it. People who smoke frequently claim that smoking makes them feel calm and soothes their nerves, but this is a physiological impossibility, not a real effect at all. Actually it appears to be the psychological consequence of satisfying a need because cigarettes, like coffee and tea, are arousing 25 agents and they make people more nervous, not less."
+      "There are three harmful substances in cigarettes: tar, carbon monoxide and nicotine. Cigarette smokers who inhale the smoke, or breathe it in, can develop lung cancer. Other smokers who only take the smoke into their mouths can suffer from throat, tongue and larynx cancers. The substance which causes cancer is the tar in cigarettes. Cigarette manufacturers have tried to develop low tar brands of cigarettes to reduce the dangers. Certain forms of filters in addition to the cigarette's own filter can also help. However, nothing can completely eliminate, i.e., remove, the tar without changing the taste of the cigarette completely.",
+      "The effects of carbon monoxide are perhaps more serious because they can cause permanent damage - damage which lasts for a very long time - on others besides the smokers themselves. Increased carbon monoxide intake automatically means reduced oxygen intake, and consequently a lower oxygen content in the blood and the brain. An oxygen-starved brain (a brain without enough oxygen) begins to die.",
+      "It is true that cigarette smokers need cigarettes. Of course they do not actively choose to harm themselves and others, but they are forced to do so because of their dependence on the strong and fast-acting stimulant called nicotine. In other words, they can't do without it. People who smoke frequently claim that smoking makes them feel calm and soothes their nerves, but this is a physiological impossibility, not a real effect at all. Actually it appears to be the psychological consequence of satisfying a need because cigarettes, like coffee and tea, are arousing agents and they make people more nervous, not less."
     ],
     "footnotes": [],
     "sections": [
@@ -6446,7 +6682,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Line 12 'they' refers to :",
+            "q": "Line 12: 'they' refers to",
             "options": [],
             "type": "open",
             "skill": "reference",
@@ -6507,13 +6743,13 @@ window.BOOK = [
     "rawTitle": "MICROSCOPIC ORGANISMS",
     "bookPage": "99–101",
     "paragraphs": [
-      "In the seventeenth century, Anionic van Leeuwenhoek was the first person to see tiny organisms with a microscope. He called them animalcules, Later, scientists in the eighteenth and nineteenth centuries named these animalcules bacteria and protozoa. This was the beginning 5 of the sciences of Bacteriology and Protozoology, the studies of microscopic organisms. Bacteriologists and proiozoologists have studied these organisms for many years, but they rind it difficult to classify them.",
-      "Scientists cannot classify some of these microscopic organisms in 10 the plant or animal kingdom, so they put them into another kingdom, protists. Some protists are like animals. They, do not have chlorophyll, and they cannot make their own food. These protists get their food from other organisms.",
-      "Other protists are like plants. They have chlorophyll, and they can 15 make their own food. They usually live in water. Both animal and plant-like protists provide food for other plants and animals that live in the water. Many protists are single-celled organisms. They have only one cell. Others, however, are multicelled. They have many cells. Because these organisms are neither plants nor animals, scientists put 20 them in another kingdom.",
-      "Bacteria are also difficult to classify in the plant or animal kingdoms. They have only one cell, but the cell does not have a nucleus, it contains only a cell membrane and a cell wall. Bacteria cannot make their own food. They must get the food from other organisms. Some 25 bacteriologists classify bacteria separately in the monera kingdom.",
-      "Another microscopic organism is the virus. It is much smaller than protists or bacteria. Scientists can see it only with the electron microscope. A virus is not a cell. It is simpler than a cell. It does not have a cytoplasm or a nucleus. It has a cover of protein, and inside the 30 protein, there is reproductive material. This reproductive material helps the virus reproduce. It makes more viruses.",
-      "The virus reproduces only when it is inside another cell. When it enters another cell, it begins to reproduce. It makes more and more viruses inside the cell until the cell breaks open and the viruses go into 35 other cells. For this reason, scientists have difficulty classifying it as living or non-living. Outside another cell, the virus is inactive. It does not become active and reproduce until it enters another cell.",
-      "Although we cannot see them, microscopic organisms are everywhere. They are an important part of life on the earth. It is difficult 40 to classify these organisms, because they are different from other plants and animals. Some of them have chlorophyll like plants, and others do not. Some of them are not complete cells. Bacteria do not have a nucleus, and viruses do not have cytoplasm. To help classify microscopic organisms, some bacteriologists have added two more 45 kingdoms: the protists and the monera."
+      "In the seventeenth century, Anionic van Leeuwenhoek was the first person to see tiny organisms with a microscope. He called them animalcules, Later, scientists in the eighteenth and nineteenth centuries named these animalcules bacteria and protozoa. This was the beginning of the sciences of Bacteriology and Protozoology, the studies of microscopic organisms. Bacteriologists and proiozoologists have studied these organisms for many years, but they rind it difficult to classify them.",
+      "Scientists cannot classify some of these microscopic organisms in the plant or animal kingdom, so they put them into another kingdom, protists. Some protists are like animals. They, do not have chlorophyll, and they cannot make their own food. These protists get their food from other organisms.",
+      "Other protists are like plants. They have chlorophyll, and they can make their own food. They usually live in water. Both animal and plant-like protists provide food for other plants and animals that live in the water. Many protists are single-celled organisms. They have only one cell. Others, however, are multicelled. They have many cells. Because these organisms are neither plants nor animals, scientists put them in another kingdom.",
+      "Bacteria are also difficult to classify in the plant or animal kingdoms. They have only one cell, but the cell does not have a nucleus, it contains only a cell membrane and a cell wall. Bacteria cannot make their own food. They must get the food from other organisms. Some bacteriologists classify bacteria separately in the monera kingdom.",
+      "Another microscopic organism is the virus. It is much smaller than protists or bacteria. Scientists can see it only with the electron microscope. A virus is not a cell. It is simpler than a cell. It does not have a cytoplasm or a nucleus. It has a cover of protein, and inside the protein, there is reproductive material. This reproductive material helps the virus reproduce. It makes more viruses.",
+      "The virus reproduces only when it is inside another cell. When it enters another cell, it begins to reproduce. It makes more and more viruses inside the cell until the cell breaks open and the viruses go into other cells. For this reason, scientists have difficulty classifying it as living or non-living. Outside another cell, the virus is inactive. It does not become active and reproduce until it enters another cell.",
+      "Although we cannot see them, microscopic organisms are everywhere. They are an important part of life on the earth. It is difficult to classify these organisms, because they are different from other plants and animals. Some of them have chlorophyll like plants, and others do not. Some of them are not complete cells. Bacteria do not have a nucleus, and viruses do not have cytoplasm. To help classify microscopic organisms, some bacteriologists have added two more kingdoms: the protists and the monera."
     ],
     "footnotes": [],
     "sections": [
@@ -6532,7 +6768,9 @@ window.BOOK = [
               "d) Some protists are like animals and some are like plants."
             ],
             "type": "mcq",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -6765,7 +7003,7 @@ window.BOOK = [
       },
       {
         "label": "C",
-        "instruction": "Mark the best choice. The title 'ROLLER-SKATING TAKES OFF' means ______ . a) the new roller skates are very fast b) it takes a long time to rent skates on weekends c) many famous people like roller-skating d) roller-skating is becoming popular",
+        "instruction": "Mark the best choice. The title 'ROLLER-SKATING TAKES OFF' means. a) the new roller skates are very fast b) it takes a long time to rent skates on weekends c) many famous people like roller-skating d) roller-skating is becoming popular",
         "events": [],
         "items": []
       }
@@ -6779,16 +7017,12 @@ window.BOOK = [
     "bookPage": "103–105",
     "paragraphs": [
       "(by Dr. Ken Grady, 1980)",
-      "People have always been quite excited about details on Mars because Earth and Mars have many characteristics in common. Just like Earth, Mars turns around itself. It takes Mars twenty-four hours, thirty-seven minutes and twenty-seven seconds to complete one turn, so the day on 5 Mars is a bit longer than ours. Besides, both planets have similar seasons. Because of these similarities, astronomers were quite sure that there was life on Mars.",
-      "In 1877, with the help of improved telescopes, astronomers saw two tiny objects around Mars. Even serious astronomers said these two very 10 small objects were spacecraft. In fact, they were two moons in orbit around Mars. In the same year, Schiaparelli, a well-known astronomer of the time, drew a map of Mars. Although this was not the first map of Mars, it created a lot of interest among astronomers. The map showed lakes, seas and forests. It also showed narrow lines. Schiaparelli called 15 these lines canali in Italian. The correct English word for canali is channels, but it came into English as canals (which means man-made waterways). Because of this mistake people thought that there were living things on Mars and they built these canals to carry water from one place to another.",
-      "20 ______ In 1965 the spacecraft Mariner 4 flew past Mars. It did not land on Mars, but it sent Earth twenty-two photographs. They gave a good idea of the surface of Mars - a place full of craters and high areas of volcanic rock. Then in 1971, Mariner 9 discovered four volcanoes on Mars. They were much larger than the volcanoes here. The largest one, 25 Olympus Mons, was 25 kilometres high and 500 kilometres from side to side.",
-      "In 1976, two spacecraft, Viking 1 and Viking 2, landed on the surface of Mars. Radio signals from Earth controlled the two spacecraft. Viking 1 and Viking 2 could feel and control their 30 environment. They could also do self-repair. That is, when there was a problem with a part of the spacecraft, they could repair the damage themselves.",
-      ";Wng 1 left Cape Canaveral, Florida, for Mars on August 20, \"j. > / 5. It travelled around the sun and it took eleven months to complete 35 its trip of almost 1,000 million kilometres. It was very difficult for Viking 1 to find a safe landing place because of the strong winds and the rough rocky surface of Mars. Finally on July 20, 1976, it landed safely on Mars. And Viking 2 landed on Mars on September 3, 1976. 40 The two Vikings sent a lot of new information to Earth. For example,",
-      "they discovered the existence of the gases krypton and xenon in the",
-      "Martian atmosphere. (Astronomers already knew about carbon dioxide,",
-      "water vapour, oxygen, nitrogen and argon).",
-      "Astronomers feel that many more important discoveries about Mars 45 are possible. They expect to find some form of life there in the future.",
-      "In my opinion, they won't know that for sure until they go to Mars."
+      "People have always been quite excited about details on Mars because Earth and Mars have many characteristics in common. Just like Earth, Mars turns around itself. It takes Mars twenty-four hours, thirty-seven minutes and twenty-seven seconds to complete one turn, so the day on Mars is a bit longer than ours. Besides, both planets have similar seasons. Because of these similarities, astronomers were quite sure that there was life on Mars.",
+      "In 1877, with the help of improved telescopes, astronomers saw two tiny objects around Mars. Even serious astronomers said these two very small objects were spacecraft. In fact, they were two moons in orbit around Mars. In the same year, Schiaparelli, a well-known astronomer of the time, drew a map of Mars. Although this was not the first map of Mars, it created a lot of interest among astronomers. The map showed lakes, seas and forests. It also showed narrow lines. Schiaparelli called these lines canali in Italian. The correct English word for canali is channels, but it came into English as canals (which means man-made waterways). Because of this mistake people thought that there were living things on Mars and they built these canals to carry water from one place to another.",
+      "In 1965 the spacecraft Mariner 4 flew past Mars. It did not land on Mars, but it sent Earth twenty-two photographs. They gave a good idea of the surface of Mars - a place full of craters and high areas of volcanic rock. Then in 1971, Mariner 9 discovered four volcanoes on Mars. They were much larger than the volcanoes here. The largest one, Olympus Mons, was 25 kilometres high and 500 kilometres from side to side.",
+      "In 1976, two spacecraft, Viking 1 and Viking 2, landed on the surface of Mars. Radio signals from Earth controlled the two spacecraft. Viking 1 and Viking 2 could feel and control their environment. They could also do self-repair. That is, when there was a problem with a part of the spacecraft, they could repair the damage themselves.",
+      ";Wng 1 left Cape Canaveral, Florida, for Mars on August 20, \"j. > / 5. It travelled around the sun and it took eleven months to complete its trip of almost 1,000 million kilometres. It was very difficult for Viking 1 to find a safe landing place because of the strong winds and the rough rocky surface of Mars. Finally on July 20, 1976, it landed safely on Mars. And Viking 2 landed on Mars on September 3, 1976. The two Vikings sent a lot of new information to Earth. For example, they discovered the existence of the gases krypton and xenon in the Martian atmosphere. (Astronomers already knew about carbon dioxide, water vapour, oxygen, nitrogen and argon).",
+      "Astronomers feel that many more important discoveries about Mars are possible. They expect to find some form of life there in the future. In my opinion, they won't know that for sure until they go to Mars."
     ],
     "footnotes": [],
     "sections": [
@@ -6859,13 +7093,14 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "the name of a volcano on a) man-made waterways Mars",
+            "q": "the name of a volcano on",
             "options": [
+              "a) man-made waterways Mars",
               "b) August 20, 1975 - July 20, 1976"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "i 2. k 3. g 4. m 5. b 6. e 7. d"
+            "answerText": "i"
           },
           {
             "id": "2",
@@ -6880,17 +7115,16 @@ window.BOOK = [
           },
           {
             "id": "3",
-            "q": "what Schiaparelli's map of",
-            "options": [
-              "e) krypton and xenon Mars showed"
-            ],
-            "type": "mcq",
+            "q": "what Schiaparelli's map of Mars showed e) krypton and xenon f) about 1,000 million kilometres",
+            "options": [],
+            "type": "open",
             "skill": "detail",
-            "answerText": "T"
+            "answerText": "T",
+            "answer": "T"
           },
           {
             "id": "4",
-            "q": "what controlled Viking 1 ______ f) about 1,000 million kilometres and Viking 2 ______ g) lakes, seas, forests and narrow lines",
+            "q": "what controlled Viking 1 and Viking 2 g) lakes, seas, forests and narrow lines",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -6918,7 +7152,9 @@ window.BOOK = [
             "q": "how long it takes Mars to complete one turn around I) the two moons in orbit around Mars itself ______ m) radio signals from Earth",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "d",
+            "answer": "d"
           }
         ]
       },
@@ -6989,13 +7225,13 @@ window.BOOK = [
     "bookPage": "106–108",
     "paragraphs": [
       "Pirates were people who attacked and robbed ships on all oceans of the world. They were sea robbers or bandits and have been called by many other names such as: buccaneers, corsairs, filibusters, freebooters, landrones, picaroons, and rovers.",
-      "5 ______ Pirates existed for about 200 years, from the 16th to the 18th century. They used to attack and capture ships for the valuable cargo, leave their ships to break into homes in coastal towns, carry away valuables, take people to their ships by using force, and organize powerful groups to get large amounts of ransom, which was paid to 10 free a captured person.",
-      "Probably most people have romantic ideas about pirates. The movies and some famous books such as Treasure Island by Robert Louis Stevenson and Captain Blood by Rafael Sabatini have helped to create a romantic picture of pirates. The pirate in films and books is a 15 cavalier, a good-looking gentleman, with a beard or moustache, gold earrings and a large hat or turban. He usually has a sword or a sharp dagger in his belt and a pistol or gun in his hand.",
-      "In reality, pirates were not romantic at all. Often they were desperate, violent and dangerous, people who drank a lot and dressed very badly 20 in rags and wasted food and money. They were people who did not like the situation of their home society and, therefore, rebelled and fought against the government. The police looked for them everywhere because they were outlaws, i.e., people who committed crimes and hid from the authorities. Most pirates did not live long.",
-      "25 ______ A kind of democracy often existed among pirate groups. They elected, or chose their own captains and prepared rules and regulations to use when they were doing business.",
-      "During the 1600's and 1700's there was a lot of piracy along the American coasts and in the West Indies. The great treasure ships of 30 Spain which carried gold and silver from Spanish colonies to Europe were frequently attacked and the valuables were stolen by pirates.",
-      "But there were also times when the American government asked for the help of pirates. Many of the American pirates became privateers during the American War for independence. The pirate, Jean Lafitte, for 35 instance, became a privateer and helped American military forces to protect New Orleans in the War of 1812.",
-      "Among the men, some famous pirate names in history are: Barbarossa, Ali Pichinin, Henry Morgan, Captain Kidd, \"Black Bart\" (Bartholomew Roberts), \"Blackbeard\" OSdward Teach) and among the 40 women: Anne Bonney and Mary Read."
+      "Pirates existed for about 200 years, from the 16th to the 18th century. They used to attack and capture ships for the valuable cargo, leave their ships to break into homes in coastal towns, carry away valuables, take people to their ships by using force, and organize powerful groups to get large amounts of ransom, which was paid to free a captured person.",
+      "Probably most people have romantic ideas about pirates. The movies and some famous books such as Treasure Island by Robert Louis Stevenson and Captain Blood by Rafael Sabatini have helped to create a romantic picture of pirates. The pirate in films and books is a cavalier, a good-looking gentleman, with a beard or moustache, gold earrings and a large hat or turban. He usually has a sword or a sharp dagger in his belt and a pistol or gun in his hand.",
+      "In reality, pirates were not romantic at all. Often they were desperate, violent and dangerous, people who drank a lot and dressed very badly in rags and wasted food and money. They were people who did not like the situation of their home society and, therefore, rebelled and fought against the government. The police looked for them everywhere because they were outlaws, i.e., people who committed crimes and hid from the authorities. Most pirates did not live long.",
+      "A kind of democracy often existed among pirate groups. They elected, or chose their own captains and prepared rules and regulations to use when they were doing business.",
+      "During the 1600's and 1700's there was a lot of piracy along the American coasts and in the West Indies. The great treasure ships of Spain which carried gold and silver from Spanish colonies to Europe were frequently attacked and the valuables were stolen by pirates.",
+      "But there were also times when the American government asked for the help of pirates. Many of the American pirates became privateers during the American War for independence. The pirate, Jean Lafitte, for instance, became a privateer and helped American military forces to protect New Orleans in the War of 1812.",
+      "Among the men, some famous pirate names in history are: Barbarossa, Ali Pichinin, Henry Morgan, Captain Kidd, \"Black Bart\" (Bartholomew Roberts), \"Blackbeard\" OSdward Teach) and among the women: Anne Bonney and Mary Read."
     ],
     "footnotes": [],
     "sections": [
@@ -7239,10 +7475,10 @@ window.BOOK = [
     "rawTitle": "GEOTHERMAL ENERGY",
     "bookPage": "109–110",
     "paragraphs": [
-      "It gets hotter and hotter as you go down towards the centre of the earth. This heat is geothermal energy. In some places the temperature increases as much as 40°C per kilometre, and this is a very good 'heat gradient*. A normal heat gradient is 25°C per kilometre. Often if you 5 make a deep hole in the ground, you will find hot water deep underground. For example, engineers drilled for hot water in Southampton, England. At 1500 metres they found water at 60°C. There is enough hot water there to heat a thousand houses for thirty or forty years.",
-      "10 ______ In some places you do not have to drill to obtain geothermal energy. This is because hot water and steam are already coming out of the ground. The most famous examples of this are in California (USA), New Zealand, Italy and Iceland. In these places the water and steam are very hot. It is hot enough to heat most of the capital of Iceland, 15 Reykjavik, or to drive, i.e. provide the power to work, electric generators in California.",
-      "There is not always hot water deep down, but there is often very hot dry rock. Of course, we want to use this heat, but can we get it out? In Los Alamos, USA, scientists are trying to do this. They are drilling 20 down to the hot rock. Then they are going to break the hot rock. They will then send cold water down to the bottom, and il will get hot there. This hot water will return to the top through another hole. The hot water will be useful for making electricity or heating houses.",
-      "Geothermal energy will never be an important source of energy. But 25 there are many places where it can be very useful."
+      "It gets hotter and hotter as you go down towards the centre of the earth. This heat is geothermal energy. In some places the temperature increases as much as 40°C per kilometre, and this is a very good 'heat gradient*. A normal heat gradient is 25°C per kilometre. Often if you make a deep hole in the ground, you will find hot water deep underground. For example, engineers drilled for hot water in Southampton, England. At 1500 metres they found water at 60°C. There is enough hot water there to heat a thousand houses for thirty or forty years.",
+      "In some places you do not have to drill to obtain geothermal energy. This is because hot water and steam are already coming out of the ground. The most famous examples of this are in California (USA), New Zealand, Italy and Iceland. In these places the water and steam are very hot. It is hot enough to heat most of the capital of Iceland, Reykjavik, or to drive, i.e. provide the power to work, electric generators in California.",
+      "There is not always hot water deep down, but there is often very hot dry rock. Of course, we want to use this heat, but can we get it out? In Los Alamos, USA, scientists are trying to do this. They are drilling down to the hot rock. Then they are going to break the hot rock. They will then send cold water down to the bottom, and il will get hot there. This hot water will return to the top through another hole. The hot water will be useful for making electricity or heating houses.",
+      "Geothermal energy will never be an important source of energy. But there are many places where it can be very useful."
     ],
     "footnotes": [],
     "sections": [
@@ -7389,9 +7625,9 @@ window.BOOK = [
     "rawTitle": "BALI",
     "bookPage": "111–112",
     "paragraphs": [
-      "Bali is a beautiful island of mountains, forests and rice fields. It is also an island of artists. Almost everybody there is an artist of some kind. The people work all day at home, in the fields or in their boats, but in the evenings they make music, dance, paint or carve things out of 5 wood and stone. There are thousands of temples in Bali, and there are festivals at these temples when people die, or get married, or when a child is born.",
-      "Until the 1950's the Balinese people did not worry about the outside world. For them Bali was the whole world. But in the 1950's tourists 10 began to visit Bali, and since then tourism has become big business there. So the people have begun to sell their art to tourists. These days the Balinese produce more and more things for tourists; they make fewer things for their temples. They have less time for their gods, so there are fewer festivals.",
-      "15 ______ Every year more tourists bring more money to the island. They also bring new ideas and a new way of life. The Balinese need money, and they need new ideas. Nowadays too many people live on the island, and they need to buy food and other things from abroad. The Balinese know that if fewer tourists come to the island, there will be less money. 20 too. But they also know thai if there are too many tourists, ûıc Balinese way of life will change too quickly. So the authorities are trying tc organise and control tourism very carefully. Bali should change; but they want to make sure that it changes for the better, not for the worse."
+      "Bali is a beautiful island of mountains, forests and rice fields. It is also an island of artists. Almost everybody there is an artist of some kind. The people work all day at home, in the fields or in their boats, but in the evenings they make music, dance, paint or carve things out of wood and stone. There are thousands of temples in Bali, and there are festivals at these temples when people die, or get married, or when a child is born.",
+      "Until the 1950's the Balinese people did not worry about the outside world. For them Bali was the whole world. But in the 1950's tourists began to visit Bali, and since then tourism has become big business there. So the people have begun to sell their art to tourists. These days the Balinese produce more and more things for tourists; they make fewer things for their temples. They have less time for their gods, so there are fewer festivals.",
+      "Every year more tourists bring more money to the island. They also bring new ideas and a new way of life. The Balinese need money, and they need new ideas. Nowadays too many people live on the island, and they need to buy food and other things from abroad. The Balinese know that if fewer tourists come to the island, there will be less money. too. But they also know thai if there are too many tourists, ûıc Balinese way of life will change too quickly. So the authorities are trying tc organise and control tourism very carefully. Bali should change; but they want to make sure that it changes for the better, not for the worse."
     ],
     "footnotes": [],
     "sections": [
@@ -7459,7 +7695,7 @@ window.BOOK = [
               "a) part",
               "b) unusual",
               "c) different",
-              "d) complete HI r"
+              "d) complete H I r"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -7530,7 +7766,7 @@ window.BOOK = [
           },
           {
             "id": "4",
-            "q": "Why do the Balinese need tourists? ______ ( ______ 2",
+            "q": "Why do the Balinese need tourists? ______ 2(",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -7567,20 +7803,17 @@ window.BOOK = [
     "bookPage": "113–115",
     "paragraphs": [
       "Hopes of finding life on other worlds have been raised by Canadian astronomers. Their observations of nearby stars have shown that half of them may have planets.",
-      "The discovery, announced at a recent meeting of the American 5 Astronomical Society, provides important support for scientists who believe that planetary systems, and life, are common in our galaxy.",
-      "\"These observations suggest that half our galaxy's 100,000 million stars have planets - and that means we must have a good chance of finding life 'out there',\" said Professor Archibald Roy of Glasgow 10 University.",
-      "The research, carried out by Dr. Bruce Campbell of the Dominion Astronomical Observatory, Victoria, and Dr. Gordon Walker and Dr. Stephenson Yang of the University of British Columbia, Vancouver, employed a new astronomical measuring technique called 15 high-resolution spectroscopy.",
-      "In the past, the search for other worlds has been limited by two factors. First, planets are tiny, i.e. very small, objects compared with stars; for instance, the sun, a typical star, is 300,000 times more massive or larger than the earth. Second, planets do not shine but only 20 reflect (give back) light from stars.",
-      "But Dr. Campbell and his colleagues solved this problem by using high-resolution spectroscopy to measure variations in a star's light. Small differences in a star's light showed that unseen planets pushed and pulled the stars out of their paths, in other words, their ways. 25 ______ The astronomers' results, published in the Science magazine showed that, of 16 nearby stars, two - Epsilon Eridani and Gamma Cephei - were definitely being affected by large bodies in orbit round them. Of the rest, five or six also appeared to have unseen companions.",
-      "The astronomers calculate that these unseen objects must be several 30 hundred times more massive than Earth. However, they are almost certainly planets.",
-      "\"There are about 100,000 million stars in our galaxy and about one fifth are stable: that is, unchanging and cool like our own sun.\" said Professor Roy. \"Now it seems about half also have planets. That leaves 35 us with 10,000 million stars which might have life on them. It's very encouraging.\"",
-      "Further evidence should follow, because in a few years two important space projects - the Space Telescope and a European satellite called Hipparchus - will be introduced. Both will increase scientists' 40 powers to find out minute variations in stars' motions caused by",
-      "orbiting planets.",
-      "In addition, a programme called the Search for Extraterrestrial",
-      "Intelligence (SETI) will concentrate on studying radio waves from stars",
-      "which may have life-supporting planets.",
-      "45 ______ Today, many scientists believe that by the end of the century we may",
-      "have an accurate answer to the fundamental question: are we alone?"
+      "The discovery, announced at a recent meeting of the American Astronomical Society, provides important support for scientists who believe that planetary systems, and life, are common in our galaxy.",
+      "\"These observations suggest that half our galaxy's 100,000 million stars have planets - and that means we must have a good chance of finding life 'out there',\" said Professor Archibald Roy of Glasgow University.",
+      "The research, carried out by Dr. Bruce Campbell of the Dominion Astronomical Observatory, Victoria, and Dr. Gordon Walker and Dr. Stephenson Yang of the University of British Columbia, Vancouver, employed a new astronomical measuring technique called high-resolution spectroscopy.",
+      "In the past, the search for other worlds has been limited by two factors. First, planets are tiny, i.e. very small, objects compared with stars; for instance, the sun, a typical star, is 300,000 times more massive or larger than the earth. Second, planets do not shine but only reflect (give back) light from stars.",
+      "But Dr. Campbell and his colleagues solved this problem by using high-resolution spectroscopy to measure variations in a star's light. Small differences in a star's light showed that unseen planets pushed and pulled the stars out of their paths, in other words, their ways.",
+      "The astronomers' results, published in the Science magazine showed that, of 16 nearby stars, two - Epsilon Eridani and Gamma Cephei - were definitely being affected by large bodies in orbit round them. Of the rest, five or six also appeared to have unseen companions.",
+      "The astronomers calculate that these unseen objects must be several hundred times more massive than Earth. However, they are almost certainly planets.",
+      "\"There are about 100,000 million stars in our galaxy and about one fifth are stable: that is, unchanging and cool like our own sun.\" said Professor Roy. \"Now it seems about half also have planets. That leaves us with 10,000 million stars which might have life on them. It's very encouraging.\"",
+      "Further evidence should follow, because in a few years two important space projects - the Space Telescope and a European satellite called Hipparchus - will be introduced. Both will increase scientists' powers to find out minute variations in stars' motions caused by orbiting planets.",
+      "In addition, a programme called the Search for Extraterrestrial Intelligence (SETI) will concentrate on studying radio waves from stars which may have life-supporting planets.",
+      "Today, many scientists believe that by the end of the century we may have an accurate answer to the fundamental question: are we alone?"
     ],
     "footnotes": [
       {
@@ -7731,7 +7964,7 @@ window.BOOK = [
       },
       {
         "label": "D",
-        "instruction": "Write down the sentence in the passage that gives the following information. / ______ About 20,000 million stars of our galaxy have characteristics similar to those of our sun.",
+        "instruction": "Write down the sentence in the passage that gives the following information. / About 20,000 million stars of our galaxy have characteristics similar to those of our sun.",
         "events": [],
         "items": []
       },
@@ -7745,14 +7978,18 @@ window.BOOK = [
             "q": "Slight differences in a star's light show that unseen planets in orbit round the star push and pull it out of its way.",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "F",
+            "answer": "F"
           },
           {
             "id": "2",
             "q": "Today many scientists believe that by the end of the century we may have an exact answer to the fundamental question: are we alone?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "0 I",
+            "answer": "0 I"
           }
         ]
       }
@@ -7767,17 +8004,17 @@ window.BOOK = [
     "paragraphs": [
       "Alison Bray takes a spot of French leave.",
       "Every year thousands of girls from all over the world drop everything in their home country to become au pairs abroad.",
-      "A need to improve language skills, discover other cultures, or simply find some independence are the most common reasons, but most have 5 little idea of what is waiting for them.",
+      "A need to improve language skills, discover other cultures, or simply find some independence are the most common reasons, but most have little idea of what is waiting for them.",
       "When I landed in Nice last February, I was as green as the England I left behind. I was to work for a family in the \"Nouveau Riche\" mould just outside Nice and my contract stipulated caring for the children and \"petite aide menagere\" (light housework).",
-      "10 ______ I found, in fact, all the housework in the large villa was my responsibility.",
-      "A typical morning's work would involve washing and dressing the five-, seven- and nine-year-old children, preparing them for school, washing up the breakfast things, making the beds (to army standards), 15 tidying their rooms and play rooms, cleaning and making the fire, vacuuming and washing either the upstairs or downstairs floor surfaces, polishing ornaments and all wood, cleaning the toilets and bathrooms, taking out and feeding the dog, setting the table and preparing part of the lunch.",
-      "20 ______ The chores steadily mounted each week, so I was usually working from 7 a.m. until 9 p.m. with a two-hour break after lunch, six days a week, for £140 a month.",
-      "Despite Mme. H. agreeing on my contract: that I would have \"une vie de famille,\" I could not eat without her permission (she even locked 25 away some things). I had to drink, cheap sterilised milk rather than their \"biological\" milk and was left work on my day off.",
+      "I found, in fact, all the housework in the large villa was my responsibility.",
+      "A typical morning's work would involve washing and dressing the five-, seven- and nine-year-old children, preparing them for school, washing up the breakfast things, making the beds (to army standards), tidying their rooms and play rooms, cleaning and making the fire, vacuuming and washing either the upstairs or downstairs floor surfaces, polishing ornaments and all wood, cleaning the toilets and bathrooms, taking out and feeding the dog, setting the table and preparing part of the lunch.",
+      "The chores steadily mounted each week, so I was usually working from 7 a.m. until 9 p.m. with a two-hour break after lunch, six days a week, for £140 a month.",
+      "Despite Mme. H. agreeing on my contract: that I would have \"une vie de famille,\" I could not eat without her permission (she even locked away some things). I had to drink, cheap sterilised milk rather than their \"biological\" milk and was left work on my day off.",
       "She would not wash my black or coloured clothes, I was refused a key, and only allowed one evening off a week... if I returned by 10 p.m.",
-      "30 ______ Talking to other girls, I was convinced this was not right. After six weeks I announced I was going. Neither my agency in England nor Nice was ever of any help.",
-      "The agent in Nice, at one stage, threatened me, believing my employer in preference to me: not surprising as they collected a nice fee 35 for each new girl introduced.",
+      "Talking to other girls, I was convinced this was not right. After six weeks I announced I was going. Neither my agency in England nor Nice was ever of any help.",
+      "The agent in Nice, at one stage, threatened me, believing my employer in preference to me: not surprising as they collected a nice fee for each new girl introduced.",
       "I found my last family through a friend and spent three very happy months with them, living above their patisserie.",
-      "If you want to au pair, it is worthwhile using an agency if only to have the chance of meeting others through a language school, which 40 they organise.",
+      "If you want to au pair, it is worthwhile using an agency if only to have the chance of meeting others through a language school, which they organise.",
       "Some countries require a visa.",
       "And, by the way, boys have been known to work as au pairs."
     ],
@@ -7792,21 +8029,29 @@ window.BOOK = [
             "id": "1",
             "q": "Line 4, 'most' refers to most ______ ..",
             "options": [
-              "a) cultures b) language skills c) reasons d) girls"
+              "a) cultures",
+              "b) language skills",
+              "c) reasons",
+              "d) girls"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
             "q": "Line 34, 'they' refers to ______ .",
             "options": [
-              "a) the girls b) the agent in Nice c) the family d) the agent in England"
+              "a) the girls",
+              "b) the agent in Nice",
+              "c) the family",
+              "d) the agent in England"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           }
         ]
       },
@@ -7897,10 +8142,10 @@ window.BOOK = [
     "rawTitle": "THE OLYMPIC MARATHON",
     "bookPage": "117",
     "paragraphs": [
-      "Sport is full of wonderful moments, but perhaps nothing is as exciting as the finish of the marathon. It is the longest, hardest race of all. The name 'marathon' comes from a village in Greece. A famous war was fought there in the year 490 BC. When the Greeks won the 5 war, a soldier ran all the way from Marathon to Athens (more than 40 km.) to tell the people the good news. The organisers of the first modern Olympic games in 1896 decided to include the marathon in the games so that this event would not be forgotten. The marathon has been a race since then.",
-      "10 ______ At first the Olympic Games were part of a festival. The Greeks had this festival once in every four years in Olympia. Athletes from Greece, Cyprus, Sicily, etc. went there to participate in the games. These games were very important to the Greeks. They even stopped their wars for them.",
-      "15 ______ The modern Olympic Games were started again in 1896 in Athens. However, only 300 athletes from 12 countries went there to participate in the games. Since then, of course, the games have become much more popular. Only male athletes participated in the early Olympic Games. In the 1923 Olympics in Amsterdam an important change took place. 20 Female athletes participated for the first time.",
-      "We all know that only amateur athletes can participate in the Olympic Games. An amateur is someone who doesn't earn any money from sport. But today it is difficult to say who is an amateur and who is not. It is true that Olympic athletes never earn as much money as 25 professional sportsmen. But they are often students or teachers of a sport and have to spend a lot of time training. Their governments pay for their training, travel and pocket-money, because they want them to win. Some people think that this changes the Olympics. They feel that the games are now a political marathon."
+      "Sport is full of wonderful moments, but perhaps nothing is as exciting as the finish of the marathon. It is the longest, hardest race of all. The name 'marathon' comes from a village in Greece. A famous war was fought there in the year 490 BC. When the Greeks won the war, a soldier ran all the way from Marathon to Athens (more than 40 km.) to tell the people the good news. The organisers of the first modern Olympic games in 1896 decided to include the marathon in the games so that this event would not be forgotten. The marathon has been a race since then.",
+      "At first the Olympic Games were part of a festival. The Greeks had this festival once in every four years in Olympia. Athletes from Greece, Cyprus, Sicily, etc. went there to participate in the games. These games were very important to the Greeks. They even stopped their wars for them.",
+      "The modern Olympic Games were started again in 1896 in Athens. However, only 300 athletes from 12 countries went there to participate in the games. Since then, of course, the games have become much more popular. Only male athletes participated in the early Olympic Games. In the 1923 Olympics in Amsterdam an important change took place. Female athletes participated for the first time.",
+      "We all know that only amateur athletes can participate in the Olympic Games. An amateur is someone who doesn't earn any money from sport. But today it is difficult to say who is an amateur and who is not. It is true that Olympic athletes never earn as much money as professional sportsmen. But they are often students or teachers of a sport and have to spend a lot of time training. Their governments pay for their training, travel and pocket-money, because they want them to win. Some people think that this changes the Olympics. They feel that the games are now a political marathon."
     ],
     "footnotes": [],
     "sections": [
@@ -7974,11 +8219,11 @@ window.BOOK = [
     "rawTitle": "MANCHESTER",
     "bookPage": "121–123",
     "paragraphs": [
-      "The City of Manchester is situated in the heart of a huge industrial area of Lancashire. For centuries this inland city has been the centre of the cotton trade. Cotton is not grown in Lancashire, of course, but it is made into cloth there, and the finished material is exported all over the 5 world. All around Manchester are many smaller towns where the cotton industry has developed and where soap, chemicals, dyes, rubber goods and paper goods are manufactured. Manchester itself is now famous not only for the production of machinery of all kinds, but as a great trade centre of England, second only to London.",
-      "10 ______ It was not always so. Until the building of the Manchester Ship Canal the cotton goods had to be transported to Liverpool, over thirty miles away, and there loaded onto cargo ships which carried them all over the world. Naturally, this increased the cost of the goods and reduced the profits of Manchester's trade.",
-      "15 ______ Why is this no longer necessary? Because this famous canal goes all the way from Liverpool to Manchester, a distance of thirty-five miles. It is wide and deep enough to carry large ships easily and safely. It has transformed Manchester from an inland city into one of Britain's greatest ports. Huge docks and warehouses, stores and factories have 20 sprung up along its banks (sides) and, every hour of the day. and night, great ships from all over the world are loading or unloading cargo at the port.",
-      "The Ship Canal was opened to traffic on January 1st, 1894. It is a very good example of engineering skill and perseverance.* Five railway 25 lines crossed the route chosen for the canal and bridges had to be built for them. Rivers and streams also stood in the way. They could not be allowed to flow into the canal because they would have interfered with the water-level. These were only a few of the problems the engineers had to solve.",
-      "30 ______ At last, however, the work was finished. On January 1st, 1894, seventy-one ships sailed for the first time from the mouth of the River Mersey where Liverpool stands, right up to the City of Manchester. On May 21st of the same year Queen Victoria herself sailed up this wonderful waterway to perform the official opening ceremony."
+      "The City of Manchester is situated in the heart of a huge industrial area of Lancashire. For centuries this inland city has been the centre of the cotton trade. Cotton is not grown in Lancashire, of course, but it is made into cloth there, and the finished material is exported all over the world. All around Manchester are many smaller towns where the cotton industry has developed and where soap, chemicals, dyes, rubber goods and paper goods are manufactured. Manchester itself is now famous not only for the production of machinery of all kinds, but as a great trade centre of England, second only to London.",
+      "It was not always so. Until the building of the Manchester Ship Canal the cotton goods had to be transported to Liverpool, over thirty miles away, and there loaded onto cargo ships which carried them all over the world. Naturally, this increased the cost of the goods and reduced the profits of Manchester's trade.",
+      "Why is this no longer necessary? Because this famous canal goes all the way from Liverpool to Manchester, a distance of thirty-five miles. It is wide and deep enough to carry large ships easily and safely. It has transformed Manchester from an inland city into one of Britain's greatest ports. Huge docks and warehouses, stores and factories have sprung up along its banks (sides) and, every hour of the day. and night, great ships from all over the world are loading or unloading cargo at the port.",
+      "The Ship Canal was opened to traffic on January 1st, 1894. It is a very good example of engineering skill and perseverance.* Five railway lines crossed the route chosen for the canal and bridges had to be built for them. Rivers and streams also stood in the way. They could not be allowed to flow into the canal because they would have interfered with the water-level. These were only a few of the problems the engineers had to solve.",
+      "At last, however, the work was finished. On January 1st, 1894, seventy-one ships sailed for the first time from the mouth of the River Mersey where Liverpool stands, right up to the City of Manchester. On May 21st of the same year Queen Victoria herself sailed up this wonderful waterway to perform the official opening ceremony."
     ],
     "footnotes": [
       {
@@ -8133,9 +8378,9 @@ window.BOOK = [
     "rawTitle": "'SEN' OR SİZ?",
     "bookPage": "123–124",
     "paragraphs": [
-      "What do you call your parents? Mother? Father? Mum? Dad? Or do you call them by their first names? These days, many young children call their parents, and their parents' friends, by their first names. However, in many countries this kind of familiarity is very impolite, 5 and as a result many of the older people become uncomfortable.",
-      "In some languages, such as French and Turkish, there are two forms for the word 'you'. In Turkish, 'sen* is the informal form and 'siz' the formal. In French, the familiar word is 'tu' and the more formal one is 'vous'. In English, there is only one form, 'you', although a few 10 hundred years ago there was also the formal expression 'thou'.",
-      "In Turkey and France, the two forms of the word are part of everyday life. In both countries it is often unacceptable for an older person to be called by the word 'sen' or 'tu' when he is talking to a younger person, but the young people usually use the informal form 15 when they are talking to each other. In France, the change from 'vous' to 'tu' shows a change in the relationship - from a formal one to an informal one. English speaking people - Australians, Americans and the British - never have this difficulty because thev don't have another choice."
+      "What do you call your parents? Mother? Father? Mum? Dad? Or do you call them by their first names? These days, many young children call their parents, and their parents' friends, by their first names. However, in many countries this kind of familiarity is very impolite, and as a result many of the older people become uncomfortable.",
+      "In some languages, such as French and Turkish, there are two forms for the word 'you'. In Turkish, 'sen* is the informal form and 'siz' the formal. In French, the familiar word is 'tu' and the more formal one is 'vous'. In English, there is only one form, 'you', although a few hundred years ago there was also the formal expression 'thou'.",
+      "In Turkey and France, the two forms of the word are part of everyday life. In both countries it is often unacceptable for an older person to be called by the word 'sen' or 'tu' when he is talking to a younger person, but the young people usually use the informal form when they are talking to each other. In France, the change from 'vous' to 'tu' shows a change in the relationship - from a formal one to an informal one. English speaking people - Australians, Americans and the British - never have this difficulty because thev don't have another choice."
     ],
     "footnotes": [],
     "sections": [
@@ -8255,11 +8500,11 @@ window.BOOK = [
     "rawTitle": "VIVE LA DIFFERENCE!",
     "bookPage": "125–126",
     "paragraphs": [
-      "There are more than 150 countries in the world. Some of them are very big, with millions of people. Others are smaller than some cities, with only a few thousand people. People in different countries have their own customs (i.e. social habits), traditions, languages and beliefs. 5 There are, of course, very obvious differences. A visitor immediately sees what people look like, the different money they use and the different food they eat. However, there are some differences you cannot see immediately. You learn about these when you get to know the people of the country well.",
-      "10 ______ One difference between different countries is the way people greet their friends. In France, for example, people kiss one another on both cheeks. In Britain, people usually only kiss close friends and relatives, and only shake hands with people they meet for the first time.",
-      "There are also a lot of different customs linked with eating. For 15 instance, in many countries people say something to each other before they start eating, such as 'Guten Appetit', but in Britain this is not the custom. In the United States people cut their meat into small pieces before they start to eat, and then they eat only with a fork. In Germany, it is impolite to cut potatoes with a knife, and in many countries people 20 don't eat with knives or forks at all.",
+      "There are more than 150 countries in the world. Some of them are very big, with millions of people. Others are smaller than some cities, with only a few thousand people. People in different countries have their own customs (i.e. social habits), traditions, languages and beliefs. There are, of course, very obvious differences. A visitor immediately sees what people look like, the different money they use and the different food they eat. However, there are some differences you cannot see immediately. You learn about these when you get to know the people of the country well.",
+      "One difference between different countries is the way people greet their friends. In France, for example, people kiss one another on both cheeks. In Britain, people usually only kiss close friends and relatives, and only shake hands with people they meet for the first time.",
+      "There are also a lot of different customs linked with eating. For instance, in many countries people say something to each other before they start eating, such as 'Guten Appetit', but in Britain this is not the custom. In the United States people cut their meat into small pieces before they start to eat, and then they eat only with a fork. In Germany, it is impolite to cut potatoes with a knife, and in many countries people don't eat with knives or forks at all.",
       "What people do in their spare time in the evening or at the weekend can also be very different. Sport is an example of this. Cricket is a popular sport in Britain but not in the rest of Europe. People race camels in Saudi Arabia and watch Sumo wrestling in Japan.",
-      "25 ______ All these differences between countries make travel interesting."
+      "All these differences between countries make travel interesting."
     ],
     "footnotes": [],
     "sections": [
@@ -8569,32 +8814,16 @@ window.BOOK = [
     "chapter": "Texts 61–90"
   },
   {
-    "num": 90,
-    "title": "Industrial Medicine and Safety",
-    "rawTitle": "INDUSTRIAL MEDICINE AND SAFETY",
-    "bookPage": "129",
-    "paragraphs": [
-      "People who work together often get the same diseases (illnesses). For example, lung cancer is common among asbestos workers and miners. Many people who work with X-rays get skin cancer. Most coal miners develop black lung disease after years of work in coal mines. 5 These people probably get these diseases because of their work. In addition, accidents on the job may injure or kill workers. For instance, farm machines sometimes injure farm workers. Construction workers sometimes fall from buildings. These injuries can be fatal. People who work with electricity may get electric shocks. Fires sometimes kill fire 10 fighters.",
-      "Many large companies employ both industrial doctors and safety engineers to protect workers from accidents and illness on the job. Thev do this in three ways. First, doctors study the workers and their diseases. They know that certain groups of workers often have the 15 same diseases. At the same time, safety engineers study accidents and their causes. Second, doctors and safety engineers work together to change the machines or the job because they want to prevent accidents or illnesses. Third, they educate workers about the dangers of their jobs. They teach the workers about safety on the job. Education is 20 necessary for prevention.",
-      "There are many causes of accidents and illness at work. Chemicals, noise, and radiation are a few. For example, gases in mines cause accidents and poison miners. Toxic chemicals, such as lead (Pb), mercury (Hg), and silica (SİO2), made people sick in the past, and they 25 make people sick today. In additon, there are new chemicals, and some of them are toxic. Thev harm the skin, the lungs, and other internal organs such as the heart, liver, or kidnev. Industrial noise sometimes causes deafness. Many things in the workplace can cause illness or injury.",
-      "30 ______ Industrial physicians and safety engineers often prevent these problems. After they find the causes, they plan and design new machines to prevent accidents in the future. They design different ways to store and transport toxic chemicals. They measure and control gases in the air. They set standards for work in dangerous situations. For 35 example, airport workers must cover their ears near the airplanes outside. Some workers must wear protective clothing, like eye goggles, hard hats,and safety shoes.",
-      "After careful study, both doctors and safety engineers do many things to decrease the danger of injury and illness on the job. They make the work area a safe place."
-    ],
-    "footnotes": [],
-    "sections": [],
-    "chapter": "Texts 61–90"
-  },
-  {
     "num": 92,
     "title": "Seat Belts",
     "rawTitle": "SEAT BELTS",
     "bookPage": "132–133",
     "paragraphs": [
       "Who has to wear a seat belt",
-      "• Drivers or front seat passengers in most vehicles have to wear a seat belt. If you are 14 or over, it will be your responsibility to wear your belt. If you do not, you can be fined up to £50. The driver will not have 5 to make you wear your belt. But he will have to make sure that children under 14 do not ride in the front if they are not wearing a seat belt.",
-      "A few vehicles have a middle front seat between the front passenger seat and the driver's seat; for example, a bench seat. Your vehicle may be one of them. If just one passenger sits in the front, he must wear a 10 seat belt. But if two passengers sit in the front, the person sitting in the middle will not have to wear a belt.",
+      "• Drivers or front seat passengers in most vehicles have to wear a seat belt. If you are 14 or over, it will be your responsibility to wear your belt. If you do not, you can be fined up to £50. The driver will not have to make you wear your belt. But he will have to make sure that children under 14 do not ride in the front if they are not wearing a seat belt.",
+      "A few vehicles have a middle front seat between the front passenger seat and the driver's seat; for example, a bench seat. Your vehicle may be one of them. If just one passenger sits in the front, he must wear a seat belt. But if two passengers sit in the front, the person sitting in the middle will not have to wear a belt.",
       "When you do not have to wear a seat belt",
-      "You do not have to wear a seat belt on certain conditions. One of these is when you are backing your vehicle. Another is if you have a 15 medical certificate. Certain people should not wear a seat belt because of their health. It may be worse for them to wear a belt than to be in a road accident without one. They will not have to wear a belt if they get a medical certificate from a doctor. If you think you are one of these people, go and talk to your doctor as soon as possible. Keep the 20 certificate. If the police ask you why you are not wearing a seat belt, you should show them the certificate."
+      "You do not have to wear a seat belt on certain conditions. One of these is when you are backing your vehicle. Another is if you have a medical certificate. Certain people should not wear a seat belt because of their health. It may be worse for them to wear a belt than to be in a road accident without one. They will not have to wear a belt if they get a medical certificate from a doctor. If you think you are one of these people, go and talk to your doctor as soon as possible. Keep the certificate. If the police ask you why you are not wearing a seat belt, you should show them the certificate."
     ],
     "footnotes": [],
     "sections": [
@@ -8672,9 +8901,9 @@ window.BOOK = [
     "bookPage": "133–134",
     "paragraphs": [
       "James Dean, the famous American actor, was not very tall - less than medium height - and had thick fair hair, and intense blue eyes. He was short-sighted - he couldn't really see anything without his glasses.",
-      "James came to Hollywood when he was eighteen, hoping to get into 5 films. At first he was not at all successful and for a time he had to live on very little money. There were days when he only ate cereals, which he sometimes mixed with marmalade. Then he went to New York, the centre of live theatre in the United States. He got a part in a play and was seen by the great director, Elia Kazan. Kazan was planning the film 10 East of Eden and realised Dean would be perfect for one of the main parts.",
-      "Dean was difficult to work with. He was also an eccentric person. He always wore the same overcoat and jeans, rarely shaved and had only one or two friends. He sometimes didn't talk to anybody for days. 15 When he went to parties, he often brought his bongo drums with him. Then he sat in a corner, took off his glasses because he didn't want to see anybody, and played the drums all night without saying a word.",
-      "He went back to Hollywood to make East of Eden and then made two more films, Rebel Without a Cause and Giant. His co-star in the 20 last film, Rock Hudson, later said \"I didn't like Dean particularly. I didn't, like working with him, either. He was hard to be with. He was always angry and he never smiled.\"",
+      "James came to Hollywood when he was eighteen, hoping to get into films. At first he was not at all successful and for a time he had to live on very little money. There were days when he only ate cereals, which he sometimes mixed with marmalade. Then he went to New York, the centre of live theatre in the United States. He got a part in a play and was seen by the great director, Elia Kazan. Kazan was planning the film East of Eden and realised Dean would be perfect for one of the main parts.",
+      "Dean was difficult to work with. He was also an eccentric person. He always wore the same overcoat and jeans, rarely shaved and had only one or two friends. He sometimes didn't talk to anybody for days. When he went to parties, he often brought his bongo drums with him. Then he sat in a corner, took off his glasses because he didn't want to see anybody, and played the drums all night without saying a word.",
+      "He went back to Hollywood to make East of Eden and then made two more films, Rebel Without a Cause and Giant. His co-star in the last film, Rock Hudson, later said \"I didn't like Dean particularly. I didn't, like working with him, either. He was hard to be with. He was always angry and he never smiled.\"",
       "Although he had poor eyesight, he loved riding on fast motorbikes and driving even faster sports cars. A few days after he finished Giant, on 25 September 1955, Dean went for a drive in his new Porsche. The sun was going down so the light was poor. And unfortunately, Dean was not wearing his glasses. Suddenly, he saw a car in front of him. It was slowing down to turn into a side road. Dean tried to slow down, too, but it was too late. He hit the car at high speed and was killed immediately.",
       "Two German girls killed themselves when they heard the news because they believed it was impossible to live without him. A few years later, a New York shopgirl wrote a book called Jimmy Dean Returns, in which she wrote that she was communicating with Dean from the other world. Half a million copies of the book were sold. It was only the beginning of a strange legend that goes on, even today."
     ],
@@ -8689,12 +8918,15 @@ window.BOOK = [
             "id": "1",
             "q": "Line 3, a 'short - sighted' person ______ .",
             "options": [
-              "a) is not tall ______ c) has trouble with his eyes",
-              "b) does not wear glasses d) is fair-haired with blue eyes"
+              "a) is not tall",
+              "c) has trouble with his eyes",
+              "b) does not wear glasses",
+              "d) is fair-haired with blue eyes"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "2",
@@ -8799,11 +9031,12 @@ window.BOOK = [
     "rawTitle": "SKYSCRAPERS",
     "bookPage": "135–136",
     "paragraphs": [
-      "If someone asked you where the skyscraper was born, what would you answer? Most people would probably say New York City, but they would be wrong. Chicago was the birthplace of the skyscraper. 5 ______ Dictionaries define a skyscraper as \"a building of great height which is constructed on a steel skeleton.\" The first building to fit that description was the Home Insurance Company Building. It was built in Chicago in 1884. It was 10 storeys, i.e. floors, high - a great height for that time. It had a strong framework (structure) of iron and steel instead 10 of walls of stone to support it.",
-      "The Home Insurance Company Building does not exist any more, they pulled it down in 1931, but visitors to the city can still se~ other early Chicago skyscrapers. One of them is the 16-storey Reliance Building, which was completed in 1894. The Reliance Building had 15 windows that, for the first time, covered almost the entire surface.",
-      "For many years, Chicago was behind New York in the construction of skyscrapers. It got back into the competition with buildings like the John Hancock Center, built in 1968. There are luxury flats on forty-nine of the Center's 100 floors. Sometimes people who live on a 20 high floor look out on a sunny sky while those on the downstairs floors can watch the rain from their windows.",
+      "If someone asked you where the skyscraper was born, what would you answer? Most people would probably say New York City, but they would be wrong. Chicago was the birthplace of the skyscraper.",
+      "Dictionaries define a skyscraper as \"a building of great height which is constructed on a steel skeleton.\" The first building to fit that description was the Home Insurance Company Building. It was built in Chicago in 1884. It was 10 storeys, i.e. floors, high - a great height for that time. It had a strong framework (structure) of iron and steel instead of walls of stone to support it.",
+      "The Home Insurance Company Building does not exist any more, they pulled it down in 1931, but visitors to the city can still se~ other early Chicago skyscrapers. One of them is the 16-storey Reliance Building, which was completed in 1894. The Reliance Building had windows that, for the first time, covered almost the entire surface.",
+      "For many years, Chicago was behind New York in the construction of skyscrapers. It got back into the competition with buildings like the John Hancock Center, built in 1968. There are luxury flats on forty-nine of the Center's 100 floors. Sometimes people who live on a high floor look out on a sunny sky while those on the downstairs floors can watch the rain from their windows.",
       "Architects and engineers have the technology to build even taller structures, but to do this, they must find the money for them and these new skyscrapers should not harm the environment.",
-      "25 ______ Back in 1956, the famous architect Frank Lloyd Wright dreamed of a skyscraper of 528 floors. He planned to build it near the shore of Lake Michigan in Chicago. Wright's dream never became a reality, but who knows? Someday somebody may build his tower in the city where the skyscraper was born."
+      "Back in 1956, the famous architect Frank Lloyd Wright dreamed of a skyscraper of 528 floors. He planned to build it near the shore of Lake Michigan in Chicago. Wright's dream never became a reality, but who knows? Someday somebody may build his tower in the city where the skyscraper was born."
     ],
     "footnotes": [],
     "sections": [
@@ -8914,8 +9147,8 @@ window.BOOK = [
     "bookPage": "136–137",
     "paragraphs": [
       "There are many different types of climate in the world. This article discusses the various types of temperate climates, that is, the climates that are free from very high and very low temperatures.",
-      "The world's temperate regions are divided into warm and cool 5 zones. In the warm temperate zones, the average temperature does not drop below 6°C in the coldest month of the year. This is the lowest possible temperature necessary for growing plants all year round. There are two different kinds of warm temperate regions. One is the western or Mediterranean type (dry, hot summers and mild, wet winters) found 10 on the western coasts and across southern Europe. The other kind is called the eastern or China type. This kind of climate is influenced by winds and is wetter, with mild winters and hot, humid summers.",
-      "The cool temperate zones, on the other hand, have a cold season. There are as many as five months a year when the average temperature 15 goes below 6°C. There are two different kinds of cool temperate zones. One type is called a maritime zone, with frequent changes in weather conditions. The other is called a continental region, with warmer summers and cold winters."
+      "The world's temperate regions are divided into warm and cool zones. In the warm temperate zones, the average temperature does not drop below 6°C in the coldest month of the year. This is the lowest possible temperature necessary for growing plants all year round. There are two different kinds of warm temperate regions. One is the western or Mediterranean type (dry, hot summers and mild, wet winters) found on the western coasts and across southern Europe. The other kind is called the eastern or China type. This kind of climate is influenced by winds and is wetter, with mild winters and hot, humid summers.",
+      "The cool temperate zones, on the other hand, have a cold season. There are as many as five months a year when the average temperature goes below 6°C. There are two different kinds of cool temperate zones. One type is called a maritime zone, with frequent changes in weather conditions. The other is called a continental region, with warmer summers and cold winters."
     ],
     "footnotes": [],
     "sections": [
@@ -8960,35 +9193,45 @@ window.BOOK = [
             "q": "What is a temperate climate?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "c",
+            "answer": "c"
           },
           {
             "id": "2",
             "q": "Where do we find the western (or Mediterranean) type of warm temperate climate?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "a",
+            "answer": "a"
           },
           {
             "id": "3",
             "q": "How many months in each year can the average temperature drop below 6°C in a cool temperate zone?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "-d 4. b",
+            "answer": "-d 4. b"
           },
           {
             "id": "4",
             "q": "Which cool temperate zone has frequent changes in weather conditions?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "A maritime zone.",
+            "answer": "A maritime zone."
           },
           {
             "id": "5",
             "q": "Describe the conditions in the continental type of cool temperate zone.",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "c",
+            "answer": "c"
           }
         ]
       }
@@ -9098,8 +9341,8 @@ window.BOOK = [
     "rawTitle": "POPULAR vs. QUALITY NEWSPAPERS",
     "bookPage": "140–141",
     "paragraphs": [
-      "Students of English as a foreign language often ask teachers which newspaper to read. They naturally suppose that reading an English Newspaper will be a good way of improving their knowledge of the language. But they are frequently disappointed because they cannot 5 understand popular newspapers and think the 'quality' newspapers will be even more difficult.",
-      "In fact, the opposite is usually the case. Popular newspapers are written for people who haven't got much time for reading and who, perhaps, do not read as fast or enjoy reading as much as people who 10 buy 'quality' newspapers. So, the editors try to attract the readers' attention with sensational headlines in big black type. The headlines do not explain the content of the news item underneath. On the contrary, they are often designed to puzzle the reader so that he will be persuaded to read the item to find out the meaning of the headline! Apart from that, 15 they use double meanings, so a foreign reader is usually confused by them. Editors are also afraid that the readers will not be patient enough to read a long paragraph. Therefore, almost every sentence becomes a paragraph in itself, which is also a disadvantage for the student of English as a foreign language."
+      "Students of English as a foreign language often ask teachers which newspaper to read. They naturally suppose that reading an English Newspaper will be a good way of improving their knowledge of the language. But they are frequently disappointed because they cannot understand popular newspapers and think the 'quality' newspapers will be even more difficult.",
+      "In fact, the opposite is usually the case. Popular newspapers are written for people who haven't got much time for reading and who, perhaps, do not read as fast or enjoy reading as much as people who buy 'quality' newspapers. So, the editors try to attract the readers' attention with sensational headlines in big black type. The headlines do not explain the content of the news item underneath. On the contrary, they are often designed to puzzle the reader so that he will be persuaded to read the item to find out the meaning of the headline! Apart from that, they use double meanings, so a foreign reader is usually confused by them. Editors are also afraid that the readers will not be patient enough to read a long paragraph. Therefore, almost every sentence becomes a paragraph in itself, which is also a disadvantage for the student of English as a foreign language."
     ],
     "footnotes": [],
     "sections": [
@@ -9204,8 +9447,8 @@ window.BOOK = [
     "bookPage": "142",
     "paragraphs": [
       "Acid rain is caused by burning coal or oil. When either fuel is burned, it releases poisonous gases which are carried up into the atmosphere and sometimes transported long distances.",
-      "Over 3000 research projects have been carried out to look into acid 5 rain, and a decision to tackle the problem has been taken in most of the Western European countries. Measures have been taken in Scandinavia and in Central Europe to stop the pollution before iî is dumped on the environment: and a diplomatic campaign has been launched to convince the other countries that the problem has to be considered as a major 10 ecological threat.",
-      "\"Five years ago this issue was not being treated seriously,\" says one leading environmental group, \"but now that damage has been reported in large areas of forest and lakeland, our politicians are being forced to take action. This problem must be solved quickly: if governments do 15 nothing, they will be faced in two or three years' time with the accusation that they have allowed our forests to die.\" A major international initiative to combat acid rain is expected in the near future."
+      "Over 3000 research projects have been carried out to look into acid rain, and a decision to tackle the problem has been taken in most of the Western European countries. Measures have been taken in Scandinavia and in Central Europe to stop the pollution before iî is dumped on the environment: and a diplomatic campaign has been launched to convince the other countries that the problem has to be considered as a major ecological threat.",
+      "\"Five years ago this issue was not being treated seriously,\" says one leading environmental group, \"but now that damage has been reported in large areas of forest and lakeland, our politicians are being forced to take action. This problem must be solved quickly: if governments do nothing, they will be faced in two or three years' time with the accusation that they have allowed our forests to die.\" A major international initiative to combat acid rain is expected in the near future."
     ],
     "footnotes": [],
     "sections": [
@@ -9320,7 +9563,7 @@ window.BOOK = [
     "sections": [
       {
         "label": "A",
-        "instruction": "Mark the best choice. The main idea of the passage is that ______ . a) although acid rain is a serious problem for the environment, governments have still not taken the necessary steps to reduce it b) many power plants burn coal to produce electricity and this increases the amount of acid in rivers and lakes c) acid rain, which is a serious problem for the environment, has polluted many lakes in Canada, Norway and the United States d) many governments will pass laws to reduce acid rain when its causes become clear",
+        "instruction": "Mark the best choice. The main idea of the passage is that. a) although acid rain is a serious problem for the environment, governments have still not taken the necessary steps to reduce it b) many power plants burn coal to produce electricity and this increases the amount of acid in rivers and lakes c) acid rain, which is a serious problem for the environment, has polluted many lakes in Canada, Norway and the United States d) many governments will pass laws to reduce acid rain when its causes become clear",
         "events": [],
         "items": []
       },
@@ -9376,10 +9619,10 @@ window.BOOK = [
     "rawTitle": "THE KON-TIKI VOYAGE, 1947",
     "bookPage": "144–145",
     "paragraphs": [
-      "In the middle of the Pacific Ocean, thousands of miles from the nearest mainland, lie the islands of Polynesia. On some of the islands, there are ancient roads and buildings. These show that there have been ancient civilizations on the island. The most mysterious of the 5 Polynesian Islands is Easter Island, where there are giant heads made of stone. Some of them are as tall as a four-storey building. These are very old. Obviously men have been living on these islands for a long, long time. But how did the islanders first get to the islands so long ago, and how did they do it when there weren't any big ships? These are some of 10 the questions which are difficult to answer.",
+      "In the middle of the Pacific Ocean, thousands of miles from the nearest mainland, lie the islands of Polynesia. On some of the islands, there are ancient roads and buildings. These show that there have been ancient civilizations on the island. The most mysterious of the Polynesian Islands is Easter Island, where there are giant heads made of stone. Some of them are as tall as a four-storey building. These are very old. Obviously men have been living on these islands for a long, long time. But how did the islanders first get to the islands so long ago, and how did they do it when there weren't any big ships? These are some of the questions which are difficult to answer.",
       "Thor Heyerdahl, a Norwegian explorer, thought he had the answer to the mystery. He believed the people from Ancient Peru sailed more than 6000 kilometres across the Pacific Ocean on their small rafts to start a new life on the islands of Polynesia.",
-      "15 ______ Nobody believed Heyerdahl because they knew that the people of ancient Peru only had wooden rafts to sail on. How did the people sail from Peru to the islands? Heyerdahl wanted to show everybody that his theory was right. Together with four friends, he started to build a raft like those of the ancient Peruvians. When it was finished they called it 20 Kon-Tiki, the name of an ancient god. They spent a long time planning their journey and deciding what to take with them.",
-      "The natural movement of the water (a current called the Peru Current), carried them west. Although they had lots of problems during their journey with the weather and sharks, the boat was fine - it didn't 25 sink. After 102 hard days at sea, the explorers arrived on one of the Polynesian Islands. Heyerdahl proved it was possible."
+      "Nobody believed Heyerdahl because they knew that the people of ancient Peru only had wooden rafts to sail on. How did the people sail from Peru to the islands? Heyerdahl wanted to show everybody that his theory was right. Together with four friends, he started to build a raft like those of the ancient Peruvians. When it was finished they called it Kon-Tiki, the name of an ancient god. They spent a long time planning their journey and deciding what to take with them.",
+      "The natural movement of the water (a current called the Peru Current), carried them west. Although they had lots of problems during their journey with the weather and sharks, the boat was fine - it didn't sink. After 102 hard days at sea, the explorers arrived on one of the Polynesian Islands. Heyerdahl proved it was possible."
     ],
     "footnotes": [],
     "sections": [
@@ -9404,19 +9647,24 @@ window.BOOK = [
             "id": "2",
             "q": "Line 6, 'them' refers to ______ .",
             "options": [
-              "a) the Polynesian Islands c) the islands",
-              "b) the giant stones ______ d) the giant heads made of stone"
+              "a) the Polynesian Islands",
+              "c) the islands",
+              "b) the giant stones",
+              "d) the giant heads made of stone"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "3",
             "q": "Line 19, 'those' refers to ______ .",
             "options": [
-              "a) the rafts ______ c) the ancient Peruvians",
-              "b) the friends ______ d) the islands"
+              "a) the rafts",
+              "c) the ancient Peruvians",
+              "b) the friends",
+              "d) the islands"
             ],
             "type": "mcq",
             "skill": "reference",
@@ -9441,8 +9689,10 @@ window.BOOK = [
             "id": "5",
             "q": "Easter Island ______ .",
             "options": [
-              "a) is in the Pacific Ocean c) is not a Polynesian Island",
-              "b) is part of the mainland d) has got many four-storey houses"
+              "a) is in the Pacific Ocean",
+              "c) is not a Polynesian Island",
+              "b) is part of the mainland",
+              "d) has got many four-storey houses"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -9481,8 +9731,10 @@ window.BOOK = [
             "id": "8",
             "q": "Kon-Tiki was the name of ______ .",
             "options": [
-              "a) an ancient god c) a modern ship",
-              "b) an island ______ d) the ancient Peruvians"
+              "a) an ancient god",
+              "c) a modern ship",
+              "b) an island",
+              "d) the ancient Peruvians"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -9514,15 +9766,15 @@ window.BOOK = [
     "rawTitle": "U.S. CITIES: PAST AND PRESENT",
     "bookPage": "146–148",
     "paragraphs": [
-      "The problems of the American cities - pollution, crime, a lack of planning, accidents - are bad, but they were worse in the so-called 'good old days'. Pollution from cars is one example. It is bad now but there was a lot of pollution from horses and other animals in American 5 cities in the 19th century.",
+      "The problems of the American cities - pollution, crime, a lack of planning, accidents - are bad, but they were worse in the so-called 'good old days'. Pollution from cars is one example. It is bad now but there was a lot of pollution from horses and other animals in American cities in the 19th century.",
       "Most cities had their own slaughterhouses. Butchers were careless about the cows and pigs which they killed and they left the remains of the animals here and there. And the sewer system for waste water from the kitchens and bathrooms did almost not exist.",
-      "10 ______ Pollution was a very important problem for city governments in the last century, especially the problem of water supplies. They knew that they polluted water, but they didn't know how it was polluted. Trying to get pure water was a big problem.",
-      "People like to talk about the good old days but, actually, the cities of 15 the 19th century were dirtier than today. Because of the dirt, communicable diseases were a great problem. When one of these diseases was seen, the situation was dangerous for all of the people in that area. Examples of such diseases were smallpox, yellow fever, malaria, cholera and typhoid. The number of children who died was 20 high.",
+      "Pollution was a very important problem for city governments in the last century, especially the problem of water supplies. They knew that they polluted water, but they didn't know how it was polluted. Trying to get pure water was a big problem.",
+      "People like to talk about the good old days but, actually, the cities of the 19th century were dirtier than today. Because of the dirt, communicable diseases were a great problem. When one of these diseases was seen, the situation was dangerous for all of the people in that area. Examples of such diseases were smallpox, yellow fever, malaria, cholera and typhoid. The number of children who died was high.",
       "Some of the problems that disturbed people who lived in the cities during that period are still with us - poor planning, crime and accidents.",
-      "The planning of cities and their neighbourhoods was controlled by real estate developers who were only interested in earning more money. 25 Actually, their real job was to build well-planned cities and provide the population with both durable housing and a good-looking neighbourhood.",
-      "Crime was a great concern then, too. The police had to work hard to stop it. Pickpockets, who were very skilled, were able to quickly steal 30 the purses and wallets of the people and run away with them.",
+      "The planning of cities and their neighbourhoods was controlled by real estate developers who were only interested in earning more money. Actually, their real job was to build well-planned cities and provide the population with both durable housing and a good-looking neighbourhood.",
+      "Crime was a great concern then, too. The police had to work hard to stop it. Pickpockets, who were very skilled, were able to quickly steal the purses and wallets of the people and run away with them.",
       "It is true that people were not being killed by cars. However, they were killed or seriously injured (hurt) by runaway horses, which were running around out of control. It was quite a common scene.",
-      "The situations and problems of American cities have not changed so 35 much. We must look back at the past and try to learn from it so that developments can be made."
+      "The situations and problems of American cities have not changed so much. We must look back at the past and try to learn from it so that developments can be made."
     ],
     "footnotes": [],
     "sections": [
@@ -9594,8 +9846,10 @@ window.BOOK = [
             "id": "1",
             "q": "Line 6, \"slaughterhouses' are places where ______ .",
             "options": [
-              "a) animals are killed ______ c) butchers live",
-              "b) butchers feed animals d) people buy meat"
+              "a) animals are killed",
+              "c) butchers live",
+              "b) butchers feed animals",
+              "d) people buy meat"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -9704,12 +9958,12 @@ window.BOOK = [
     "bookPage": "148–150",
     "paragraphs": [
       "Water is the oldest treatment in medical history, h has been used for its healing properties since the earliest days by men and women to sooth and heal the injured and hurting parts of their bodies. Thus, their ill bodies feel better and also more relaxed..",
-      "5 ______ Today, spa resorts, which use water and mud to heal people, are very famous in Europe. Millions of visitors each year go to their favourite spa resort to drink and bathe in mineral springs so that their backs, arms and legs will stop aching or their rough skin will feel smooth again. Some of the most famous resorts are Baden Bein Wein 10 in Austria, Vichy in France, Marienbad in Czechoslovakia, Baden Baden in Germany, where guests put hot mud on their bodies, and Abano Terme in Italy, a resort which offers health-giving radioactive mud to its guests.",
-      "Some treatments provide bizarre and strange experiences. The spa 15 of Badgastein in Austria, for instance, has an old miner's tunnel, now a 'health tunnel'. You drive into the mountain in a truck and wear a helmet to protect your head. When you reach the depths of the tunnel, you take off your clothes and lie down naked while rich vapours surround you. Because of the heat, a person sweats and can lose about 20 600 calories in an hour and thus decrease in weight. Visitors who have had this experience are very pleased and say that spa treatments are very relaxing.",
+      "Today, spa resorts, which use water and mud to heal people, are very famous in Europe. Millions of visitors each year go to their favourite spa resort to drink and bathe in mineral springs so that their backs, arms and legs will stop aching or their rough skin will feel smooth again. Some of the most famous resorts are Baden Bein Wein in Austria, Vichy in France, Marienbad in Czechoslovakia, Baden Baden in Germany, where guests put hot mud on their bodies, and Abano Terme in Italy, a resort which offers health-giving radioactive mud to its guests.",
+      "Some treatments provide bizarre and strange experiences. The spa of Badgastein in Austria, for instance, has an old miner's tunnel, now a 'health tunnel'. You drive into the mountain in a truck and wear a helmet to protect your head. When you reach the depths of the tunnel, you take off your clothes and lie down naked while rich vapours surround you. Because of the heat, a person sweats and can lose about 600 calories in an hour and thus decrease in weight. Visitors who have had this experience are very pleased and say that spa treatments are very relaxing.",
       "But are spa resorts really beneficial? That is, do people really get something good and useful for their money there?",
-      "25 ______ Many governments think they do. German, French and Austrian visitors' spa expenses are paid by the national health system. Obviously, these governments believe in the healing factor of spas or they wouldn't let the health services pay so much money.",
-      "Not all experts, however, think spas are helpful. One doctor, for 30 instance, recently reported, \"It is silly to think that you can become a healthy person in a week or two at a spa when you have an unhealthylife style.\"",
-      "Some other sources also tell us that we should be careful about spas. Not long ago, a British banker told members of his staff not to go to 35 spas. He said, \"There is usually a casino nearby where you can lose a lot of money in card games and the like.\""
+      "Many governments think they do. German, French and Austrian visitors' spa expenses are paid by the national health system. Obviously, these governments believe in the healing factor of spas or they wouldn't let the health services pay so much money.",
+      "Not all experts, however, think spas are helpful. One doctor, for instance, recently reported, \"It is silly to think that you can become a healthy person in a week or two at a spa when you have an unhealthylife style.\"",
+      "Some other sources also tell us that we should be careful about spas. Not long ago, a British banker told members of his staff not to go to spas. He said, \"There is usually a casino nearby where you can lose a lot of money in card games and the like.\""
     ],
     "footnotes": [],
     "sections": [
@@ -9801,8 +10055,9 @@ window.BOOK = [
             "id": "1",
             "q": "Line 2, 'to sooth' probably means to ______ .",
             "options": [
-              "a) injure ) make feel better C",
-              "b) hurt ______ d) make feel ill"
+              "a) injure C) make feel better",
+              "b) hurt",
+              "d) make feel ill"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -9936,12 +10191,11 @@ window.BOOK = [
     "rawTitle": "ARTS OR SCIENCE?",
     "bookPage": "151–152",
     "paragraphs": [
-      "Intelligent young people want to go to university, and it is logical for a country to provide university places for them to ensure that there will be well-trained men and women to run the government and industry in the future. So in the 1960's the government set up a number of new 5 universities in Britain in order to give everyone with sufficient ability the opportunity to study. But now something has gone wrong. A lot of young people want to go to university to study arts subjects but many places for scientists are not taken up.",
-      "The new universities concentrated on science because it seemed 10 practical. They developed new courses because they didn't want to imitate traditional universities. In other words, they didn't want to be like traditional universities. Why have their calculations proved wrong? One reason is that a lot of young people can get enough qualifications to work in industry by going to a Polytechnic. They think university 15 courses are too long and too theoretical. But this does not explain why the majority of students still prefer arts subjects to science subjects.",
-      "A few months ago a magazine sent a team of interviewers to schools to find out why children didn't want to study science. Their answers provided this surprising picture of a typical scientist: He is rather dull. 20 He spends all day in a laboratory wearing a white coat. He doesn't talk about anything but science. He doesn't play games well, and he isn't attractive to girls! In contrast, the arts graduate is seen as a much more lively person. He has a good sense of humour and he is interested in sports and pop music. He has a lot of girlfriends and always has a good 25 time! Logically, the children wanted to study arts to avoid becoming dull, unattractive scientists.",
-      "Of course, the children were not describing all scientists; they were really giving us their opinion of their science teachers and comparing them with their arts teachers, such as the English teacher and the history 30 teacher. But why do science teachers seem less attractive to them than arts teachers? The answer to this question probably explains why so many science places at the new universities are empty.",
-      "Our conclusion is that society offers good scientists well-paid jobs and the opportunity to use their studies in research laboratories or in 35 industry and so they can lead rewarding and interesting lives. In general, only the less adventurous ones return to school to teach. But a bright graduate in literature or history must either teach his subject to earn a living, or work in a completely different field. So arts teachers are likely to be more interesting, attractive people than science teachers 40 and to care more about their subject, and their students try to be like",
-      "them and follow in their footsteps."
+      "Intelligent young people want to go to university, and it is logical for a country to provide university places for them to ensure that there will be well-trained men and women to run the government and industry in the future. So in the 1960's the government set up a number of new universities in Britain in order to give everyone with sufficient ability the opportunity to study. But now something has gone wrong. A lot of young people want to go to university to study arts subjects but many places for scientists are not taken up.",
+      "The new universities concentrated on science because it seemed practical. They developed new courses because they didn't want to imitate traditional universities. In other words, they didn't want to be like traditional universities. Why have their calculations proved wrong? One reason is that a lot of young people can get enough qualifications to work in industry by going to a Polytechnic. They think university courses are too long and too theoretical. But this does not explain why the majority of students still prefer arts subjects to science subjects.",
+      "A few months ago a magazine sent a team of interviewers to schools to find out why children didn't want to study science. Their answers provided this surprising picture of a typical scientist: He is rather dull. He spends all day in a laboratory wearing a white coat. He doesn't talk about anything but science. He doesn't play games well, and he isn't attractive to girls! In contrast, the arts graduate is seen as a much more lively person. He has a good sense of humour and he is interested in sports and pop music. He has a lot of girlfriends and always has a good time! Logically, the children wanted to study arts to avoid becoming dull, unattractive scientists.",
+      "Of course, the children were not describing all scientists; they were really giving us their opinion of their science teachers and comparing them with their arts teachers, such as the English teacher and the history teacher. But why do science teachers seem less attractive to them than arts teachers? The answer to this question probably explains why so many science places at the new universities are empty.",
+      "Our conclusion is that society offers good scientists well-paid jobs and the opportunity to use their studies in research laboratories or in industry and so they can lead rewarding and interesting lives. In general, only the less adventurous ones return to school to teach. But a bright graduate in literature or history must either teach his subject to earn a living, or work in a completely different field. So arts teachers are likely to be more interesting, attractive people than science teachers and to care more about their subject, and their students try to be like them and follow in their footsteps."
     ],
     "footnotes": [],
     "sections": [
@@ -9993,8 +10247,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "F",
-            "answer": 1
+            "answerText": "In order to give everyone with sufficient ability the opportunity to study. / To ensure that there will be well-trained men and women to run the government and industry in the future."
           },
           {
             "id": "2",
@@ -10054,11 +10307,9 @@ window.BOOK = [
           },
           {
             "id": "3",
-            "q": "What are the two things that a bright arts graduate can do after he graduates?",
-            "options": [
-              "a) ______ . b)"
-            ],
-            "type": "mcq",
+            "q": "What are the two things that a bright arts graduate can do after he graduates? a) ______ . b)",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           }
         ]
@@ -10072,12 +10323,12 @@ window.BOOK = [
     "rawTitle": "OUR FIRST WORDS",
     "bookPage": "153–154",
     "paragraphs": [
-      "Is language, like food, a basic human need without which a child can be starved and damaged at a critical period of life? In the thirteenth century, Frederic II made a frightening experiment to find an answer to this question. He was hoping to discover what language a child would 5 speak if he heard no language at all so he. told the mothers in the experiment to keep silent. The results of the experiment show that hearing no language at all can be very harmful for a child.",
-      "All the babies in the experiment died before the first year. Was the deprivation of language the only reason for their death? Obviously, 10 there was more than language deprivation here. What was missing was good mothering. Without good mothering, in the first year of life especially, the capacity to survive is seriously affected.",
-      "Today no such extreme language deprivation exists as that in Frederic II's experiment. However, some children are still backward in 15 speaking. Most often the reason for this is that the mother can't understand or doesn't notice the cues and signals of the baby, whose brain is programmed to absorb language rapidly. There are critical times, it seems, when children learn more easily. If the mother can't deal with these important periods properly, the ideal time for learning 20 skills passes and they might never be learned so easily agajn. A bird learns to sing and to fly rapidly at the right time, but the process is slow and hard if the critical stage has passed.",
-      "Linguists suggest that certain stages in language development are reached in a fixed sequence and at a constant age, but there are children 25 who start speaking late and who, eventually, become very intelligent. At twelve weeks, a baby smiles and produces some sounds; at twelve months, he can speak simple words and understand simple commands; at eighteen months he has a vocabulary of three to fifty words. At three he knows about 1000 words which he can put into sentences, and at 30 four his language differs from that of his parents in style rather than grammar.",
-      "Recent evidence suggests.that a baby is born with the capacity to speak. What is special about man's brain is the complex system which enables a child to connect the sight and feel of things with their sound 35 pattern. The child's brain is also able to pick out an order in language from the sounds around him, to analyse, to combine and recombine the parts of a language in new ways.",
-      "However, the child's language development depends on his communication with his mother. The mother should always understand 40 and respond to the cues and signals in the child's crying, smiling and his attempts to speak. If she fails to do that, the child will stop trying to speak. In other words, paying attention to the child's non-verbal cues is verj' important for the growth and development of language."
+      "Is language, like food, a basic human need without which a child can be starved and damaged at a critical period of life? In the thirteenth century, Frederic II made a frightening experiment to find an answer to this question. He was hoping to discover what language a child would speak if he heard no language at all so he. told the mothers in the experiment to keep silent. The results of the experiment show that hearing no language at all can be very harmful for a child.",
+      "All the babies in the experiment died before the first year. Was the deprivation of language the only reason for their death? Obviously, there was more than language deprivation here. What was missing was good mothering. Without good mothering, in the first year of life especially, the capacity to survive is seriously affected.",
+      "Today no such extreme language deprivation exists as that in Frederic II's experiment. However, some children are still backward in speaking. Most often the reason for this is that the mother can't understand or doesn't notice the cues and signals of the baby, whose brain is programmed to absorb language rapidly. There are critical times, it seems, when children learn more easily. If the mother can't deal with these important periods properly, the ideal time for learning skills passes and they might never be learned so easily agajn. A bird learns to sing and to fly rapidly at the right time, but the process is slow and hard if the critical stage has passed.",
+      "Linguists suggest that certain stages in language development are reached in a fixed sequence and at a constant age, but there are children who start speaking late and who, eventually, become very intelligent. At twelve weeks, a baby smiles and produces some sounds; at twelve months, he can speak simple words and understand simple commands; at eighteen months he has a vocabulary of three to fifty words. At three he knows about 1000 words which he can put into sentences, and at four his language differs from that of his parents in style rather than grammar.",
+      "Recent evidence suggests.that a baby is born with the capacity to speak. What is special about man's brain is the complex system which enables a child to connect the sight and feel of things with their sound pattern. The child's brain is also able to pick out an order in language from the sounds around him, to analyse, to combine and recombine the parts of a language in new ways.",
+      "However, the child's language development depends on his communication with his mother. The mother should always understand and respond to the cues and signals in the child's crying, smiling and his attempts to speak. If she fails to do that, the child will stop trying to speak. In other words, paying attention to the child's non-verbal cues is verj' important for the growth and development of language."
     ],
     "footnotes": [],
     "sections": [
@@ -10115,22 +10366,29 @@ window.BOOK = [
             "id": "1",
             "q": "Line 9, 'deprivation' means ______ .",
             "options": [
-              "a) inability c) damage",
-              "b) lack ______ d) understanding"
+              "a) inability",
+              "c) damage",
+              "b) lack",
+              "d) understanding"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 2
           },
           {
             "id": "2",
             "q": "Line 14, 'backward' means ______ .",
             "options": [
-              "a) inaccurate c) quick",
-              "b) shy ______ d) slow"
+              "a) inaccurate",
+              "c) quick",
+              "b) shy",
+              "d) slow"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "3",
@@ -10221,33 +10479,13 @@ window.BOOK = [
     "chapter": "Texts 91–120"
   },
   {
-    "num": 105,
-    "title": "Your Diet",
-    "rawTitle": "YOUR DIET",
-    "bookPage": "155",
-    "paragraphs": [
-      "One of the side-effects of mothers leaving the kitchen in favour of more interesting, sociable and better paid work is, sadly, that their children are not being fed properly (i.e. their diets are not satisfactory). In 1985 a survey was carried out on over four thousand children throughout England and Wales to try and find out how well they were fed. The results were alarming:",
-      "Satisfactorily Fed Unsatisfactorily Fed",
-      "WALES ______ J",
-      "ENGLAND",
-      "%0 ______ 100",
-      "Once, schools tried to make up for these deficiencies by providing free milk and cheap meals. Now the price of meals is increasing continuously. Moreover, free milk is no longer provided since the government believes that the nation's children are properly fed, and that children's dietary standards are not the business of the government anyway. According to the results of the survey, however, it has become obvious that school plays a very important part in a child's diet. Before the Second World War, the mother supplied the family's nourishment (i.e. the food that is needed to grow and remain healthy). Now the responsibility is divided between home and school.",
-      "A third of the working force in England are women, two-thirds of them married, half with school-age children. Many have long distances to travel to work and are not prepared to spend hours working in their home in the evening or at the weekend. These facts mean that the approach to food and its preparation has changed a lot since the war.",
-      "During the war many women were required to work in industry and weren't able to spend much time cooking for their children. Children's diets were therefore supplemented outside the home by various welfare agencies, including the schools. In other words, additional food was provided to improve children's diets.",
-      "The situation really has not changed very much. More and more women are going out to work, and are either just not at home when their children need to be fed, or are short of time to prepare proper"
-    ],
-    "footnotes": [],
-    "sections": [],
-    "chapter": "Texts 91–120"
-  },
-  {
     "num": 108,
     "title": "Money",
     "rawTitle": "MONEY",
     "bookPage": "162–163",
     "paragraphs": [
       "(From a university catalog for overseas students.)",
-      "Organising your financial affairs is not easy, particularly if you have to make a grant last you for the whole term. You are well advised to put your money in a current account in one of the banks. This is the money in the bank which you can take out at any time. The major banks 5 (Midland, National Westminster, Barclay's, Lloyd's and Williams and Glynn's) have 12,000 branches throughout the country, and there is sure to be one. near your college. It is far better to have your money near college rather than near home because you are more likely to be in college during banking hours, which are usually 9:30 to 15:30 with an 10 extension on Thursdays, and closed completely on Saturdays and Sundays. The manager will explain exactly what services they can offer - that's his job. You should have a cheque book, and ask about credit cards. Read the leaflets for students available in all the major banks. The Midland Bank produces a useful free booklet for students, called 15 Student Start. It contains information and advice on many aspects of student life. Details can be obtained from any branch of the Midland. If you need money urgently when the banks are closed, you could go out to Heathrow Airport, where a bank is always open. (They also take travellers'cheques.)"
+      "Organising your financial affairs is not easy, particularly if you have to make a grant last you for the whole term. You are well advised to put your money in a current account in one of the banks. This is the money in the bank which you can take out at any time. The major banks (Midland, National Westminster, Barclay's, Lloyd's and Williams and Glynn's) have 12,000 branches throughout the country, and there is sure to be one. near your college. It is far better to have your money near college rather than near home because you are more likely to be in college during banking hours, which are usually 9:30 to 15:30 with an extension on Thursdays, and closed completely on Saturdays and Sundays. The manager will explain exactly what services they can offer - that's his job. You should have a cheque book, and ask about credit cards. Read the leaflets for students available in all the major banks. The Midland Bank produces a useful free booklet for students, called Student Start. It contains information and advice on many aspects of student life. Details can be obtained from any branch of the Midland. If you need money urgently when the banks are closed, you could go out to Heathrow Airport, where a bank is always open. (They also take travellers'cheques.)"
     ],
     "footnotes": [],
     "sections": [
@@ -10283,7 +10521,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Lines 9-10 'banking hours, which are usually 9:30 to 15:30 with an extension on Thursdays' probably means banks ______ '.",
+            "q": "Lines 9-10 'banking hours, which are usually 9:30 to 15:30 with an extension on Thursdays' probably means banks ______ ' ______ .",
             "options": [
               "a) offer services six days a week",
               "b) stay open longer on Thursday",
@@ -10327,7 +10565,7 @@ window.BOOK = [
       },
       {
         "label": "C",
-        "instruction": "How can a student get information about the services in all the major banks? a) ______ : b)",
+        "instruction": "How can a student get information about the services in all the major banks? a) : b)",
         "events": [],
         "items": []
       },
@@ -10342,15 +10580,17 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "Y 2. N",
-            "answer": "Y 2. N"
+            "answerText": "Y",
+            "answer": "Y"
           },
           {
             "id": "2",
             "q": "The Midland has the most customers because of the free booklet they provide.",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "N",
+            "answer": "N"
           }
         ]
       }
@@ -10363,9 +10603,9 @@ window.BOOK = [
     "rawTitle": "MONEY THEN AND NOW",
     "bookPage": "164–165",
     "paragraphs": [
-      "When you buy something these days, you have so many ways of paying for it. Just think of them! However, you may be surprised to learn that there have always been lots of methods of payment. In very early times, people used to exchange one thing for another - an ox or a 5 cow for rice or grain, for example. This system of exchange was called 'barter', but there were lots of problems. Well, how many heavy bags of rice would you give for a cow... or a TV, or a car? And how would you carry the bags of rice?",
-      "The ancient Greeks solved these problems. In the 7th century B.C. 10 they introduced coins made of fixed amounts of gold and silver. Business became much easier, because people could now exchange money for the things they required.",
-      "Coins last a long time, but they are heavy, and so eventually, governments solved the problem by introducing banknotes. So cash 15 became easier and lighter to carry.",
+      "When you buy something these days, you have so many ways of paying for it. Just think of them! However, you may be surprised to learn that there have always been lots of methods of payment. In very early times, people used to exchange one thing for another - an ox or a cow for rice or grain, for example. This system of exchange was called 'barter', but there were lots of problems. Well, how many heavy bags of rice would you give for a cow... or a TV, or a car? And how would you carry the bags of rice?",
+      "The ancient Greeks solved these problems. In the 7th century B.C. they introduced coins made of fixed amounts of gold and silver. Business became much easier, because people could now exchange money for the things they required.",
+      "Coins last a long time, but they are heavy, and so eventually, governments solved the problem by introducing banknotes. So cash became easier and lighter to carry.",
       "Nowadays, of course, more and more people are paying for things with cheque's and credit cards instead of in cash. What is the reason for this?"
     ],
     "footnotes": [],
@@ -10465,8 +10705,8 @@ window.BOOK = [
     "rawTitle": "THE CASHLESS SOCIETY",
     "bookPage": "165–167",
     "paragraphs": [
-      "The time when the cashless society becomes reality is drawing nearer and nearer. Many methods are already being used in the trade world. EPOS (Electronic Point Of Sale), for example, is only a first step of progress in electronic shopping. The customers will sit at home 5 surveying the merchandise on their television screens and ordering their requirements - and they will have their funds automatically and invisibly transferred from their bank account to that of the store.",
-      "Already, shopping over the phone, by quoting credit card numbers, has much the same effect. This plastic money, too, is advancing into an 10 era of automatic debit and credit - soon those tedious waits while sales staff get your credentials checked over the phone will be a nuisance of the past. Modem equipment 'wipes' the card in a flash, checking that all is in order. What the new technology can't yet do, though, is to check that the person presenting the card is, in fact, you!"
+      "The time when the cashless society becomes reality is drawing nearer and nearer. Many methods are already being used in the trade world. EPOS (Electronic Point Of Sale), for example, is only a first step of progress in electronic shopping. The customers will sit at home surveying the merchandise on their television screens and ordering their requirements - and they will have their funds automatically and invisibly transferred from their bank account to that of the store.",
+      "Already, shopping over the phone, by quoting credit card numbers, has much the same effect. This plastic money, too, is advancing into an era of automatic debit and credit - soon those tedious waits while sales staff get your credentials checked over the phone will be a nuisance of the past. Modem equipment 'wipes' the card in a flash, checking that all is in order. What the new technology can't yet do, though, is to check that the person presenting the card is, in fact, you!"
     ],
     "footnotes": [],
     "sections": [
@@ -10484,7 +10724,8 @@ window.BOOK = [
               "c) electronic devices will be invented"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "i t . DAMS"
           },
           {
             "id": "2",
@@ -10580,7 +10821,7 @@ window.BOOK = [
             "options": [
               "a) Checking if the ordered goods are kept in the store.",
               "b) Transferring money automatically between accounts.",
-              "c) Checking if the real owner of the card has ordered the goods. I ll"
+              "c) Checking if the real owner of the card has ordered the goods. Ill"
             ],
             "type": "mcq",
             "skill": "detail"
@@ -10596,11 +10837,12 @@ window.BOOK = [
     "rawTitle": "DAMS",
     "bookPage": "167–168",
     "paragraphs": [
-      "The basic idea of a dam is simple: block the passage of a river down a valley, and its waters will rise to form a man-made lake. Then the water can be piped or channelled to dry areas where it is needed for irrigation, wjuch is supplying crops with water. Besides this, flooding 5 can be controlled and the water-power can be used to turn turbines which generate electricity - the cheapest way of producing it.",
-      "Many great dams have been built throughout the world. When they were built, especially in developing countries, their planners predicted a tremendous improvement in the living conditions of the people who 10 would receive the water and electric power. Many of these hopes have been realized and there has been a great improvement in the living conditions, but experience shows that dams can create new problems while solving others.",
-      "A survey was recently carried out into the effects of dams that have 15 been built in the past 25 years. It was found that in some cases the dams provided less irrigation and less hydro-electric power than the planners had anticipated. And in certain instances, the presence of the dams was actually causing damage to the environment.",
-      "Damming a river does a great deal more than create a huge reservoir 20 of water. Because the water trapped in the lake is no longer flowing rapidly, much of the silt - sand, soil or mud carried along by a river - is deposited on the bottom of the lake. When this happens, the land below the dam may actually lose its fertility because it is silt that makes the land fertile, or productive. An outstanding example of the unforeseen 25 ill-effects can be observed in the Nile Valley. The lands north of the Aswan High Dam are no longer getting the vast quantities of silt which the annual flood used to deposit on them. Instead, the large quantities of silt are accumulating on the bottom of the man-made Lake Nasser behind the dam.",
-      "30 ______ On the other hand, while losing rich silt and minerals, the dam water may pick up some chemicals which may have extremely harmful effects. For example, the waters of the Volta Dam in Ghana have ^'?/ caused the destruction of some of the country's richest cocoa",
+      "The basic idea of a dam is simple: block the passage of a river down a valley, and its waters will rise to form a man-made lake. Then the water can be piped or channelled to dry areas where it is needed for irrigation, wjuch is supplying crops with water. Besides this, flooding can be controlled and the water-power can be used to turn turbines which generate electricity - the cheapest way of producing it.",
+      "Many great dams have been built throughout the world. When they were built, especially in developing countries, their planners predicted a tremendous improvement in the living conditions of the people who would receive the water and electric power. Many of these hopes have been realized and there has been a great improvement in the living conditions, but experience shows that dams can create new problems while solving others.",
+      "A survey was recently carried out into the effects of dams that have been built in the past 25 years. It was found that in some cases the dams provided less irrigation and less hydro-electric power than the planners had anticipated. And in certain instances, the presence of the dams was actually causing damage to the environment.",
+      "Damming a river does a great deal more than create a huge reservoir of water. Because the water trapped in the lake is no longer flowing rapidly, much of the silt - sand, soil or mud carried along by a river - is deposited on the bottom of the lake. When this happens, the land below the dam may actually lose its fertility because it is silt that makes the land fertile, or productive. An outstanding example of the unforeseen ill-effects can be observed in the Nile Valley. The lands north of the Aswan High Dam are no longer getting the vast quantities of silt which the annual flood used to deposit on them. Instead, the large quantities of silt are accumulating on the bottom of the man-made Lake Nasser behind the dam.",
+      "On the other hand, while losing rich silt and minerals, the dam water may pick up some chemicals which may have extremely harmful effects. For example, the waters of the Volta Dam in Ghana have ^'",
+      "?/ caused the destruction of some of the country's richest cocoa",
       "..cations."
     ],
     "footnotes": [],
@@ -10691,12 +10933,9 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Give the three reasons for building dams.",
-            "options": [
-              "a) ______ :. : b)",
-              "c) ______ :"
-            ],
-            "type": "mcq",
+            "q": "Give the three reasons for building dams. a) ______ : ______ : ______ . b) c) ______ :",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
@@ -10747,13 +10986,27 @@ window.BOOK = [
         "items": [
           {
             "id": "2",
-            "q": "Ghanaian women do not marry young.. 3. A typical Ghanaian woman has seven children.",
+            "q": "Ghanaian women do not marry young..",
             "options": [
               "T (True)",
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
+          },
+          {
+            "id": "3",
+            "q": "A typical Ghanaian woman has seven children.",
+            "options": [
+              "T (True)",
+              "F (False)"
+            ],
+            "type": "tf",
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "4",
@@ -10767,13 +11020,25 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "In the past fewer Ghanaian children went to school.. 6. A day care centre can help reduce family size.",
+            "q": "In the past fewer Ghanaian children went to school..",
             "options": [
               "T (True)",
               "F (False)"
             ],
             "type": "tf",
             "skill": "tf"
+          },
+          {
+            "id": "6",
+            "q": "A day care centre can help reduce family size.",
+            "options": [
+              "T (True)",
+              "F (False)"
+            ],
+            "type": "tf",
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           }
         ]
       },
@@ -10811,7 +11076,7 @@ window.BOOK = [
     "paragraphs": [
       "Americans this year will swallow, or take, 15,000 tons of aspirin, one of the safest and most effective drugs invented by man. Aspirin is the most popular medicine in the world today. It is an effective pain reliever and it is cheap. Moreover, its bad effects are relatively mild. I 5 i.e., they are not strong. For millions of people suffering from arthritis, a disorder in the joints of the body, it is the only thing that works. Aspirin, in short, is truly the 20th-century wonder drug.",
       "Although aspirin was first sold by a German company in 1899, it has been around much longer than that. Hippocrates, in ancient Greece, 10 understood the medical value of the leaves and tree bark which today are known to contain salicylates, the chemical in aspirin. During the 2 19th century, scientists in Europe did a lot of experiments with this chemical, and these led to the introduction of aspirin. By 1915, aspirin tablets were available in the United States.",
-      "15 A small quantity of aspirin (two five-grain tablets) relieves pain. Iî also reduces fever. Specifically, aspirin seems to slow down the formation of the acids involved in pain and the complex chemical reactions that cause an increase in the body temperature, which we call 3 fever. The chemistry of these acids is not fully understood, but the 20 slowing effect of aspirin is well-known.",
+      "A small quantity of aspirin (two five-grain tablets) relieves pain. Iî also reduces fever. Specifically, aspirin seems to slow down the formation of the acids involved in pain and the complex chemical reactions that cause an increase in the body temperature, which we call 3 fever. The chemistry of these acids is not fully understood, but the 20 slowing effect of aspirin is well-known.",
       "Aspirin is very irritating to the stomach lining, and many aspirin takers complain about an upset stomach. There is a right way and a wrong way to take aspirin. The best way is to chew the tablets before swallowing them with water, but few people can stand the bitter taste. * 25 Some people crush the tablets in milk or orange juice. That is, they press and break the tablets. They claim that the medicine does not upset their stomach when they take it this way."
     ],
     "footnotes": [],
@@ -10955,13 +11220,9 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Why is aspirin the most popular medicine in the world?",
-            "options": [
-              "a) ______ :",
-              "b) ______ :",
-              "c) ______ ; :"
-            ],
-            "type": "mcq",
+            "q": "Why is aspirin the most popular medicine in the world? a) ______ : b) ______ : c) ______ : ______ ;",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
@@ -10984,7 +11245,7 @@ window.BOOK = [
     "rawTitle": "SOLAR ENERGY",
     "bookPage": "172–173",
     "paragraphs": [
-      "Most of the energy we consume comes directly or indirectly from the sun. In 1972, man consumed 90 trillion horsepower hours of energy. During the same year, the sun emitted 1.5 million trillion horsepower hours of sunlight on the planet. Only a small fraction of this natural 5 force (40 billion kilowatts) is converted by green plants into all the food and wood that grows on the earth. Over hundreds of thousands of years this vegetation is eventually converted into fossil fuels like coal and oil. Because of the length of time which is required to produce fossil fuels, it would be more feasible to employ solar radiations directly to help 10 meet our energy needs. Presently solar energy can be used to stretch our limited supplies of fossil fuels. Experiments have already shown that we can heat a house, heat water, air condition buildings, cook food, and produce electricity with solar energy. Scientists have even converted an automobile to run on batteries which are charged by solar 15 cells. In the future, solar energy may be one of our main sources of energy."
+      "Most of the energy we consume comes directly or indirectly from the sun. In 1972, man consumed 90 trillion horsepower hours of energy. During the same year, the sun emitted 1.5 million trillion horsepower hours of sunlight on the planet. Only a small fraction of this natural force (40 billion kilowatts) is converted by green plants into all the food and wood that grows on the earth. Over hundreds of thousands of years this vegetation is eventually converted into fossil fuels like coal and oil. Because of the length of time which is required to produce fossil fuels, it would be more feasible to employ solar radiations directly to help meet our energy needs. Presently solar energy can be used to stretch our limited supplies of fossil fuels. Experiments have already shown that we can heat a house, heat water, air condition buildings, cook food, and produce electricity with solar energy. Scientists have even converted an automobile to run on batteries which are charged by solar cells. In the future, solar energy may be one of our main sources of energy."
     ],
     "footnotes": [],
     "sections": [
@@ -11003,7 +11264,8 @@ window.BOOK = [
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c 2 1972 3. send out 4b S. d"
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "2",
@@ -11017,7 +11279,9 @@ window.BOOK = [
             "q": "Line 3, 'emitted' means ______ .",
             "options": [],
             "type": "open",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "send out",
+            "answer": "send out"
           },
           {
             "id": "4",
@@ -11029,7 +11293,9 @@ window.BOOK = [
               "d) None of the above is correct."
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "5",
@@ -11054,12 +11320,12 @@ window.BOOK = [
     "rawTitle": "DESALINATION METHODS",
     "bookPage": "173–174",
     "paragraphs": [
-      "Without water there could be no life on Earth. Water is more important than food to us. Over three-quarters of our bodies is water and without it we cannot grow crops, run factories or keep clean. Nearly three-quarters of the earth's surface is water. This, however, is 5 the undrinkable water in the oceans and seas. We cannot use this water because of the amount of minerals it contains.",
-      "The world is living through a population explosion. In other words, there is a rapid growth in the number of people living on Earth. Therefore, we have a problem: How can we get more water for man's 10 use?",
+      "Without water there could be no life on Earth. Water is more important than food to us. Over three-quarters of our bodies is water and without it we cannot grow crops, run factories or keep clean. Nearly three-quarters of the earth's surface is water. This, however, is the undrinkable water in the oceans and seas. We cannot use this water because of the amount of minerals it contains.",
+      "The world is living through a population explosion. In other words, there is a rapid growth in the number of people living on Earth. Therefore, we have a problem: How can we get more water for man's use?",
       "One way of doing this is to make sea water drinkable. Many scientists today are trying to find methods to change sea water into fresh water.",
-      "There are three ways to take the salt from sea water. Scientists prefer 15 electrodialysis to desalt water with a small quantity of salt. In this process, an electric charge passes through the salty water and separates the salt from the water.",
-      "Another method of desalting is freezing. Ice is pure, or fresh, water. When sea water freezes, the salt separates from the water and then you 20 can wash it off. Finally, you have to melt the ice to use it as fresh water.",
-      "A very common way to convert sea water into fresh water is distillation. In common distillation, the sun provides the necessary heat. A piece of plastic covers a few centimetres of salt water in a basin, or 25 open container. The water evaporates with the heat of the sun and the vapour rises until h hits the top. Then it condenses into fresh water. That is, it changes from the vapour state into the liquid state. Distilling water by this method is very slow. For this reason, industry is now using an expensive variation of the distillation process. In this process, 30 boiling and condensation are combined.",
+      "There are three ways to take the salt from sea water. Scientists prefer electrodialysis to desalt water with a small quantity of salt. In this process, an electric charge passes through the salty water and separates the salt from the water.",
+      "Another method of desalting is freezing. Ice is pure, or fresh, water. When sea water freezes, the salt separates from the water and then you can wash it off. Finally, you have to melt the ice to use it as fresh water.",
+      "A very common way to convert sea water into fresh water is distillation. In common distillation, the sun provides the necessary heat. A piece of plastic covers a few centimetres of salt water in a basin, or open container. The water evaporates with the heat of the sun and the vapour rises until h hits the top. Then it condenses into fresh water. That is, it changes from the vapour state into the liquid state. Distilling water by this method is very slow. For this reason, industry is now using an expensive variation of the distillation process. In this process, boiling and condensation are combined.",
       "There is a disadvantage of all desalting methods: their high cost. The cost is high because all use a lot of expensive energy coming from sources such as coal, oil and gas."
     ],
     "footnotes": [],
@@ -11247,9 +11513,9 @@ window.BOOK = [
     "rawTitle": "RENEWABLE AND NON-RENEWABLE RESOURCES",
     "bookPage": "175–176",
     "paragraphs": [
-      "Ecology is the study of man and his environment. The natural environment contains all natural resources that are necessary for life: the air, the oceans, the sun and the land. Because these resources are vital for life, ecologists study their importance and how to use them 5 carefully.",
-      "Ecologists often divide resources into two groups: renewable and non-renewable. When we use a resource, it takes some time to replace it. If we can replace the resource quickly, it is called renewable. It is non-renewable if we cannot replace it quickly and easily. For example, 10 grass for animals is a renewable resource. When animals eat the grass, usually more grass will grow. Coal, however, is non-renewable because it takes millions of years to make coal. All fossil fuels are non-renewable resources. The decomposition, or decay, of organic materials forms fossil fuels and they include coal, oil and gas. We 15 started using these fossil fuels in large quantities less than 200 years ago and we haven't stopped since. Some scientists now predict that we will exhaust our supplies of fossil fuels in 50 years. In other words, in 50 years there won't be any fossil fuels left.",
-      "Many resources are non-renewable. As a result, we must conserve 20 them. That is, we must use them carefully. There are several ways to do this. First, we must find and use new resources. Second, we should find new uses for old resources. Third, we shouldn't waste any resources. Last, we must try to recycle the already available resources. In this way, we can use the same material over and over again."
+      "Ecology is the study of man and his environment. The natural environment contains all natural resources that are necessary for life: the air, the oceans, the sun and the land. Because these resources are vital for life, ecologists study their importance and how to use them carefully.",
+      "Ecologists often divide resources into two groups: renewable and non-renewable. When we use a resource, it takes some time to replace it. If we can replace the resource quickly, it is called renewable. It is non-renewable if we cannot replace it quickly and easily. For example, grass for animals is a renewable resource. When animals eat the grass, usually more grass will grow. Coal, however, is non-renewable because it takes millions of years to make coal. All fossil fuels are non-renewable resources. The decomposition, or decay, of organic materials forms fossil fuels and they include coal, oil and gas. We started using these fossil fuels in large quantities less than 200 years ago and we haven't stopped since. Some scientists now predict that we will exhaust our supplies of fossil fuels in 50 years. In other words, in 50 years there won't be any fossil fuels left.",
+      "Many resources are non-renewable. As a result, we must conserve them. That is, we must use them carefully. There are several ways to do this. First, we must find and use new resources. Second, we should find new uses for old resources. Third, we shouldn't waste any resources. Last, we must try to recycle the already available resources. In this way, we can use the same material over and over again."
     ],
     "footnotes": [],
     "sections": [
@@ -11289,7 +11555,7 @@ window.BOOK = [
       },
       {
         "label": "B",
-        "instruction": "Complete the chart. Resources e.g. ______ e.g.",
+        "instruction": "Complete the chart. Resources e.g. e.g.",
         "events": [],
         "items": []
       },
@@ -11426,7 +11692,8 @@ window.BOOK = [
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c 2. d lb"
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -11438,7 +11705,9 @@ window.BOOK = [
               "d) Television and video are replacing books so nobody reads any more."
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "3",
@@ -11463,8 +11732,8 @@ window.BOOK = [
     "rawTitle": "WHAT A GOOD IDEA!",
     "bookPage": "178–179",
     "paragraphs": [
-      "Some of the most useful inventions in modern times have resulted from moments of inspiration and have been developed by amateur scientists (or even non-scientists) using simple materials and low technology*. These 'accidental* inventions are all around us and are 5 often so well-known that we don't think of them as inventions at all. For example, have you ever thought about cat's-eyes - the little pieces of rubber and glass set in the middle of roads? They shine in car headlights and help drivers to keep in the right lane, especially in heavy rain or fog. As every motorist knows, they are a great help after dark, 10 even on a clear night. Driving on minor roads that have no cat's-eyes is far more tiring than driving on main roads or motorways where you can follow the cat's-eyes without even thinking.",
-      "This simple but imaginative invention was thought up by an Englishman named Percy Shaw in 1934. His inspiration came from 15 seeing some reflectors on a poster by the side of the road when he was driving home one night. Looking at the eyes of a cat in the dark helped i him to develop the idea. The cat's-eye consists of a glass 'eye' to reflect light back in the direction from which it is coming. Built into an aluminium pad to act as a mirror, this glass 'eye' is fixed in a flexible 20 rubber pad which protects both the glass and car tyres as they pass over it. The cleverest part of all, perhaps, is that each time a car tyre passes over the cat's-eye, the glass is pushed down into the rubber, which is designed in such a way that it removes the dirt off the glass. Thus, cat's-eyes are always kept clean."
+      "Some of the most useful inventions in modern times have resulted from moments of inspiration and have been developed by amateur scientists (or even non-scientists) using simple materials and low technology*. These 'accidental* inventions are all around us and are often so well-known that we don't think of them as inventions at all. For example, have you ever thought about cat's-eyes - the little pieces of rubber and glass set in the middle of roads? They shine in car headlights and help drivers to keep in the right lane, especially in heavy rain or fog. As every motorist knows, they are a great help after dark, 10 even on a clear night. Driving on minor roads that have no cat's-eyes is far more tiring than driving on main roads or motorways where you can follow the cat's-eyes without even thinking.",
+      "This simple but imaginative invention was thought up by an Englishman named Percy Shaw in 1934. His inspiration came from seeing some reflectors on a poster by the side of the road when he was driving home one night. Looking at the eyes of a cat in the dark helped i him to develop the idea. The cat's-eye consists of a glass 'eye' to reflect light back in the direction from which it is coming. Built into an aluminium pad to act as a mirror, this glass 'eye' is fixed in a flexible rubber pad which protects both the glass and car tyres as they pass over it. The cleverest part of all, perhaps, is that each time a car tyre passes over the cat's-eye, the glass is pushed down into the rubber, which is designed in such a way that it removes the dirt off the glass. Thus, cat's-eyes are always kept clean."
     ],
     "footnotes": [],
     "sections": [
@@ -11484,8 +11753,8 @@ window.BOOK = [
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "d",
-            "answer": 3
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "2",
@@ -11505,23 +11774,29 @@ window.BOOK = [
             "id": "3",
             "q": "The function of the glass 'eye' is to ______ .",
             "options": [
-              "a) reflect light in the mirror c) protect the car tyres",
-              "b) push the rubber down d) reflect light back"
+              "a) reflect light in the mirror",
+              "c) protect the car tyres",
+              "b) push the rubber down",
+              "d) reflect light back"
             ],
             "type": "mcq",
             "skill": "detail",
             "answerText": "b",
-            "answer": 1
+            "answer": 2
           },
           {
             "id": "4",
             "q": "Line 23, 'it' refers to ______ .",
             "options": [
-              "a) the car tyre b) the rubber c) the cafs-eye d) the glass"
+              "a) the car tyre",
+              "b) the rubber",
+              "c) the cafs-eye",
+              "d) the glass"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           }
         ]
       }
@@ -11535,12 +11810,12 @@ window.BOOK = [
     "bookPage": "179–181",
     "paragraphs": [
       "Rubbish is what you and I throw away- anything from unwanted old cars to cigarette packets. Worldwide, the amount of rubbish is growing rapidly. The time has come to think about rubbish - very seriously.",
-      "As a subject, rubbish is not particularly romantic or attractive. We 5 only think about it when there are shortages, such as those during a war. In Britain in the Second World War, for example, old metal and paper were recycled, that is re-used, because it was difficult to get new supplies. Afterwards, people went back to throwing things away.",
-      "The rubbish you and I are likely to throw away is things like beer 10 cans or bottles, or packaging around things we buy. The packaging is often there to sell the product and nothing more. You throw it away, and it ends up in the dustbin, along with your old bottles, plastic and cans. What still often happens then is that everything is taken away to a rubbish dump and buried, but not always.",
-      "15 ______ In the early seventies, attitudes towards rubbish began to change. In Britain in 1971, there was an outcry when Schweppes, the soft drink manufacturers, introduced disposable, or throwaway bottles. Previously, you took bottles back to the shop and were paid for them. The conservation group, Friends of the Earth, organised a protest: they 20 simply left thousands of the new bottles outside Schweppes' offices. In fact, Schweppes did not change their minds, but the protest did begin to make people think seriously about rubbish.",
-      "If you look at what a typical British dustbin contains, you will see that most of it need not be rubbish at all. Most of the textiles, glass, 25 metal, paper and cardboard can be recycled and you can burn plastic, paper and cardboard as fuel for heating, which saves energy. You can use the vegetable waste to make compost to improve gardens. The problem is to get authorities and governments to make it easy to re-use what we throw away. This is because individiuals cannot recycle paper 30 or metal for themselves. It is a big operation.",
-      "In more and more countries, it is now quite normal to take all your old bottles to a bottle bank, where they are collected and re-used. More and more paper is being recycled. In Switzerland, for example, the amount of paper being recycled is over 70%. This figure varies around 35 the world, but it is increasing.",
-      "Another welcome trend is that containers and packaging are now being designed so that they are easy to recycle. Now designers don't use plastic-covered paper wrapping or drink cans made of two different metals. Both of these are difficult to recycle. Plain paper and single 40 metals are not."
+      "As a subject, rubbish is not particularly romantic or attractive. We only think about it when there are shortages, such as those during a war. In Britain in the Second World War, for example, old metal and paper were recycled, that is re-used, because it was difficult to get new supplies. Afterwards, people went back to throwing things away.",
+      "The rubbish you and I are likely to throw away is things like beer cans or bottles, or packaging around things we buy. The packaging is often there to sell the product and nothing more. You throw it away, and it ends up in the dustbin, along with your old bottles, plastic and cans. What still often happens then is that everything is taken away to a rubbish dump and buried, but not always.",
+      "In the early seventies, attitudes towards rubbish began to change. In Britain in 1971, there was an outcry when Schweppes, the soft drink manufacturers, introduced disposable, or throwaway bottles. Previously, you took bottles back to the shop and were paid for them. The conservation group, Friends of the Earth, organised a protest: they simply left thousands of the new bottles outside Schweppes' offices. In fact, Schweppes did not change their minds, but the protest did begin to make people think seriously about rubbish.",
+      "If you look at what a typical British dustbin contains, you will see that most of it need not be rubbish at all. Most of the textiles, glass, metal, paper and cardboard can be recycled and you can burn plastic, paper and cardboard as fuel for heating, which saves energy. You can use the vegetable waste to make compost to improve gardens. The problem is to get authorities and governments to make it easy to re-use what we throw away. This is because individiuals cannot recycle paper or metal for themselves. It is a big operation.",
+      "In more and more countries, it is now quite normal to take all your old bottles to a bottle bank, where they are collected and re-used. More and more paper is being recycled. In Switzerland, for example, the amount of paper being recycled is over 70%. This figure varies around the world, but it is increasing.",
+      "Another welcome trend is that containers and packaging are now being designed so that they are easy to recycle. Now designers don't use plastic-covered paper wrapping or drink cans made of two different metals. Both of these are difficult to recycle. Plain paper and single metals are not."
     ],
     "footnotes": [],
     "sections": [
@@ -11657,11 +11932,11 @@ window.BOOK = [
     "bookPage": "182–184",
     "paragraphs": [
       "Work at Home - And we're not talking about housework!",
-      "The electronic cottage. Does it sound strange? Not to futurists. They say that in the future people will Avork at home, connected to their office by inexpensive computers. In fact, some experts say that, by the year 2000, as many as 10 million \\Americans will be working from the 5 home. No more rush-hour traffic problems. No more expensive office buildings. Office workers could work more productively and effectively in their homes, where they wouldn't be constantly interrupted by the phone and other colleagues.",
-      "But is the home really the ideal place to work? In experimental 10 projects across the US, several hundred secretaries and professional workers have agreed to try working at home on computers that are connected to their firm's office computers. This kind of work is called 'telecommuting', and employees work at 'flexiplaces' instead of in office buildings.",
-      "15 Although the advantages of computer work at home have always been obvious, the disadvantages haven't been discussed too much. Employers are afraid of losing control over their employees. They don't trust the workers at home and think that if no one is watching the employee, he or she won't work as hard. On the other hand, employees 20 feel out of touch with the office and fear they might be forgotten when it comes to pay raises and promotions (i.e., getting a better job with the same company). Companies are also discovering that working at home is expensive for them because of the high cost of computers.",
-      "Unions are against computer work at home. They fear that the home 25 computer workshop will bring back the poor working conditions of the late 19th century. They say it will be easier for employers to pay workers less and not give any health insurance or pension schemes. They are afraid that children will be working at an earlier age and they say employees may even be forced to buy office equipment usually paid 30 for by the firm. At the moment the unions are against all home computer work except for the handicapped, who cannot live a normal life due to their physical or mental disability.",
-      "Companies who have experimented with work at home have had some successes but also some failures. Fun Toy Co. says that the 35 workers at home worked 48% more effectively than the workers in the office. But not all the home workers liked it. Three out of eight managers in the programme dropped out. One manager, Sally Evans, wanted to get back to the office after putting on 20 pounds in two months because she was always running to the refrigerator for snacks. 40 Another manager with marriage problems found that being in the house all day made his marriage even worse, and his wife finally moved out. The third manager to leave the programme missed the social contact with friends at the office and found it hard to discipline himself at home."
+      "The electronic cottage. Does it sound strange? Not to futurists. They say that in the future people will Avork at home, connected to their office by inexpensive computers. In fact, some experts say that, by the year 2000, as many as 10 million \\Americans will be working from the home. No more rush-hour traffic problems. No more expensive office buildings. Office workers could work more productively and effectively in their homes, where they wouldn't be constantly interrupted by the phone and other colleagues.",
+      "But is the home really the ideal place to work? In experimental projects across the US, several hundred secretaries and professional workers have agreed to try working at home on computers that are connected to their firm's office computers. This kind of work is called 'telecommuting', and employees work at 'flexiplaces' instead of in office buildings.",
+      "Although the advantages of computer work at home have always been obvious, the disadvantages haven't been discussed too much. Employers are afraid of losing control over their employees. They don't trust the workers at home and think that if no one is watching the employee, he or she won't work as hard. On the other hand, employees feel out of touch with the office and fear they might be forgotten when it comes to pay raises and promotions (i.e., getting a better job with the same company). Companies are also discovering that working at home is expensive for them because of the high cost of computers.",
+      "Unions are against computer work at home. They fear that the home computer workshop will bring back the poor working conditions of the late 19th century. They say it will be easier for employers to pay workers less and not give any health insurance or pension schemes. They are afraid that children will be working at an earlier age and they say employees may even be forced to buy office equipment usually paid for by the firm. At the moment the unions are against all home computer work except for the handicapped, who cannot live a normal life due to their physical or mental disability.",
+      "Companies who have experimented with work at home have had some successes but also some failures. Fun Toy Co. says that the workers at home worked 48% more effectively than the workers in the office. But not all the home workers liked it. Three out of eight managers in the programme dropped out. One manager, Sally Evans, wanted to get back to the office after putting on 20 pounds in two months because she was always running to the refrigerator for snacks. 40 Another manager with marriage problems found that being in the house all day made his marriage even worse, and his wife finally moved out. The third manager to leave the programme missed the social contact with friends at the office and found it hard to discipline himself at home."
     ],
     "footnotes": [],
     "sections": [
@@ -11804,12 +12079,12 @@ window.BOOK = [
     "paragraphs": [
       "By Michael Field in Paris",
       "A helicopter piloted by a woman carried to freedom a gangster who was serving 18 years for robbery and murder from the Sante Prison in the centre of Paris yesterday. A second prisoner was part of the escape plan, but he changed his mind at the last minute.",
-      "5 ______ Michel Vaujour, 34, who his lawyer describes as a dangerous criminal of above average intelligence, was waiting on the roof when a white helicopter flew in and took him away. It was the fourth and most exciting escape in Vaujour's career.",
-      "The helicopter took off from the suburb of St. Cyr and flew in 10 without paying attention to radio warnings from the police that it was breaking the ban on low flying over Paris.",
+      "Michel Vaujour, 34, who his lawyer describes as a dangerous criminal of above average intelligence, was waiting on the roof when a white helicopter flew in and took him away. It was the fourth and most exciting escape in Vaujour's career.",
+      "The helicopter took off from the suburb of St. Cyr and flew in without paying attention to radio warnings from the police that it was breaking the ban on low flying over Paris.",
       "Two people were on board: a woman with dark brown hair dressed in black and a man with a sub-machine gun.",
-      "An hour after the breathtaking escape, the prison governor told 15 reporters, \"The helicopter dropped a rope ladder to help Vaujour climb aboard while the man with the sub-machine gun told prison guards not to move. The whole operation took only about two minutes. Fortunately, no shots were fired and nobody was injured.\"",
-      "The helicopter landed soon after at a nearby football field. Some 20 children playing there saw two men and a woman run off towards a ring road.",
-      "Claude Roumet, head of Air Continent which owned the helicopter, said, \"A pretty woman about 28 years old, who gave her name as Lena Rigon, rented the helicopter. She is a regular customer and has been 25 flying my aircraft for five or six months. I was really surprised when I heard that she did this incredible thing.\"",
+      "An hour after the breathtaking escape, the prison governor told reporters, \"The helicopter dropped a rope ladder to help Vaujour climb aboard while the man with the sub-machine gun told prison guards not to move. The whole operation took only about two minutes. Fortunately, no shots were fired and nobody was injured.\"",
+      "The helicopter landed soon after at a nearby football field. Some children playing there saw two men and a woman run off towards a ring road.",
+      "Claude Roumet, head of Air Continent which owned the helicopter, said, \"A pretty woman about 28 years old, who gave her name as Lena Rigon, rented the helicopter. She is a regular customer and has been flying my aircraft for five or six months. I was really surprised when I heard that she did this incredible thing.\"",
       "Five years ago, another helicopter escape took place in Paris. Two prisoners escaped from the Fleury-Merogis prison south of Paris, but they could not go very far because the, police quickly recaptured them."
     ],
     "footnotes": [],
@@ -11829,7 +12104,8 @@ window.BOOK = [
               "d) is very intelligent"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "*"
           },
           {
             "id": "2",
@@ -11841,14 +12117,16 @@ window.BOOK = [
               "d) punished them"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "e"
           },
           {
             "id": "3",
             "q": "The second prisoner ______ .",
             "options": [
               "a) did not escape with Vaujour",
-              "b) was the person who planned this unusual escape.• c) took the helicopter to St. Cyr",
+              "b) was the person who planned this unusual escape.•",
+              "c) took the helicopter to St. Cyr",
               "d) sent radio warnings to the police"
             ],
             "type": "mcq",
@@ -11921,9 +12199,9 @@ window.BOOK = [
     "rawTitle": "INDUSTRIAL POLLUTION",
     "bookPage": "187–188",
     "paragraphs": [
-      "Industrial pollution is not only a problem for Europe and North America but it is also an extremely serious problem in some developing countries. Economic growth is a very important goal for these countries. They want to develop new industries, so they put few 5 controls on industries which cause pollution in order to attract large international companies.",
-      "Catanduva, an industrial town of 85,000 people in Brazil, is an example of the relationship between industrial development and pollution. In 1954, Catanduva had no industry. Today it has more than 10 twenty large factories, which produce many pollutants. The people of the town are exposed to a large number of poisonous substances in their environment. In other words, these people have no protection against these harmful, toxic subtances. The results of this exposure can be clearly seen. Birth defects are extremely common, and medical science 15 is still not able to correct many of these defects. For example, one out of every 200 babies suffers from anencephaly, a very unusual type of brain damage. Usually only one out of every 5000 babies is born with this condition. Other serious health problems are caused by the pollution. Among children and adults, asthma and other lung problems 20 are sometimes twelve times more common in Catanduva than in other places.",
-      "It is true that Brazil, like many other countries, has laws against pollution, but the government does not enforce these laws strictly enough. It is cheaper for companies to ignore the laws and pay the fines 25 (money that is paid as punishment) than to buy the expensive equipment that will reduce the pollution. It is clear, therefore, that economic growth is more important to the government than the health of the workers. However, the responsibility does not completely lie with the Brazilian government. The example of Catanduva shows that 30 international companies are not acting in a responsible way either. Large companies from France, Italy and the U.S. own a number of the factories in the town. They are doing things in Brazil that they cannot do at home because if they do, their governments severely punish them and put them out of business."
+      "Industrial pollution is not only a problem for Europe and North America but it is also an extremely serious problem in some developing countries. Economic growth is a very important goal for these countries. They want to develop new industries, so they put few controls on industries which cause pollution in order to attract large international companies.",
+      "Catanduva, an industrial town of 85,000 people in Brazil, is an example of the relationship between industrial development and pollution. In 1954, Catanduva had no industry. Today it has more than twenty large factories, which produce many pollutants. The people of the town are exposed to a large number of poisonous substances in their environment. In other words, these people have no protection against these harmful, toxic subtances. The results of this exposure can be clearly seen. Birth defects are extremely common, and medical science is still not able to correct many of these defects. For example, one out of every 200 babies suffers from anencephaly, a very unusual type of brain damage. Usually only one out of every 5000 babies is born with this condition. Other serious health problems are caused by the pollution. Among children and adults, asthma and other lung problems are sometimes twelve times more common in Catanduva than in other places.",
+      "It is true that Brazil, like many other countries, has laws against pollution, but the government does not enforce these laws strictly enough. It is cheaper for companies to ignore the laws and pay the fines (money that is paid as punishment) than to buy the expensive equipment that will reduce the pollution. It is clear, therefore, that economic growth is more important to the government than the health of the workers. However, the responsibility does not completely lie with the Brazilian government. The example of Catanduva shows that international companies are not acting in a responsible way either. Large companies from France, Italy and the U.S. own a number of the factories in the town. They are doing things in Brazil that they cannot do at home because if they do, their governments severely punish them and put them out of business."
     ],
     "footnotes": [],
     "sections": [
@@ -11936,21 +12214,29 @@ window.BOOK = [
             "id": "1",
             "q": "Line 3, 'goal' means ______ .",
             "options": [
-              "a) industry b) fuel c) substance d) aim"
+              "a) industry",
+              "b) fuel",
+              "c) substance",
+              "d) aim"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "d"
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
             "q": "Line 18, 'this condition' refers to ______ .",
             "options": [
-              "a) unusual type b) pollution c) anencephaly d) medical science"
+              "a) unusual type",
+              "b) pollution",
+              "c) anencephaly",
+              "d) medical science"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "3",
@@ -12004,7 +12290,9 @@ window.BOOK = [
               "d) They do not exist in the environment."
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "7",
@@ -12041,14 +12329,15 @@ window.BOOK = [
     "rawTitle": "AROUND THE WORLD IN A PAPER PLANE!",
     "bookPage": "189–190",
     "paragraphs": [
-      "Deep in the Mojave Desert, Jeana Yeager, a schoolteacher's daughter from Texas, is ready to make her dream come true - to fly around the world in a paper plane without stopping.",
-      "It has taken £4 million and five years of effort to realise this dream, 5 and some time in the next nine months she and co-pilot Richard Rutan will climb aboard a paper plane called The Voyager and in 13 days and nights they will go around the world without touching Earth.",
-      "Can it really be done? \"We believe so. All the results from the test flights indicate it is possible,\" said 33-year-old Jeana, who holds four 10 world flying records and is a skilled engineer.",
+      "Deep in the Mojave Desert, Jeana Yeager, a",
+      "schoolteacher's daughter from Texas, is ready to make her dream come true - to fly around the world in a paper plane without stopping.",
+      "It has taken £4 million and five years of effort to realise this dream, and some time in the next nine months she and co-pilot Richard Rutan will climb aboard a paper plane called The Voyager and in 13 days and nights they will go around the world without touching Earth.",
+      "Can it really be done? \"We believe so. All the results from the test flights indicate it is possible,\" said 33-year-old Jeana, who holds four world flying records and is a skilled engineer.",
       "The Voyager will follow the most suitable winds of the upper atmosphere and the flight will be mostly over water. If anything goes wrong, they will be able to make an emergency landing on the sea.",
-      "Jeana and Rutan hope to do 25,000 miles in the remarkable Voyager 15 so they used a kind of paper much stronger than ordinary paper in the construction of their plane. It is made with reinforced paper. The Voyager is quite big - its wings are longer than a Boeing 727's. Although it weighs less than the average car, it can carry a large amount of fuel (approximately 1489 gallons).",
-      "20 ______ In a test run, or test flight, over the Rocky Mountains, Jeana was air sick for the first time in her life. \"The Voyager is very light - it easily moves with the wind. It was like being on board a small yacht in a rough sea. We seemed to be going up and down like in waves,\" she said. During the flight the turbulence, i.e. strong wild movement of air, 25 forced them to fly very high - almost on the edge of the atmosphere. Flying that high was not included in their flight plan and Jeana and Richard had some difficult moments until they managed to get out of the turbulence.",
-      "Jeana and Richard are very excited about their project. It was nearly 30 a quarter of a century ago that a B-52H jet bomber flew from Japan to Spain, a distance of 12,532 miles, without stopping. That was the world record for an unrefuelled flight.",
-      "The project was born as a result of a conversation between Richard and his aircraft designer brother Burt. Richard asked him if it was 35 possible to fly round the world without refuelling. After some careful thinking, Burt said \"I think so\". But Jeana and Richard are the ones who will find out."
+      "Jeana and Rutan hope to do 25,000 miles in the remarkable Voyager so they used a kind of paper much stronger than ordinary paper in the construction of their plane. It is made with reinforced paper. The Voyager is quite big - its wings are longer than a Boeing 727's. Although it weighs less than the average car, it can carry a large amount of fuel (approximately 1489 gallons).",
+      "In a test run, or test flight, over the Rocky Mountains, Jeana was air sick for the first time in her life. \"The Voyager is very light - it easily moves with the wind. It was like being on board a small yacht in a rough sea. We seemed to be going up and down like in waves,\" she said. During the flight the turbulence, i.e. strong wild movement of air, forced them to fly very high - almost on the edge of the atmosphere. Flying that high was not included in their flight plan and Jeana and Richard had some difficult moments until they managed to get out of the turbulence.",
+      "Jeana and Richard are very excited about their project. It was nearly a quarter of a century ago that a B-52H jet bomber flew from Japan to Spain, a distance of 12,532 miles, without stopping. That was the world record for an unrefuelled flight.",
+      "The project was born as a result of a conversation between Richard and his aircraft designer brother Burt. Richard asked him if it was possible to fly round the world without refuelling. After some careful thinking, Burt said \"I think so\". But Jeana and Richard are the ones who will find out."
     ],
     "footnotes": [],
     "sections": [
@@ -12061,11 +12350,15 @@ window.BOOK = [
             "id": "1",
             "q": "Line 9, 'if refers to ______ .",
             "options": [
-              "a) not touching Earth ______ c) getting the results from the test flights",
-              "b) climbing aboard a paper plane d) flying round the world without stopping"
+              "a) not touching Earth",
+              "c) getting the results from the test flights",
+              "b) climbing aboard a paper plane",
+              "d) flying round the world without stopping"
             ],
             "type": "mcq",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
@@ -12163,11 +12456,11 @@ window.BOOK = [
     "bookPage": "191–193",
     "paragraphs": [
       "One of the saddest features of the modern world is that millions of people do not have enough to eat and many more do not have the right kinds of food required for good health.",
-      "In order to be healthy, man needs a balanced diet, i.e. a diet that 5 contains the right amounts of protein, fat, carbohydrate, vitamins and minerals. The carbohydrate in bread, rice, potatoes and sugary foods provides energy for the body. Too much carbohydrate, however, can make people obese and obesity can endanger health. These people usually have serious health problems since they are extremely fat. The 10 oils and fats in milk, cream, butter, cheese and meat provide the body's main stored food and contain much more energy than carbohydrates. The protein in cheese, eggs, meat, fish and milk quickens growth and repair damage to the body's tissues. The body also needs small amounts of vitamins and minerals. When a person's diet consists of a 15 variety of foods, the required amounts of vitamins and minerals are taken in.",
-      "Historically, the diets of different societies depend on such factors as climate, soil and the ease or difficulty of transporting foods from one place to another. The simple diet of the Bedouin Arabs consists of 20 dates, grains and sometimes meat and vegetables. This is because the land is very dry and, as a result, very few foods can be grown there. On the other hand, a country such as France, with a good climate and rich soil, has always had plentiful and a great variety of foods.",
-      "When people move to another country and culture, they usually take 25 their eating habits with them. They feel psychologically comfortable when they eat the foods they have known all their lives.",
-      "When discussing food and diet, it is possible to divide the world's population into two sections: those who have lots of food and those who suffer shortages of even the most basic foods. Developed 30 countries have the financial means and the technology to provide all kinds of foods for their people. Refrigeration, food preservation and modern transport systems allow these people to enjoy foods from all parts of the world. For instance, the British are not able to grow sufficient food for their needs, but they import a wide variety of foods, 35 from potatoes to exotic tropical fruits. Food processing has meant that the seasons are no longer important: vegetables such as peas and beans are canned or frozen and are available the whole year round; soft fruits such as strawberries, which are only produced locally for a short season, can be imported from other parts of the world.",
-      "40 ______ Although some developed nations have been experiencing financial difficulties recently, the result has not been damaging. The effects of economic problems on developing countries, however, have been very serious. One disastrous result is famine. Millions of people in Africa, particularly babies and small children, have lost their lives because there 45 is no food. Droughts, or long periods of dry weather, are a major cause of this famine. There is also the economic pressure to produce industrial crops, such as cotton, for export. Thus, these countries are unable to produce sufficient amounts of food crops for their own people. Many developing countries do not have the money to buy the food they need 50 from abroad. Fortunately, the developed countries have reacted to the famine crisis and are providing food from their high food surpluses. Meanwhile, over large parts of the world, hungry people are worried about not what to eat, but if they will eat."
+      "In order to be healthy, man needs a balanced diet, i.e. a diet that contains the right amounts of protein, fat, carbohydrate, vitamins and minerals. The carbohydrate in bread, rice, potatoes and sugary foods provides energy for the body. Too much carbohydrate, however, can make people obese and obesity can endanger health. These people usually have serious health problems since they are extremely fat. The oils and fats in milk, cream, butter, cheese and meat provide the body's main stored food and contain much more energy than carbohydrates. The protein in cheese, eggs, meat, fish and milk quickens growth and repair damage to the body's tissues. The body also needs small amounts of vitamins and minerals. When a person's diet consists of a variety of foods, the required amounts of vitamins and minerals are taken in.",
+      "Historically, the diets of different societies depend on such factors as climate, soil and the ease or difficulty of transporting foods from one place to another. The simple diet of the Bedouin Arabs consists of dates, grains and sometimes meat and vegetables. This is because the land is very dry and, as a result, very few foods can be grown there. On the other hand, a country such as France, with a good climate and rich soil, has always had plentiful and a great variety of foods.",
+      "When people move to another country and culture, they usually take their eating habits with them. They feel psychologically comfortable when they eat the foods they have known all their lives.",
+      "When discussing food and diet, it is possible to divide the world's population into two sections: those who have lots of food and those who suffer shortages of even the most basic foods. Developed countries have the financial means and the technology to provide all kinds of foods for their people. Refrigeration, food preservation and modern transport systems allow these people to enjoy foods from all parts of the world. For instance, the British are not able to grow sufficient food for their needs, but they import a wide variety of foods, from potatoes to exotic tropical fruits. Food processing has meant that the seasons are no longer important: vegetables such as peas and beans are canned or frozen and are available the whole year round; soft fruits such as strawberries, which are only produced locally for a short season, can be imported from other parts of the world.",
+      "Although some developed nations have been experiencing financial difficulties recently, the result has not been damaging. The effects of economic problems on developing countries, however, have been very serious. One disastrous result is famine. Millions of people in Africa, particularly babies and small children, have lost their lives because there is no food. Droughts, or long periods of dry weather, are a major cause of this famine. There is also the economic pressure to produce industrial crops, such as cotton, for export. Thus, these countries are unable to produce sufficient amounts of food crops for their own people. Many developing countries do not have the money to buy the food they need from abroad. Fortunately, the developed countries have reacted to the famine crisis and are providing food from their high food surpluses. Meanwhile, over large parts of the world, hungry people are worried about not what to eat, but if they will eat."
     ],
     "footnotes": [],
     "sections": [
@@ -12299,14 +12592,14 @@ window.BOOK = [
     "rawTitle": "RURAL MIGRATION",
     "bookPage": "194–195",
     "paragraphs": [
-      "For most of its history, the United States has measured its progress according to the growth of its cities. In the last 200 years, cities have expanded very fast and many have become centres of commercial and industrial activity, and of political, artistic and social 5 life. There has also been an increasing number of foreign immigrants, people from different countries, moving to America to settle down and internal migrants, people within the country, moving from farms and rural areas to cities. In recent years, however, something unexpected has happened and this pattern has changed. 10 For the first time in two centuries, the countryside is growing faster than the cities.",
+      "For most of its history, the United States has measured its progress according to the growth of its cities. In the last 200 years, cities have expanded very fast and many have become centres of commercial and industrial activity, and of political, artistic and social life. There has also been an increasing number of foreign immigrants, people from different countries, moving to America to settle down and internal migrants, people within the country, moving from farms and rural areas to cities. In recent years, however, something unexpected has happened and this pattern has changed. For the first time in two centuries, the countryside is growing faster than the cities.",
       "The change from a pattern of migration into the urban areas to one of migration to rural areas happened quite suddenly. For example, from March 1970 to March 1974, almost six million people moved 15 out of the cities, while only a bit more than four million moved in.",
-      "The changing migration pattern can best be seen in the largest cities of America. Five of the eight largest cities - New York, Chicago, Los Angeles, Philadelphia and Detroit - have actually lost population since 1970. The change seems to show that Americans 20 do not enjoy living in urban areas anymore. Small rural towns have suddenly become more attractive.",
-      "Many reasons are offered in explanation of the decrease in movement to the cities. Some of the most recent explanations are those that mention the disadvantages of living in the cities because of 25 food, energy and job shortages. Other urban problems often mentioned are crime, drugs, pollution and transportation.",
-      "Another reason why people choose to live in rural areas is probably the growth of colleges and universities in areas outside the cities. Other reasons are the environmental movement, which has 30 been started by people who are in search of cleaner air and water, and the improvement in the living standards of rural communities.",
-      "Many people today have bought farmland which belonged to people who migrated to the city, and most have started to provide the major part of their needs by growing crops and raising farm animals. 35 The setting up of small and medium-sized manufacturing plants (factories) in rural areas has also attracted people from cities. Although such factories pay lower wages than those in large cities, they provide employment for both men and women and help to increase rural income. With the increasing possibility of finding 40 jobs, rural areas have become more attractive places to live in.",
+      "The changing migration pattern can best be seen in the largest cities of America. Five of the eight largest cities - New York, Chicago, Los Angeles, Philadelphia and Detroit - have actually lost population since 1970. The change seems to show that Americans do not enjoy living in urban areas anymore. Small rural towns have suddenly become more attractive.",
+      "Many reasons are offered in explanation of the decrease in movement to the cities. Some of the most recent explanations are those that mention the disadvantages of living in the cities because of food, energy and job shortages. Other urban problems often mentioned are crime, drugs, pollution and transportation.",
+      "Another reason why people choose to live in rural areas is probably the growth of colleges and universities in areas outside the cities. Other reasons are the environmental movement, which has been started by people who are in search of cleaner air and water, and the improvement in the living standards of rural communities.",
+      "Many people today have bought farmland which belonged to people who migrated to the city, and most have started to provide the major part of their needs by growing crops and raising farm animals. The setting up of small and medium-sized manufacturing plants (factories) in rural areas has also attracted people from cities. Although such factories pay lower wages than those in large cities, they provide employment for both men and women and help to increase rural income. With the increasing possibility of finding jobs, rural areas have become more attractive places to live in.",
       "Recent improvements in highway systems and transportation facilities help to keep people in the countryside. Many of the people living in rural areas still work in the city but can easily drive to and from work using the interstate highway system.",
-      "45 ______ The return to rural areas, however, does not mean that the United States is going to become a rural society. About 75% of the U.S. population still lives in cities and hundreds of thousands will continue to move to cities each year."
+      "The return to rural areas, however, does not mean that the United States is going to become a rural society. About 75% of the U.S. population still lives in cities and hundreds of thousands will continue to move to cities each year."
     ],
     "footnotes": [],
     "sections": [
@@ -12325,7 +12618,9 @@ window.BOOK = [
               "d) live in rural areas"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -12359,8 +12654,9 @@ window.BOOK = [
             "id": "4",
             "q": "Most of the people who live in the countryside ______ .",
             "options": [
-              "a) give up their jobs in the city ) w their own food on their own land C gr0",
-              "b) can't find jobs ______ d) would prefer to live in the city"
+              "a) give up their jobs in the city C) g r 0w their own food on their own land",
+              "b) can't find jobs",
+              "d) would prefer to live in the city"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -12368,9 +12664,12 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "Today ______ of the U.S. population lives in the cities.",
+            "q": "Today of the U.S. population lives in the cities.",
             "options": [
-              "a) more than half b) less than half c) exactly half d) almost half"
+              "a) more than half",
+              "b) less than half",
+              "c) exactly half",
+              "d) almost half"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -12402,7 +12701,7 @@ window.BOOK = [
     "rawTitle": "OUTWARD BOUND",
     "bookPage": "196–197",
     "paragraphs": [
-      "'Outward Bound' is an educational concept, i.e. idea, that has developed over the last 35 years. Thousands of people in many 1 countries around the world know about it. Outward Bound consists of many educational organisations in different parts of the world. These 5 organisations use nature as classrooms.",
+      "'Outward Bound' is an educational concept, i.e. idea, that has developed over the last 35 years. Thousands of people in many 1 countries around the world know about it. Outward Bound consists of many educational organisations in different parts of the world. These organisations use nature as classrooms.",
       "Outward Bound courses consist of a series of carefully planned but difficult physical activities. The purpose of the activities is to create confident students who are prepared to deal with danger, uncomfortable 2 situations, stress, frustration, and challenge. Increasing a student's 10 confidence helps him to obtain the feeling of independence and gain the ability to deal with complex everyday life situations more easily.",
       "The standard Outward Bound course lasts three to four weeks. During that time, the students live in the wilderness— an area of wild, rough land where no people live - and perform physical activities whose 15 difficulty increases every day. The first few days are spent on physical exercises. In addition, the students are taught basic skills such as first aid (how to help people when an accident occurs), map reading (how to find the right way), compass reading (how to find the correct direction) and other similar activities. During the second part of the course, 3 20 students learn how to climb rocks and mountains, how to use boats and canoes in rough rivers, and in some schools how to sail, ski and hike long-distances. The first two parts of the course are done in groups. Members work together and help each other. In the third part of the course, students are sent out alone for three days to test their ability to 25 live in the wilderness with only a few necessities like a box of matches, some pots and pans, a knife, a sleeping bag, a little water and very little to eat.",
       "Who are the students of Outward Bound? They are both young people and adults, both men and women. The minimum age is 16 30 years. There is no maximum age. About 2000 of the 6000 people who 4 complete the course each year are women. Housewives, university students, professors, doctors, and lawyers are also among those who have taken part in the course.",
@@ -12425,8 +12724,10 @@ window.BOOK = [
             "id": "1",
             "q": "Line 9, 'frustration' is probably ______ .",
             "options": [
-              "a) a bad feeling ______ c) a pleasant feeling",
-              "b) a feeling of success ______ d) a feeling of confidence"
+              "a) a bad feeling",
+              "c) a pleasant feeling",
+              "b) a feeling of success",
+              "d) a feeling of confidence"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -12437,21 +12738,29 @@ window.BOOK = [
             "id": "2",
             "q": "Line 39, 'they' refers to ______ .",
             "options": [
-              "a) physical challenges b) organizers c) their students d) everybody"
+              "a) physical challenges",
+              "b) organizers",
+              "c) their students",
+              "d) everybody"
             ],
             "type": "mcq",
             "skill": "reference",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "3",
             "q": "Which paragraph describes the activities that are done in Outward Bound courses?",
             "options": [
-              "a) Paragraph 2 b) Paragraph 3 c) Paragraph 4 d) Paragraph 5"
+              "a) Paragraph 2",
+              "b) Paragraph 3",
+              "c) Paragraph 4",
+              "d) Paragraph 5"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "4",
@@ -12485,12 +12794,15 @@ window.BOOK = [
             "id": "6",
             "q": "Which of the following is not an activity in Outward Bound courses?",
             "options": [
-              "a) Reading a map. ______ c) Reading books about the wilderness.",
-              "b) Climbing mountains. d) Hiking long distances."
+              "a) Reading a map.",
+              "c) Reading books about the wilderness.",
+              "b) Climbing mountains.",
+              "d) Hiking long distances."
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "7",
@@ -12502,7 +12814,8 @@ window.BOOK = [
               "d) For how long Outward Bound courses have been popular."
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "a."
           }
         ]
       }
@@ -12535,19 +12848,24 @@ window.BOOK = [
             "id": "1",
             "q": "Quick profits can only be made if you ______ .",
             "options": [
-              "a) take minimum risks ______ c) invest in the stock market",
-              "b) open a deposit account in a bank d) join a 'Save As You Earn' scheme"
+              "a) take minimum risks",
+              "c) invest in the stock market",
+              "b) open a deposit account in a bank",
+              "d) join a 'Save As You Earn' scheme"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "2",
             "q": "if in your country the cost of living rises constantly and you don't want this to affect your savings, ______ .",
             "options": [
-              "a) join a 'Save As You Earn' scheme c) put your money under the bed",
-              "b) open a deposit account in a bank d) sell your house"
+              "a) join a 'Save As You Earn' scheme",
+              "c) put your money under the bed",
+              "b) open a deposit account in a bank",
+              "d) sell your house"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -12586,35 +12904,43 @@ window.BOOK = [
             "id": "5",
             "q": "If a person has a regular income and is able to save a certain amount of money each month, he should ______ .",
             "options": [
-              "a) not be taxed on his income ______ c) open a current account",
-              "b) join a 'Save As You Earn' scheme d) Both (aj and (c) are correct."
+              "a) not be taxed on his income",
+              "c) open a current account",
+              "b) join a 'Save As You Earn' scheme",
+              "d) Both (aj and (c) are correct."
             ],
             "type": "mcq",
             "skill": "detail",
             "answerText": "b",
-            "answer": 1
+            "answer": 2
           },
           {
             "id": "6",
-            "q": "if you ______ , there will be no risk of losing your money.",
+            "q": "if you, there will be no risk of losing your money.",
             "options": [
-              "a) invest in unit trusts ______ c) join a 'Save As You Earn' scheme",
-              "b) put your money under the bed ______ d) invest in the stock market"
+              "a) invest in unit trusts",
+              "c) join a 'Save As You Earn' scheme",
+              "b) put your money under the bed",
+              "d) invest in the stock market"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "7",
             "q": "îr •:hv,. 'vpo of investment does another person invest your money for 'JO'- '••';'",
             "options": [
-              "a) The stock market. ______ c) The 'Save As You Earn' scheme.",
-              "b) The deposit account. ______ d) The unit trusts."
+              "a) The stock market.",
+              "c) The 'Save As You Earn' scheme.",
+              "b) The deposit account.",
+              "d) The unit trusts."
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           }
         ]
       }
@@ -12627,9 +12953,9 @@ window.BOOK = [
     "rawTitle": "THE SAMARITANS",
     "bookPage": "200–201",
     "paragraphs": [
-      "The Samaritan organisation was established in the 1950's by Reverend Chad Varan. He decided to form this organisation to be able to help people who were thinking of committing suicide. He believed that if the people who wanted to kill themselves had a friend to talk to 5 on the phone, they would probably decide not to commit suicide. People who work as Samaritans don't earn any money. They are volunteers. They are carefully selected and trained so that the highest standards of caring and befriending are achieved. A Samaritan has to be trained because he has to learn how to deal with a person who is in 10 psychological distress since a person who wants to commit suicide cannot think clearly, feels lonely, left-out and hopeless. A Samaritan should know about how to put such a person at ease and make him change his mind. He ought to be able to persuade the person on the other end of the line that killing himself is not the only solution to his 15 problem, that there are alternatives in life, and that life is worth living in spite of all the difficulties. They have to be very careful while talking to the people. They never indoctrinate them or preach at them; that is, they never tell them what they must or should do.",
-      "In countries where the telephone is readily available, i.e., where 20 finding a phone is not a problem, a telephone number which is easily remembered is advertised so that people who are likely to take their own lives can find someone to talk to easily.",
-      "The Samaritans have developed a very careful publicity programme because they want the public to know that there are people who care and 25 are ready to help them 24 hours a day. They want every person who is about to commit suicide to be able to contact them. In their publicity programmes they tell that the phone calls are always confidential. In other words, the phone calls are kept secret and the Samaritans will not tell other people about the calls and no one else, except for them, will 30 know about the situation.",
+      "The Samaritan organisation was established in the 1950's by Reverend Chad Varan. He decided to form this organisation to be able to help people who were thinking of committing suicide. He believed that if the people who wanted to kill themselves had a friend to talk to on the phone, they would probably decide not to commit suicide. People who work as Samaritans don't earn any money. They are volunteers. They are carefully selected and trained so that the highest standards of caring and befriending are achieved. A Samaritan has to be trained because he has to learn how to deal with a person who is in psychological distress since a person who wants to commit suicide cannot think clearly, feels lonely, left-out and hopeless. A Samaritan should know about how to put such a person at ease and make him change his mind. He ought to be able to persuade the person on the other end of the line that killing himself is not the only solution to his problem, that there are alternatives in life, and that life is worth living in spite of all the difficulties. They have to be very careful while talking to the people. They never indoctrinate them or preach at them; that is, they never tell them what they must or should do.",
+      "In countries where the telephone is readily available, i.e., where finding a phone is not a problem, a telephone number which is easily remembered is advertised so that people who are likely to take their own lives can find someone to talk to easily.",
+      "The Samaritans have developed a very careful publicity programme because they want the public to know that there are people who care and are ready to help them 24 hours a day. They want every person who is about to commit suicide to be able to contact them. In their publicity programmes they tell that the phone calls are always confidential. In other words, the phone calls are kept secret and the Samaritans will not tell other people about the calls and no one else, except for them, will know about the situation.",
       "This organisation has been very successful so far. Between 1983 and 1994, the suicide rate in England and Wales fell from 12 to 7 per 100,000."
     ],
     "footnotes": [],
@@ -12643,12 +12969,15 @@ window.BOOK = [
             "id": "1",
             "q": "A person who commits 'suicide' (line 5) ______ .",
             "options": [
-              "a) kills a person ______ c) kills himself",
-              "b) phones other people ______ d) is a Samaritan"
+              "a) kills a person",
+              "c) kills himself",
+              "b) phones other people",
+              "d) is a Samaritan"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "2",
@@ -12682,8 +13011,10 @@ window.BOOK = [
             "id": "4",
             "q": "When something is 'readily available' (line 19), it ______ .",
             "options": [
-              "a) is there for your use ______ c) is difficult to find",
-              "b) does not exist ______ d) is usually a problem"
+              "a) is there for your use",
+              "c) is difficult to find",
+              "b) does not exist",
+              "d) is usually a problem"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -12756,10 +13087,10 @@ window.BOOK = [
     "rawTitle": "WHAT HAPPENED TO THE DINOSAURS?",
     "bookPage": "202",
     "paragraphs": [
-      "A number of different theories have been proposed to explain the death of the dinosaur. We know that about thirty species lived in North America from 120 to 200 million years ago. We also know that the dinosaur was not a very intelligent animal - most dinosaurs had very 5 small brains - and that they lived on earth for 100 million years. What we don't know is why they suddenly disappeared. Obviously something very unusual happened, which caused their death.",
-      "There are a lot of possibilities. One is that North America was hit by an enormous drought. However, bones from thirty-five dinosaur 10 species have just been discovered in China, and it has been found out that they died at the same time as the ones in America, so it seems very unlikely that drought was responsible. It was a world problem, not a local one, that killed them all.",
-      "The popular idea that human beings killed the dinosaur is also 15 wrong. Humans didn't arrive until a million years ago. Acid rain, surprisingly, is one of the newer theories. It is possible that pollution from acid rain was caused by a meteor crashing into the earth.",
-      "Changes in climate might also have been responsible. Either an ice age (there have been two ice ages since then) or an increase in world 20 temperatures could have been enough to kill the dinosaurs. Anyway, there is a lesson here for human beings. If the dinosaurs can all disappear, so can we."
+      "A number of different theories have been proposed to explain the death of the dinosaur. We know that about thirty species lived in North America from 120 to 200 million years ago. We also know that the dinosaur was not a very intelligent animal - most dinosaurs had very small brains - and that they lived on earth for 100 million years. What we don't know is why they suddenly disappeared. Obviously something very unusual happened, which caused their death.",
+      "There are a lot of possibilities. One is that North America was hit by an enormous drought. However, bones from thirty-five dinosaur species have just been discovered in China, and it has been found out that they died at the same time as the ones in America, so it seems very unlikely that drought was responsible. It was a world problem, not a local one, that killed them all.",
+      "The popular idea that human beings killed the dinosaur is also wrong. Humans didn't arrive until a million years ago. Acid rain, surprisingly, is one of the newer theories. It is possible that pollution from acid rain was caused by a meteor crashing into the earth.",
+      "Changes in climate might also have been responsible. Either an ice age (there have been two ice ages since then) or an increase in world temperatures could have been enough to kill the dinosaurs. Anyway, there is a lesson here for human beings. If the dinosaurs can all disappear, so can we."
     ],
     "footnotes": [],
     "sections": [
@@ -12889,10 +13220,10 @@ window.BOOK = [
     "rawTitle": "THE ELEPHANTS' GRAVEYARD",
     "bookPage": "203",
     "paragraphs": [
-      "I'm going to have a very unusual holiday this year. I'm going to photograph elephants in Africa. If you would like to do the same, you'd better book your ticket soon. There won't be any wild elephants in twenty years' time. They'll all be dead, except maybe for a few in 5 nature reserves.",
-      "An elephant is a walking bank as far as hunters are concerned. The reason is the price of ivory, which was $5 a kilogram in the 1960's but is $50 a kilogram now. As the price went up, the killings started. Elephant populations in eastern Africa started falling and now the total 10 African population is declining fast.",
+      "I'm going to have a very unusual holiday this year. I'm going to photograph elephants in Africa. If you would like to do the same, you'd better book your ticket soon. There won't be any wild elephants in twenty years' time. They'll all be dead, except maybe for a few in nature reserves.",
+      "An elephant is a walking bank as far as hunters are concerned. The reason is the price of ivory, which was $5 a kilogram in the 1960's but is $50 a kilogram now. As the price went up, the killings started. Elephant populations in eastern Africa started falling and now the total African population is declining fast.",
       "The largest estimate says that there are about 800,000 African elephants. In ten years' time, this figure will be halved if hunting continues as it is now. Another ten years, and the wild elephant will hardly exist.",
-      "15 ______ Sixteen of the thirty-five African countries which have elephants are going to restrict trade in elephant products and some of these are going to start special nature reserves, where elephants are protected. But it may be too late. If the hunting continues on its present scale, the elephant will soon be a thing of the past."
+      "Sixteen of the thirty-five African countries which have elephants are going to restrict trade in elephant products and some of these are going to start special nature reserves, where elephants are protected. But it may be too late. If the hunting continues on its present scale, the elephant will soon be a thing of the past."
     ],
     "footnotes": [],
     "sections": [
@@ -13002,12 +13333,19 @@ window.BOOK = [
             "id": "1",
             "q": "Line 10, 'declining' means ______ .",
             "options": [
-              "a) increasing b) finishing c) decreasing d) growing Line 16, to 'restrict' means to ______ .",
-              "a) encourage b) limit ______ c) start d) end"
+              "a) increasing",
+              "b) finishing",
+              "c) decreasing",
+              "d) growing Line 16, to 'restrict' means to.",
+              "a) encourage",
+              "b) limit",
+              "c) start",
+              "d) end"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 2
           }
         ]
       }
@@ -13022,11 +13360,11 @@ window.BOOK = [
     "paragraphs": [
       "Julia Elliot discusses the English love of pets.",
       "A recent survey in the United States showed that the average family there spent more money on its pets than on its children. This y is a rather shocking statistic. It is possible that Americans are unique in caring for their pets, but the information we have would suggest 5 that the English too do their best to take good care of their pets.",
-      "This can clearly be seen when we look at pet foods, which often contain more vitamins than human food. They certainly cost as much. Last year the British public spent two hundred million pounds 2 on pet food alone. It is difficult not to feel sad about this when one 10 thinks what the same amount of money could do for poor or old people, especially when I read about another old person who has left all his/her money to a dog or cat home.",
-      "There are a variety of reasons why I, personally, find the popularity of British pets alarming. First of all, they cause physical 15 problems. An example of this is London, where there is great 3 difficulty in getting rid of the mess that dogs leave on the streets. Many people find this funny, but in a number of large cities it is a major problem.",
-      "Animals can cause disease, too. It is the threat of rabies - a 20 disease with no known cure - that has made the English government 4 take some measures by restricting animals coming into the United Kingdom.",
-      "Another problem is the carelessness of some pet owners. Most little children want a dog or cat. It is only when the 'sweet little 25 thing' has been brought home that parents realize how much time 5 and money must be spent on 'Bonzo' or 'Bulky'. Therefore, many of these owners abandon their pets. Pets which are allowed to run free are not sweet at all. English farmers lose hundreds of sheep a year, killed by someone's pet.",
-      "30 ______ You may think that I dislike all pets, but this is not true at all. We 6 are a nation of pet-lovers. Wouldn't it be betiü to be lovers of human beings?"
+      "This can clearly be seen when we look at pet foods, which often contain more vitamins than human food. They certainly cost as much. Last year the British public spent two hundred million pounds 2 on pet food alone. It is difficult not to feel sad about this when one thinks what the same amount of money could do for poor or old people, especially when I read about another old person who has left all his/her money to a dog or cat home.",
+      "There are a variety of reasons why I, personally, find the popularity of British pets alarming. First of all, they cause physical problems. An example of this is London, where there is great 3 difficulty in getting rid of the mess that dogs leave on the streets. Many people find this funny, but in a number of large cities it is a major problem.",
+      "Animals can cause disease, too. It is the threat of rabies - a disease with no known cure - that has made the English government 4 take some measures by restricting animals coming into the United Kingdom.",
+      "Another problem is the carelessness of some pet owners. Most little children want a dog or cat. It is only when the 'sweet little thing' has been brought home that parents realize how much time 5 and money must be spent on 'Bonzo' or 'Bulky'. Therefore, many of these owners abandon their pets. Pets which are allowed to run free are not sweet at all. English farmers lose hundreds of sheep a year, killed by someone's pet.",
+      "You may think that I dislike all pets, but this is not true at all. We 6 are a nation of pet-lovers. Wouldn't it be betiü to be lovers of human beings?"
     ],
     "footnotes": [],
     "sections": [
@@ -13102,8 +13440,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "F",
-            "answer": "F"
+            "answerText": "unique",
+            "answer": "unique"
           },
           {
             "id": "3",
@@ -13111,8 +13449,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "F",
-            "answer": "F"
+            "answerText": "alarming",
+            "answer": "alarming"
           },
           {
             "id": "4",
@@ -13138,7 +13476,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -13148,7 +13488,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "3",
@@ -13158,7 +13500,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           }
         ]
       },
@@ -13178,13 +13522,12 @@ window.BOOK = [
           },
           {
             "id": "2",
-            "q": "What are the two reasons the writer gives for being alarmed at the popularity of British pets? a) ______ :",
-            "options": [
-              "b) ______ :"
-            ],
-            "type": "mcq",
+            "q": "What are the two reasons the writer gives for being alarmed at the popularity of British pets? a) ______ : b) ______ :",
+            "options": [],
+            "type": "open",
             "skill": "detail",
-            "answerText": "They cause physical problems. The mess dogs leave on streets. / Pets which are allowed to run free. / Pets which are free are dangerous. They can cause disease. / The threat of rabies. Carelessness of pet owners. (Any two.)"
+            "answerText": "They cause physical problems. The mess dogs leave on streets. / Pets which are allowed to run free. / Pets which are free are dangerous. They can cause disease. / The threat of rabies. Carelessness of pet owners. (Any two.)",
+            "answer": "They cause physical problems. The mess dogs leave on streets. / Pets which are allowed to run free. / Pets which are free are dangerous. They can cause disease. / The threat of rabies. Carelessness of pet owners. (Any two.)"
           }
         ]
       }
@@ -13197,11 +13540,11 @@ window.BOOK = [
     "rawTitle": "BUSINESS GOES GREEN!",
     "bookPage": "206–207",
     "paragraphs": [
-      "Many cities around the world today are heavily polluted. Careless manufacturing processes employed in some industries and lack of consumer demand for environmentally safe products have contributed to the pollution problem. One result is that millions of tons of glass, 5 paper, plastic, and metal containers are produced, and these are difficult to dispose of.",
+      "Many cities around the world today are heavily polluted. Careless manufacturing processes employed in some industries and lack of consumer demand for environmentally safe products have contributed to the pollution problem. One result is that millions of tons of glass, paper, plastic, and metal containers are produced, and these are difficult to dispose of.",
       "However, today, more and more consumers are choosing 'green'. They think the products they buy should be safe for the environment. Before they buy a product they ask questions like \"Will this hairspray 10 damage the ozone layer?\", \"Can this metal container be recycled or can it be used once?\".",
-      "A recent survey showed that three out of five adults now consider the environmental safety of a product before they buy it. This means that companies must now change the way they make and sell their 15 products to make sure that they are 'green', that is, friendly to the environment.",
+      "A recent survey showed that three out of five adults now consider the environmental safety of a product before they buy it. This means that companies must now change the way they make and sell their products to make sure that they are 'green', that is, friendly to the environment.",
       "Only a few years ago, it was impossible to find green products in supermarkets, but now there are hundreds. Some supermarket products carry labels to show that the product is green.",
-      "20 ______ The concern for a safer and cleaner environment is making companies rethink how they do business. No longer will the public accept the old attitude of \"Buy it, use it, throw it away, and forget it\". The public pressure is on, and gradually business is cleaning up its act."
+      "The concern for a safer and cleaner environment is making companies rethink how they do business. No longer will the public accept the old attitude of \"Buy it, use it, throw it away, and forget it\". The public pressure is on, and gradually business is cleaning up its act."
     ],
     "footnotes": [],
     "sections": [
@@ -13214,33 +13557,43 @@ window.BOOK = [
             "id": "1",
             "q": "Many people choose green products because they ______ .",
             "options": [
-              "a) are cheaper ______ c) don't damage the environment",
-              "b) are better made ______ d) are difficult to dispose of"
+              "a) are cheaper",
+              "c) don't damage the environment",
+              "b) are better made",
+              "d) are difficult to dispose of"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "2",
             "q": "Companies are producing more green products because ______ . ______ 2(",
             "options": [
-              "a) they have to pay higher taxes c) consumers want to buy them",
-              "b) they cost less ______ d) they are ear •• to produce"
+              "a) they have to pay higher taxes",
+              "c) consumers want to buy them",
+              "b) they cost less",
+              "d) they are ear •• to produce"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "3",
-            "q": "Nowadays ______ shoppers consider the envnonmenta;afety of products before they buy them, ______ 2i",
+            "q": "Nowadays shoppers consider the environmental safety of products before they buy them, ______ 2i",
             "options": [
-              "a) all b) many c) no d) few"
+              "a) all",
+              "b) many",
+              "c) no",
+              "d) few"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           }
         ]
       },
@@ -13313,8 +13666,8 @@ window.BOOK = [
     "bookPage": "207–208",
     "paragraphs": [
       "When Herbert Girardet and John Seymour decided to write Blueprint for a Green Planet, they directed their advice at people, not at governments. This is what they wrote:",
-      "It is our belief that the planet will only be saved by people acting as 5 responsible individuals. We believe that people are good. If they are shown that their actions are damaging the environment, they will try to be careful.",
-      "Unfortunately, many people believe that saving the planet should be left to governments. Yet, governments are only in power for five years 10 and then must put themselves up for re-election.",
+      "It is our belief that the planet will only be saved by people acting as responsible individuals. We believe that people are good. If they are shown that their actions are damaging the environment, they will try to be careful.",
+      "Unfortunately, many people believe that saving the planet should be left to governments. Yet, governments are only in power for five years and then must put themselves up for re-election.",
       "What, then, can we all do? Here are five rules by which we might all live, part of Blueprint for a Green Planet:"
     ],
     "footnotes": [],
@@ -13326,21 +13679,35 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Be aware and responsible. Don't just believe what is 'on the label' - that was written by somebody trying to sell the stuff! Demand to 15 know how we get things that we use and what effect this has on Nature or our planet.",
+            "q": "Be aware and responsible. Don't just believe what is 'on the label' - that was written by somebody trying to sell the stuff! Demand to know how we get things that we use and what effect this has on Nature or our planet.",
             "options": [],
             "type": "open",
             "skill": "detail"
           },
           {
             "id": "2",
-            "q": "Be moderate. Moderate your demands on the planet. Walk instead of driving. Walking will do you good. It will save fossil fuels, and avoid pollution. 20 ______ 3. Keep things local. Avoid buying products which have been brought from far away. Transport is one of the great polluters.",
+            "q": "Be moderate. Moderate your demands on the planet. Walk instead of driving. Walking will do you good. It will save fossil fuels, and avoid pollution.",
+            "options": [],
+            "type": "open",
+            "skill": "detail"
+          },
+          {
+            "id": "3",
+            "q": "Keep things local. Avoid buying products which have been brought from far away. Transport is one of the great polluters.",
             "options": [],
             "type": "open",
             "skill": "detail"
           },
           {
             "id": "4",
-            "q": "Keep things simple. We do not need the vast complexity of most modern devices. Consider what you really need and be content with that. 25 ______ 5. Try to live less violently. The most savage violence is chemical violence. The soil, our crops and our animals are all being subjected to constant contact with poisonous chemicals. We can do without many of them. Pressure groups, such as Friends of the Earth and Greenpeace, are 30 splendid, but they can only exist as a result of the action taken by you and me. We are all there is and we must stop the assault on the life of our planet somehow. We are not apart from Nature, we are part of Nature.",
+            "q": "Keep things simple. We do not need the vast complexity of most modern devices. Consider what you really need and be content with that.",
+            "options": [],
+            "type": "open",
+            "skill": "detail"
+          },
+          {
+            "id": "5",
+            "q": "Try to live less violently. The most savage violence is chemical violence. The soil, our crops and our animals are all being subjected to constant contact with poisonous chemicals. We can do without many of them. Pressure groups, such as Friends of the Earth and Greenpeace, are splendid, but they can only exist as a result of the action taken by you and me. We are all there is and we must stop the assault on the life of our planet somehow. We are not apart from Nature, we are part of Nature.",
             "options": [],
             "type": "open",
             "skill": "detail"
@@ -13358,8 +13725,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "Herbert Girardet and John Seymour",
-            "answer": "Herbert Girardet and John Seymour"
+            "answerText": "F",
+            "answer": "F"
           },
           {
             "id": "2",
@@ -13367,8 +13734,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "people's",
-            "answer": "people's"
+            "answerText": "T",
+            "answer": "T"
           },
           {
             "id": "3",
@@ -13376,8 +13743,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "Walking",
-            "answer": "Walking"
+            "answerText": "F",
+            "answer": "F"
           },
           {
             "id": "4",
@@ -13385,8 +13752,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "prisonous chemicals B 1. F 2. T 3. F 4. T -5 F 6. T ^-* v. . I. a; Driving / Transport. b) Poisonous chemicals. 2. a) hriends of the Earth. b) Greenpeace.",
-            "answer": "prisonous chemicals B 1. F 2. T 3. F 4. T -5 F 6. T ^-* v. . I. a; Driving / Transport. b) Poisonous chemicals. 2. a) hriends of the Earth. b) Greenpeace."
+            "answerText": "prisonous chemicals",
+            "answer": "prisonous chemicals"
           }
         ]
       },
@@ -13488,11 +13855,11 @@ window.BOOK = [
     "bookPage": "209",
     "paragraphs": [
       "\"Now I've heard it all,\" sniggered the girl at the travel agency. \"Someone who wants to ride a bike all the way across America!\"",
-      "She shouldn't have been surprised because since 1976, some 12,000 people have done ii, riding Bikecentennial's 4,450-mile Trans-America 5 Trail from Oregon to Virginia.",
-      "Bikecentennial was dreamed up by four Americans who had cycled from Alaska to Cape Horn. They thought a cross-America route would encourage cycling; and their idea coincided with the 1976 Bikecentennial celebrations, when the US government was handing out 10 money for such worthy projects. The Trans-America Trail was bom.",
-      "Because the trail follows small roads and only goes through small towns, \"you see places and people you'd never see otherwise,\" said Carol Coutts, an American teacher (and novice cyclist) who tackled the trail. An English cyclist, Norman Hall, found that in Missouri their 15 group \"ended up in someone's living room every evening.\"",
-      "The route was worked out with great care, and Bikecentennial's five sectional booklets not only have incredibly detailed maps but also a guide to camp sites and flora and fauna, for those who admire plants and animals. There are 90-day 'package tours' for cyclists who want to 20 travel in a group. (They'll cost about $1200 next year.)",
-      "Bikecentennial's address is Claire Creswell, P0 Box 8308, Missoula, MT 59807, USA (tel. 406 721 1776). A free information leaflet is available to anyone who writes; their quite excellent booklets contain advice on preparation for a long tour, as well as route details 25 (for the Trans-America Trail or the five shorter routes).",
+      "She shouldn't have been surprised because since 1976, some 12,000 people have done ii, riding Bikecentennial's 4,450-mile Trans-America Trail from Oregon to Virginia.",
+      "Bikecentennial was dreamed up by four Americans who had cycled from Alaska to Cape Horn. They thought a cross-America route would encourage cycling; and their idea coincided with the 1976 Bikecentennial celebrations, when the US government was handing out money for such worthy projects. The Trans-America Trail was bom.",
+      "Because the trail follows small roads and only goes through small towns, \"you see places and people you'd never see otherwise,\" said Carol Coutts, an American teacher (and novice cyclist) who tackled the trail. An English cyclist, Norman Hall, found that in Missouri their group \"ended up in someone's living room every evening.\"",
+      "The route was worked out with great care, and Bikecentennial's five sectional booklets not only have incredibly detailed maps but also a guide to camp sites and flora and fauna, for those who admire plants and animals. There are 90-day 'package tours' for cyclists who want to travel in a group. (They'll cost about $1200 next year.)",
+      "Bikecentennial's address is Claire Creswell, P0 Box 8308, Missoula, MT 59807, USA (tel. 406 721 1776). A free information leaflet is available to anyone who writes; their quite excellent booklets contain advice on preparation for a long tour, as well as route details (for the Trans-America Trail or the five shorter routes).",
       "UK cyclists should be able to take their bikes free of charge on any regular transatlantic flight, if it comes within their 20 kg. baggage allowance (and if it doesn't, you probably have too much luggage for a cycle tour); but always check with the airline first."
     ],
     "footnotes": [],
@@ -13517,8 +13884,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "The package tours B İT 2.T",
-            "answer": "The package tours B İT 2.T"
+            "answerText": "T",
+            "answer": "T"
           }
         ]
       },
@@ -13561,12 +13928,12 @@ window.BOOK = [
       "An Interview with Theda Beningfield",
       "In Raytown, Missouri, there lives a woman named Theda Beningfield. She has a husband, two children, seven grandchildren and a busy life.",
       "What makes this grandmother so unusual?",
-      "5 ______ When I first started flying, many members of the family thought I had completely lost my mind. I didn't start to fly until I was 48 years old. In the ten years I have been flying, I got a private licence, a commercial licence and an instructor's classification. After that first 30-minute lesson, I didn't know whether I would ever get a licence, but 10 still I wondered whether I could solo that airplane; whether I would really have enough courage, enough knowledge and ability. When the big day came and the instructor said, \"All right, you can solo,\" would I really be able to go off myself or would I just grab him around the neck and say, \"Don't leave me!\"?",
-      "15 ______ Mrs. Beningfield has part-time employment in a doctor's office. Her job gives her the opportunity to work with people. She also likes to keep busy by doing work for charity organisations.",
-      "Well, yes, I am the president of the Union City Mission Auxiliary. The Union City Mission has been gathering clothes and food for needy 20 people in the Kansas City area for 50 years.",
+      "When I first started flying, many members of the family thought I had completely lost my mind. I didn't start to fly until I was 48 years old. In the ten years I have been flying, I got a private licence, a commercial licence and an instructor's classification. After that first 30-minute lesson, I didn't know whether I would ever get a licence, but still I wondered whether I could solo that airplane; whether I would really have enough courage, enough knowledge and ability. When the big day came and the instructor said, \"All right, you can solo,\" would I really be able to go off myself or would I just grab him around the neck and say, \"Don't leave me!\"?",
+      "Mrs. Beningfield has part-time employment in a doctor's office. Her job gives her the opportunity to work with people. She also likes to keep busy by doing work for charity organisations.",
+      "Well, yes, I am the president of the Union City Mission Auxiliary. The Union City Mission has been gathering clothes and food for needy people in the Kansas City area for 50 years.",
       "Well, back to flying....",
       "I feel that aviation is a real challenging thing; il is a real fun thing. I tell people that if they want to learn to fly they can learn to fly, if they really want to doit.",
-      "25 ______ The goal that we all have as flight instructors, of course, is making a flight safe. And the thing that will be uppermost will be the decisions that the trainees will have to make: decisions about weather, distances, deciding that they are familiar with their aircraft. Every time I go into the air, there is something that I learn, and I do not believe that when 30 you are flying, you can sit back and let some of these things pass by. You just have to keep learning. And then I just think, well, how wonderful it is that someone came up with this airplane that would put me up here in the air, because it is a beautiful thing to fly, really."
+      "The goal that we all have as flight instructors, of course, is making a flight safe. And the thing that will be uppermost will be the decisions that the trainees will have to make: decisions about weather, distances, deciding that they are familiar with their aircraft. Every time I go into the air, there is something that I learn, and I do not believe that when you are flying, you can sit back and let some of these things pass by. You just have to keep learning. And then I just think, well, how wonderful it is that someone came up with this airplane that would put me up here in the air, because it is a beautiful thing to fly, really."
     ],
     "footnotes": [],
     "sections": [
@@ -13684,21 +14051,24 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "Theda Beningfield has the a) which gathers clothes and food for opportunity to work with ______ needy people. people „ _,_. „...... ______ b) who is a licensed pilot with a private ______ 1U",
-            "options": [],
-            "type": "open",
+            "q": "Theda Beningfield has the",
+            "options": [
+              "a) which gathers clothes and food for opportunity to work with needy people. people „ _,_. „...... 1U",
+              "b) who is a licensed pilot with a private"
+            ],
+            "type": "mcq",
             "skill": "detail"
           },
           {
             "id": "2",
-            "q": "Theda Ben.ngf.ed is the ______ ^ ^ 3, ______ |jc a ______ licence a nd an president of the Union City ______ instructor's classification. Mission Auxiliary,",
+            "q": "Theda Ben.ngf.ed is the ______ a ^ ______ ^ ______ 3 ______ , l i c e n c e a n d a n ______ |jc president of the Union City ______ instructor's classification. Mission Auxiliary,",
             "options": [],
             "type": "open",
             "skill": "detail"
           },
           {
             "id": "3",
-            "q": "Theda Beningfield is a ______ c) because she has a part-time job in a grandmother ______ doctor's office.",
+            "q": "Theda Beningfield is a c) because she has a part-time job in a grandmother doctor's office.",
             "options": [],
             "type": "open",
             "skill": "detail"
@@ -13714,10 +14084,10 @@ window.BOOK = [
     "rawTitle": "PROPRIETARY SCHOOLS",
     "bookPage": "215–216",
     "paragraphs": [
-      "Proprietary schools are privately owned vocational schools. That is, they offer practical training which will help students get a well-paying job. They are interested most in satisfying their customers - the students. To remain in business they must give students what they want 5 to learn - at a fair price. The students themselves normally pay for the cost of the training. Generally, the training lasts from six months to one year.",
-      "In the United States, proprietary schools number about 10,000 and that number is growing to meet increasing needs. Courses in 10 proprietary schools include training not only in business and technical skills but also in self-improvement such as painting, crafts, speech and physical development. At present, the field with the most students is cosmetology, with nearly 3,000 schools in operation.",
-      "Teachers in proprietary schools generally wofk longer hours for less 15 pay than in public schools. However, the quality of instruction is high because teachers work closely with students. Some schools ask students to evaluate the teachers. Proprietary schools emphasize applied rather than theoretical knowledge. They often are willing to experiment with new ideas in their teaching. The teachers themselves come from 20 the real world of work. Most of them are professionals and they know what the students will need on the job.",
-      "Courses are given in short segments. This helps to give the students a sense of accomplishment. In other words, they achieve what they want in a short time. Automated education is used with success and 25 team teaching is common.",
+      "Proprietary schools are privately owned vocational schools. That is, they offer practical training which will help students get a well-paying job. They are interested most in satisfying their customers - the students. To remain in business they must give students what they want to learn - at a fair price. The students themselves normally pay for the cost of the training. Generally, the training lasts from six months to one year.",
+      "In the United States, proprietary schools number about 10,000 and that number is growing to meet increasing needs. Courses in proprietary schools include training not only in business and technical skills but also in self-improvement such as painting, crafts, speech and physical development. At present, the field with the most students is cosmetology, with nearly 3,000 schools in operation.",
+      "Teachers in proprietary schools generally wofk longer hours for less pay than in public schools. However, the quality of instruction is high because teachers work closely with students. Some schools ask students to evaluate the teachers. Proprietary schools emphasize applied rather than theoretical knowledge. They often are willing to experiment with new ideas in their teaching. The teachers themselves come from the real world of work. Most of them are professionals and they know what the students will need on the job.",
+      "Courses are given in short segments. This helps to give the students a sense of accomplishment. In other words, they achieve what they want in a short time. Automated education is used with success and team teaching is common.",
       "The student, of course, is interested in the result. Will he get a good job? Generally, most of them do and this can be counted as success in education!"
     ],
     "footnotes": [],
@@ -13760,8 +14130,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "get a good job",
-            "answer": "get a good job"
+            "answerText": "get a good job B i b",
+            "answer": "get a good job B i b"
           }
         ]
       },
@@ -13856,11 +14226,11 @@ window.BOOK = [
     "bookPage": "217–218",
     "paragraphs": [
       "Good food is a celebration of life, but it seems strange to me that in order to live we have to kill. That is why I do not eat meat. I see no need for killing.",
-      "There are increasing numbers of people who, like myself, no longer 5 want to eat meat, fish and poultry and are turning to a vegetarian diet. Certainly we do not have to kill to feed ourselves. All the proteins, vitamins and minerals that we need in order to live and to be healthy are easily available in the endless variety of plant life, and in those gifts animals give us painlessly, such as milk and eggs.",
-      "10 ______ Many of us are turning to vegetarianism in our own interests, which are the interests of all human beings, because millions of people on this planet are dying of hunger, but food which could keep them alive is used for animals which grow fat only to be killed and eaten by the richer nations of the world.",
-      "15 ______ In recent years, dramatic new reasons have made people think again about what they eat. More and more foods have now become the products of factories rather than farms. Chemicals \"improve\" the appearance of foods and make them keep longer. Animals and poultry are treated with sex hormones to make them grow faster - and, of 20 course, to increase profits. The results are unknown dangers to human consumers, including the possibility of various types of cancer.",
-      "Industrial societies have pumped poisonous chemicals into rivers and seas. Eat fish and you eat these poisons, too... But this is a book about pleasure, not pollution. I hope that even if you are still in the habit of 25 eating meat and fish, you will try some of the different ways and means of cooking here. You might even find yourself happily becoming a vegetarian, too.",
-      "People often ask me, puzzled, how vegetarians eat. Their puzzlement is real. They think of their own meals without the meat and think \"how 30 awful\". But in fact their meals are pretty awful anyway: dull, unimaginative, boring. Even in 'good' cooking, variety is usually found only in the main course, usually meat or fish. Things like salads, vegetables and bread are of little importance and are the same every time. This standard meal is served with little change from day to day 35 and week to week.",
+      "There are increasing numbers of people who, like myself, no longer want to eat meat, fish and poultry and are turning to a vegetarian diet. Certainly we do not have to kill to feed ourselves. All the proteins, vitamins and minerals that we need in order to live and to be healthy are easily available in the endless variety of plant life, and in those gifts animals give us painlessly, such as milk and eggs.",
+      "Many of us are turning to vegetarianism in our own interests, which are the interests of all human beings, because millions of people on this planet are dying of hunger, but food which could keep them alive is used for animals which grow fat only to be killed and eaten by the richer nations of the world.",
+      "In recent years, dramatic new reasons have made people think again about what they eat. More and more foods have now become the products of factories rather than farms. Chemicals \"improve\" the appearance of foods and make them keep longer. Animals and poultry are treated with sex hormones to make them grow faster - and, of course, to increase profits. The results are unknown dangers to human consumers, including the possibility of various types of cancer.",
+      "Industrial societies have pumped poisonous chemicals into rivers and seas. Eat fish and you eat these poisons, too... But this is a book about pleasure, not pollution. I hope that even if you are still in the habit of eating meat and fish, you will try some of the different ways and means of cooking here. You might even find yourself happily becoming a vegetarian, too.",
+      "People often ask me, puzzled, how vegetarians eat. Their puzzlement is real. They think of their own meals without the meat and think \"how awful\". But in fact their meals are pretty awful anyway: dull, unimaginative, boring. Even in 'good' cooking, variety is usually found only in the main course, usually meat or fish. Things like salads, vegetables and bread are of little importance and are the same every time. This standard meal is served with little change from day to day and week to week.",
       "Soup, 'main course', salad, dessert: this is the unchanging order of the standard meal. The first thing to do when thinking of vegetarian cooking is to forget these stereotyped ideas. Vegetarian cookery is rich and varied, full of many marvellous dishes with a character all their 40 own. A vegetarian meal does not have to have a 'main course': it can be",
       "made up of several equally important courses, or of several dishes",
       "served at the same time."
@@ -13908,16 +14278,22 @@ window.BOOK = [
             "id": "1",
             "q": "Line 5, 'poultry' means ______ .",
             "options": [
-              "a) cattle and sheep ______ b) farm birds such as chickens ______ c) vegetables"
+              "a) cattle and sheep",
+              "b) farm birds such as chickens",
+              "c) vegetables"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
             "q": "If something is 'available' (line 8), you are able to ______ .",
             "options": [
-              "a) obtain it ______ b) see it and hold it ______ c) do it without difficulty"
+              "a) obtain it",
+              "b) see it and hold it",
+              "c) do it without difficulty"
             ],
             "type": "mcq",
             "skill": "detail",
@@ -13962,13 +14338,13 @@ window.BOOK = [
     "rawTitle": "THE OZONE LAYER",
     "bookPage": "219–220",
     "paragraphs": [
-      "The end of the human race cannot be put before the interests of aerosol manufacturers. This important decision was reached by the top brains of twenty-four countries in Montreal this September. It was a historic decision, because, for the first time, governments from 5 different countries all over the world put aside political and national differences to ensure that pollution does not bring disaster on the multinational companies which are causing il.",
-      "In 1985, a hole the size of the United States appeared in the ozone layer above the Antarctic. Without the ozone layer, more UV-B rays 10 from the sun penetrate the atmosphere with various inconvenient results, such as a massive increase in skin cancers, reduced crop productivity, depletion of fish stocks, and climate changes resulting in floods and famine.",
-      "The scientists rushed to the conclusion, over the next few years, that 15 the depletion of the ozone layer was due to chemicals known as chlorofluorocarbons, or CFCs, which are used in such things as aerosols, hamburger packaging and refrigerators.",
-      "Most scientists agree that a reduction of 85 per cent in CFC emissions is needed immediately - just to stabilise conditions. In 20 Montreal, however, the top brains from twenty-four countries decided on a reduction of only 50 per cent, and then not until 1998.",
+      "The end of the human race cannot be put before the interests of aerosol manufacturers. This important decision was reached by the top brains of twenty-four countries in Montreal this September. It was a historic decision, because, for the first time, governments from different countries all over the world put aside political and national differences to ensure that pollution does not bring disaster on the multinational companies which are causing il.",
+      "In 1985, a hole the size of the United States appeared in the ozone layer above the Antarctic. Without the ozone layer, more UV-B rays from the sun penetrate the atmosphere with various inconvenient results, such as a massive increase in skin cancers, reduced crop productivity, depletion of fish stocks, and climate changes resulting in floods and famine.",
+      "The scientists rushed to the conclusion, over the next few years, that the depletion of the ozone layer was due to chemicals known as chlorofluorocarbons, or CFCs, which are used in such things as aerosols, hamburger packaging and refrigerators.",
+      "Most scientists agree that a reduction of 85 per cent in CFC emissions is needed immediately - just to stabilise conditions. In Montreal, however, the top brains from twenty-four countries decided on a reduction of only 50 per cent, and then not until 1998.",
       "Moreover, they were talking only about consumption of CFCs. In fact, they've actually agreed to let the big companies increase their production of CFCs.",
-      "25 ______ I'm sorry, I'd better repeat that. Faced with the extinction of the human race by depletion of the ozone layer owing to the manufacture of CFCs, the top brains of twenty-four countries agreed to increase the production of CFCs.",
-      "But who cares? As the Secretary of the Interior of the United States 30 put it, 'So what if the ozone layer does go? We'll all just have to wear hats, dark glasses and barrier cream whenever we go out-of-doors.'"
+      "I'm sorry, I'd better repeat that. Faced with the extinction of the human race by depletion of the ozone layer owing to the manufacture of CFCs, the top brains of twenty-four countries agreed to increase the production of CFCs.",
+      "But who cares? As the Secretary of the Interior of the United States put it, 'So what if the ozone layer does go? We'll all just have to wear hats, dark glasses and barrier cream whenever we go out-of-doors.'"
     ],
     "footnotes": [],
     "sections": [
@@ -14117,21 +14493,22 @@ window.BOOK = [
     "bookPage": "221–223",
     "paragraphs": [
       "This is an extract from the holiday brochure of a travel agency organising tours from Great Britain to Russia.",
-      "HOW TO BOOK Our staff at the Intourist Moscow Ltd. will be pleased to help you 5 choose your holiday, make your reservation and give you any general advice you may need. It is advisable to telephone our Reservations Dept. 01-580 1221 to be sure that the holiday is not fully reserved. Bookings should be accompanied by a deposit of £35 per person, plus £11 (but £ 20 for cross-country skiing) for insurance. When we receive 10 your booking form and deposit, a confirmation will be sent to you. You will get this letter, which will finalize all the arrangements, within 7 days.",
-      "TRAVEL DOCUMENTS As soon as your account is fully paid, your air tickets, travel 15 documents, tourist visa, customs declaration form and luggage labels will be sent to you by first class post approximately 7-10 days before departure.",
-      "REDUCTIONS FOR CHILDREN For children accommodated in their parents' room, the following 20 reductions apply:",
+      "HOW TO BOOK Our staff at the Intourist Moscow Ltd. will be pleased to help you choose your holiday, make your reservation and give you any general advice you may need. It is advisable to telephone our Reservations Dept. 01-580 1221 to be sure that the holiday is not fully reserved. Bookings should be accompanied by a deposit of £35 per person, plus £11 (but £ 20 for cross-country skiing) for insurance. When we receive your booking form and deposit, a confirmation will be sent to you. You will get this letter, which will finalize all the arrangements, within 7 days.",
+      "TRAVEL DOCUMENTS As soon as your account is fully paid, your air tickets, travel documents, tourist visa, customs declaration form and luggage labels will be sent to you by first class post approximately 7-10 days before departure.",
+      "REDUCTIONS FOR CHILDREN For children accommodated in their parents' room, the following reductions apply:",
       "Aged 2-11 years included (at time of travel) - 25 %",
       "Children under 2 years of age - 50 %",
-      "(transportation cost only, food costs to be paid direct to restaurant) The extra accommodation consists of a folding bed in the parents' 25 room. We regret that it is not possible to provide cots for very young children.",
-      "SINGLE ROOMS A supplementary charge should be paid for single room accommodation. This extra payment is £9.50 per person per night. 30 Passengers travelling alone who request shared accommodation in a twin-bedded room should indicate this request on the booking form. If no one is available for shared accommodation until the date of travel the extra payment will be £4.75 per night only and we will allocate single accommodation.",
-      "VISAS 35 For a holiday in Russia, you will need a valid passport and a Russian tourist visa, which is obtainable through us. The visa is a separate document and no stamps or entries are made in your passport. We are authorised by the Consulate of Russia in London to obtain tourist visas for our customers. Our visa service fee of £4 per visa 40 includes our special daily service to the Russian Consulate, clerical work and delivery of your visa. The following documents are required to obtain your visa:",
+      "(transportation cost only, food costs to be paid direct to restaurant) The extra accommodation consists of a folding bed in the parents' room. We regret that it is not possible to provide cots for very young children.",
+      "SINGLE ROOMS A supplementary",
+      "charge should be paid for single room accommodation. This extra payment is £9.50 per person per night. Passengers travelling alone who request shared accommodation in a twin-bedded room should indicate this request on the booking form. If no one is available for shared accommodation until the date of travel the extra payment will be £4.75 per night only and we will allocate single accommodation.",
+      "VISAS For a holiday in Russia, you will need a valid passport and a Russian tourist visa, which is obtainable through us. The visa is a separate document and no stamps or entries are made in your passport. We are authorised by the Consulate of Russia in London to obtain tourist visas for our customers. Our visa service fee of £4 per visa includes our special daily service to the Russian Consulate, clerical work and delivery of your visa. The following documents are required to obtain your visa:",
       "a) 3 identical passport-size photographs, affixed to passport and",
       "application form.",
-      "45 ______ b) Clear photocopies of the first 5 pages of your passport.",
+      "b) Clear photocopies of the first 5 pages of your passport.",
       "c) Visa application form properly filled in and signed.",
       "Important:",
       "Do not send us your passport or any request for a visa until we provide you with the visa application form and detailed instructions.",
-      "50 REFUNDS A COMPLAINTS No refunds can be considered under any conditions, i.e. repayment is not possible if passengers are unable to travel. Any complaints while travelling can be made immediately to the local Intourist branch, hotel management, service bureau or to your Intourist guide. We shall do our 55 best to settle any problem to your satisfaction."
+      "REFUNDS A COMPLAINTS No refunds can be considered under any conditions, i.e. repayment is not possible if passengers are unable to travel. Any complaints while travelling can be made immediately to the local Intourist branch, hotel management, service bureau or to your Intourist guide. We shall do our best to settle any problem to your satisfaction."
     ],
     "footnotes": [],
     "sections": [
@@ -14186,21 +14563,29 @@ window.BOOK = [
             "id": "4",
             "q": "To 'allocate' (line 33) probably means to ______ .",
             "options": [
-              "a) travel alone b) share c) ask for d) give"
+              "a) travel alone",
+              "b) share",
+              "c) ask for",
+              "d) give"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "5",
             "q": "Line 43, 'affixed' probably means ______ .",
             "options": [
-              "a) delivered b) obtained c) signed d) attached"
+              "a) delivered",
+              "b) obtained",
+              "c) signed",
+              "d) attached"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "d"
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "6",
@@ -14367,9 +14752,9 @@ window.BOOK = [
     "rawTitle": "THE CONSUMER SOCIETY",
     "bookPage": "224",
     "paragraphs": [
-      "Everyone wants the best for a baby. A mother wants her baby to have the best in the way of food, toilet preparations (baby lotions, etc.), clothing and equipment. Most of the time she fails to use her common-sense when it comes to buying for a baby, especially the first 5 one. Far more is spent on buying prams, push-chairs, special milk, and special powders and lotions for small babies than is necessary. Manufacturers and advertisers recognise this, and exploit it to the full. They take advantage of this weakness of a mother and in this way try to increase their sales as much as possible.",
-      "10 The child himself watches television, a particularly strong influence on small children. He finds television commercials and children's programmes equally attractive and is affected by the suggestions and guidance of both. Early in life the child begins to feel that if something is said on television it must be true.",
-      "15 For this reason, most Christmas present advertising, and advertising for sweets, cereals, food, washing powders, is geared to children because of the effect their repeated demands can have on their mothers. By exercising choice in this way, thev become consumers at an early age and it is likely that choosing and buying goods and services will 20 remain an important part of their future lives."
+      "Everyone wants the best for a baby. A mother wants her baby to have the best in the way of food, toilet preparations (baby lotions, etc.), clothing and equipment. Most of the time she fails to use her common-sense when it comes to buying for a baby, especially the first one. Far more is spent on buying prams, push-chairs, special milk, and special powders and lotions for small babies than is necessary. Manufacturers and advertisers recognise this, and exploit it to the full. They take advantage of this weakness of a mother and in this way try to increase their sales as much as possible.",
+      "The child himself watches television, a particularly strong influence on small children. He finds television commercials and children's programmes equally attractive and is affected by the suggestions and guidance of both. Early in life the child begins to feel that if something is said on television it must be true.",
+      "For this reason, most Christmas present advertising, and advertising for sweets, cereals, food, washing powders, is geared to children because of the effect their repeated demands can have on their mothers. By exercising choice in this way, thev become consumers at an early age and it is likely that choosing and buying goods and services will remain an important part of their future lives."
     ],
     "footnotes": [],
     "sections": [
@@ -14425,11 +14810,15 @@ window.BOOK = [
             "id": "1",
             "q": "Line 16, to be 'geared to' probably means to be ______ .",
             "options": [
-              "a) chosen by ______ b) designed for c) advertised for d) consumed by"
+              "a) chosen by",
+              "b) designed for",
+              "c) advertised for",
+              "d) consumed by"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -14462,16 +14851,29 @@ window.BOOK = [
     "rawTitle": "THE ELIZABETHAN GRAMMAR SCHOOL",
     "bookPage": "225–227",
     "paragraphs": [
-      "Schoolchildren have always ______ Timetable grumbled about having to go to school, 6.00 - 9.00 Lessons but they have an easy life today",
-      "9.00-9.15 Break compared to their ancestors in",
-      "9.15- 11.15 Lessons 5 Shakespeare's time. In those days, as",
-      "11.15- 1.00 Lunch Break the timetable for a typical Elizabethan grammar school indicates, children 1.00-3.00 Lessons used to get up very early to be in their 3.00-3.15 Break places in class in time for the first",
-      "3.15-5.30 Lessons 10 lesson at six o'clock. During the day",
-      "5.30 ______ Prayers they had three breaks, but altogether they spent over nine hours a day at their lessons, six days a week, including Saturdays, and had only one afternoon off for games. To us, it seems incredible that teachers found it necessary to justify the rest 15 periods to parents, who often thought they were a waste of time!",
-      "When they first went to school, children were taught to read, write and count. But in later years teachers used to devote almost all the time to two subjects, Latin and rhetoric, the art of self-expression in one's own language. Modern educationalists and today's children would have 20 been horrified by not only the monotony of the teaching method but also the competitive nature of the school and its discipline.",
-      "Teachers encouraged children to arrive on time in the morning. When they arrived, the teacher would place the first students who came to class at the front seats and the last who came had to sit at the back of 25 the class. But the children used to change places in the course of each day, because those who failed to answer a question were sent to the back. Discipline was a controversial subject among teachers, but the argument was not about whether children should be physically punished, as it has been in recent years, but about how often they 30 should be beaten and for what reasons.",
-      "We do not know for certain what Shakespeare, the most remarkable pupil of one of these schools, thought about the subject. In one of his plays, however, he has a Latin lesson, where the pupil, a small boy called William, shows more common-sense and imagination than the 35 teacher. According to his friend, Ben Jonson, Shakespeare was not very good at Latin or Greek. Jonson does not say anything about Shakespeare's performance in rhetoric classes, but he must have been exceptional at rhetoric. Nevertheless, he would surely have been happier in a modern school, where children are encouraged to develop 40 their gifts for self-expression, instead of learning all the names of the",
-      "rhetorical techniques by heart."
+      "Schoolchildren",
+      "have",
+      "always",
+      "Timetable grumbled about having to go to school,",
+      "6.00 - 9.00",
+      "Lessons but they have an easy life today",
+      "9.00-9.15",
+      "Break compared to their ancestors in",
+      "9.15- 11.15",
+      "Lessons Shakespeare's time. In those days, as",
+      "11.15- 1.00",
+      "Lunch Break the timetable for a typical Elizabethan grammar school indicates, children",
+      "1.00-3.00",
+      "Lessons used to get up very early to be in their",
+      "3.00-3.15",
+      "Break places in class in time for the first",
+      "3.15-5.30",
+      "Lessons lesson at six o'clock. During the day",
+      "5.30",
+      "Prayers they had three breaks, but altogether they spent over nine hours a day at their lessons, six days a week, including Saturdays, and had only one afternoon off for games. To us, it seems incredible that teachers found it necessary to justify the rest periods to parents, who often thought they were a waste of time!",
+      "When they first went to school, children were taught to read, write and count. But in later years teachers used to devote almost all the time to two subjects, Latin and rhetoric, the art of self-expression in one's own language. Modern educationalists and today's children would have been horrified by not only the monotony of the teaching method but also the competitive nature of the school and its discipline.",
+      "Teachers encouraged children to arrive on time in the morning. When they arrived, the teacher would place the first students who came to class at the front seats and the last who came had to sit at the back of the class. But the children used to change places in the course of each day, because those who failed to answer a question were sent to the back. Discipline was a controversial subject among teachers, but the argument was not about whether children should be physically punished, as it has been in recent years, but about how often they should be beaten and for what reasons.",
+      "We do not know for certain what Shakespeare, the most remarkable pupil of one of these schools, thought about the subject. In one of his plays, however, he has a Latin lesson, where the pupil, a small boy called William, shows more common-sense and imagination than the teacher. According to his friend, Ben Jonson, Shakespeare was not very good at Latin or Greek. Jonson does not say anything about Shakespeare's performance in rhetoric classes, but he must have been exceptional at rhetoric. Nevertheless, he would surely have been happier in a modern school, where children are encouraged to develop their gifts for self-expression, instead of learning all the names of the rhetorical techniques by heart."
     ],
     "footnotes": [],
     "sections": [
@@ -14490,35 +14892,43 @@ window.BOOK = [
             "id": "1",
             "q": "Line 32, 'the subject' refers to ______ .",
             "options": [
-              "a) the Latin lesson ______ c) being a remarkable student",
-              "b) discipline ______ d) having common-sense and imagination"
+              "a) the Latin lesson",
+              "c) being a remarkable student",
+              "b) discipline",
+              "d) having common-sense and imagination"
             ],
             "type": "mcq",
             "skill": "reference",
             "answerText": "b",
-            "answer": 1
+            "answer": 2
           },
           {
             "id": "2",
             "q": "When you grumble (line 2) about something, you ______ .",
             "options": [
-              "a) have to do it ______ c) complain about it",
-              "b) find it easy to do ______ d) compare it to something else"
+              "a) have to do it",
+              "c) complain about it",
+              "b) find it easy to do",
+              "d) compare it to something else"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "3",
             "q": "A 'controversial' (line 27) subject is one which ______ .",
             "options": [
-              "a) punishes children ______ c) causes discussion",
-              "b) everybody agrees on ______ d) causes discipline problems"
+              "a) punishes children",
+              "c) causes discussion",
+              "b) everybody agrees on",
+              "d) causes discipline problems"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "4",
@@ -14801,9 +15211,9 @@ window.BOOK = [
     "paragraphs": [
       "Three people talk about their experiences of 'phobias'.",
       "The phone rang at midnight. There was a frantic voice on the other end. \"I know it's late. But it's urgent. Please come round.\" My friend was standing miserably in the hallway of her flat, pointing towards a closed door. \"It's in there, please do something, but be careful, it's 5 really large.\" I opened the bathroom door carefully not knowing what to expect, and there was a peaceful little spider in her bath.",
-      "\"Going up in the lift doesn't worry me, but some of our offices have large windows and I feel as if the ground is coming up towards me, making me want to jump. I tried explaining my fear of height to another 10 girl in the office, but she laughed at me and told me not to be so silly. I know it's silly but I can't help it. I'll do anything to avoid going into those offices -1 even stayed at home once because I didn't want to go to a meeting in there.\"",
-      "\"I wasn't at all afraid of flying at that age, but I remember that it was a very bad flight. There was lots of turbulence; even the cabin crew 15 were falling about. I was frightened for the whole-journey.",
-      "If I look up and see a plane and think about flying, my heart starts beating faster. When I'm actually on a plane, I feel sick and physically stop myself from standing up and screaming. The only way I can cope with it is to pretend it's not happening to me. I sit rigid, next to the 20 aisle, staring at the seat in front. I can't look out of the window. I count the number of seats - anything to avoid acknowledging the fact that I'm flying. It's so unnatural to be thousands of metres up with all that open space around you.\""
+      "\"Going up in the lift doesn't worry me, but some of our offices have large windows and I feel as if the ground is coming up towards me, making me want to jump. I tried explaining my fear of height to another girl in the office, but she laughed at me and told me not to be so silly. I know it's silly but I can't help it. I'll do anything to avoid going into those offices -1 even stayed at home once because I didn't want to go to a meeting in there.\"",
+      "\"I wasn't at all afraid of flying at that age, but I remember that it was a very bad flight. There was lots of turbulence; even the cabin crew were falling about. I was frightened for the whole-journey.",
+      "If I look up and see a plane and think about flying, my heart starts beating faster. When I'm actually on a plane, I feel sick and physically stop myself from standing up and screaming. The only way I can cope with it is to pretend it's not happening to me. I sit rigid, next to the aisle, staring at the seat in front. I can't look out of the window. I count the number of seats - anything to avoid acknowledging the fact that I'm flying. It's so unnatural to be thousands of metres up with all that open space around you.\""
     ],
     "footnotes": [],
     "sections": [
@@ -14897,7 +15307,8 @@ window.BOOK = [
               "d) he stands up and screams"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "»"
           }
         ]
       }
@@ -14910,8 +15321,8 @@ window.BOOK = [
     "rawTitle": "THE HAUNTED HOUSE",
     "bookPage": "232–233",
     "paragraphs": [
-      "Although the house needed decoration and repair, the Longs decided to buy it. It was rather big, the price was very low and it was in the centre of London. Both Mr. and Mrs. Long had jobs in the city, so this was important. There was also a good school nearby for their 5 six-year-old daughter, Jane, to go to. Some time later, they learnt about the owner of the house and the terrible things that happened there.",
-      "The first sign of trouble came just before they moved in. The workmen who did the redecoration refused to work in the house after dark. \"I'm frightened\", one of them said. Then, when the Longs started 10 living in the house, they noticed that the rooms were cold, even though it was the middle of a warm summer. Their daughter began waking up in the middle of the night, screaming. She said she could hear strange voices and that they belonged to dead people. The voices told her that somebody had killed them in the house and buried their bodies in the 15 garden. \"At first we thought she was just having nightmares, but then my husband and I heard strange noises, as well, \"Mrs. Long says. Sometimes, they both heard more than just strange noises. \"One night, just before George and I went to bed, we heard a woman's voice that seemed to come from nowhere. It said only a few words, 'No, no! 20 Stop!' But we both heard it very clearly\", Mrs. Long says. Shortly after this, Mrs. Long learnt from a neighbour more about the history of the house. It once belonged to Gordon Taplow, who hanged himself in prison. They say that he murdered three women in the kitchen of the house and dismembered their bodies. Then he buried the various pieces 25 of the bodies in different parts of the garden. After his arrest and death in 1959, many people bought and sold the house several times, but nobody ever lived in it for very long. Months, and even years, passed without anybody living in it at all. Mr. and Mrs. Long think that they know the reason for this. \"Although nobody has found the bodies of 30 the three women in the garden, he must have buried them somewhere. Therefore the house is haunted by their ghosts. My husband and i are not superstitious but what other possible explanation is there?\""
+      "Although the house needed decoration and repair, the Longs decided to buy it. It was rather big, the price was very low and it was in the centre of London. Both Mr. and Mrs. Long had jobs in the city, so this was important. There was also a good school nearby for their six-year-old daughter, Jane, to go to. Some time later, they learnt about the owner of the house and the terrible things that happened there.",
+      "The first sign of trouble came just before they moved in. The workmen who did the redecoration refused to work in the house after dark. \"I'm frightened\", one of them said. Then, when the Longs started living in the house, they noticed that the rooms were cold, even though it was the middle of a warm summer. Their daughter began waking up in the middle of the night, screaming. She said she could hear strange voices and that they belonged to dead people. The voices told her that somebody had killed them in the house and buried their bodies in the garden. \"At first we thought she was just having nightmares, but then my husband and I heard strange noises, as well, \"Mrs. Long says. Sometimes, they both heard more than just strange noises. \"One night, just before George and I went to bed, we heard a woman's voice that seemed to come from nowhere. It said only a few words, 'No, no! Stop!' But we both heard it very clearly\", Mrs. Long says. Shortly after this, Mrs. Long learnt from a neighbour more about the history of the house. It once belonged to Gordon Taplow, who hanged himself in prison. They say that he murdered three women in the kitchen of the house and dismembered their bodies. Then he buried the various pieces of the bodies in different parts of the garden. After his arrest and death in 1959, many people bought and sold the house several times, but nobody ever lived in it for very long. Months, and even years, passed without anybody living in it at all. Mr. and Mrs. Long think that they know the reason for this. \"Although nobody has found the bodies of the three women in the garden, he must have buried them somewhere. Therefore the house is haunted by their ghosts. My husband and i are not superstitious but what other possible explanation is there?\""
     ],
     "footnotes": [],
     "sections": [
@@ -14947,7 +15358,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "The Long family wanted to buy the house because '",
+            "q": "The Long family wanted to buy the house because ______ '",
             "options": [
               "a) Jane didn't want to go to school",
               "b) it needed decoration and repair",
@@ -15073,7 +15484,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -15210,11 +15623,11 @@ window.BOOK = [
     "bookPage": "236–237",
     "paragraphs": [
       "Acid rain is one of the most serious problems for the environment. It is caused mainly by power plants that bum coal to produce electricity. The smoke from these power stations contain high levels of sulphur dioxide and nitrogen oxide, which mix with the moisture in the air and 5 fall to the soil in the form of rain or snow.",
-      "Acid rain causes damage to buildings, farms and fisheries, forests and lakes and to human health. The British government has done little to reduce the damage caused by acid rain in the last few years. This damage costs the European Community more than $12 billion every 10 year. Environmentalists have discovered that Britain is responsible for the greatest amount of European air pollution, but the government has only recently decided to take any action.",
-      "When acid rain falls onto soil, it absorbs the aluminium from the soil and carries il into rivers and lakes. In June 1988, a report in The 15 Observer suggested a connection between senile dementia, weakness of mind, and aluminium in drinking water in many parts of England and Wales.",
-      "When it falls onto plants (including trees), acid rain causes chemical imbalances, resulting in death. In 1985, a survey by the Friends of the 20 Earth discovered that more than two thirds of the trees examined had suffered from the effects of acid rain.",
-      "Britain, and especially the Central Electricity Generating Board (CEGB), is the largest single polluter of European air. The power stations around Selby give off more sulphur than Portugal, Norway, 25 Ireland and Switzerland together. According to the Friends of the Earth, more than 70 percent of British sulphur emissions fall outside Britain because of the air movements from the British Isles to continental Europe. This is one of the reasons for the acid rain in Europe.",
-      "Other European nations have seen the damage and have started to 30 act. They have formed a club which is trying to reduce the sulphur emissions by 30 per cent by the year 1997. Britain, however, has constantly refused to join this club although the ost of the reduction would only be about £2 billion over ten years. If ne government does not take action very soon, there will be a crisis in the European ecology 35 in the near future."
+      "Acid rain causes damage to buildings, farms and fisheries, forests and lakes and to human health. The British government has done little to reduce the damage caused by acid rain in the last few years. This damage costs the European Community more than $12 billion every year. Environmentalists have discovered that Britain is responsible for the greatest amount of European air pollution, but the government has only recently decided to take any action.",
+      "When acid rain falls onto soil, it absorbs the aluminium from the soil and carries il into rivers and lakes. In June 1988, a report in The Observer suggested a connection between senile dementia, weakness of mind, and aluminium in drinking water in many parts of England and Wales.",
+      "When it falls onto plants (including trees), acid rain causes chemical imbalances, resulting in death. In 1985, a survey by the Friends of the Earth discovered that more than two thirds of the trees examined had suffered from the effects of acid rain.",
+      "Britain, and especially the Central Electricity Generating Board (CEGB), is the largest single polluter of European air. The power stations around Selby give off more sulphur than Portugal, Norway, Ireland and Switzerland together. According to the Friends of the Earth, more than 70 percent of British sulphur emissions fall outside Britain because of the air movements from the British Isles to continental Europe. This is one of the reasons for the acid rain in Europe.",
+      "Other European nations have seen the damage and have started to act. They have formed a club which is trying to reduce the sulphur emissions by 30 per cent by the year 1997. Britain, however, has constantly refused to join this club although the ost of the reduction would only be about £2 billion over ten years. If ne government does not take action very soon, there will be a crisis in the European ecology in the near future."
     ],
     "footnotes": [],
     "sections": [
@@ -15390,11 +15803,11 @@ window.BOOK = [
     "rawTitle": "FOOD ADDITIVES",
     "bookPage": "238–239",
     "paragraphs": [
-      "Our bodies depend on the food we eat to function normally. But how many of us know what we are eating? We might think, for example, that a packet of vegetable soup only contains dried vegetables. However, this is not the case. It also contains additives. These are put 5 into food for a number of reasons, and are grouped according to what they do.",
-      "There are four main groups: preservatives, which prevent the growth of micro-organisms which would spoil the taste or make the food dangerous to eat; anti-oxidants, which stop the food from becoming 10 spoiled as a result of contact with air; stabilisers and emulsifiers, both of which make sure that the ingredients mix and do not separate out again; and colouring agents which colour the food in order to make it look more attractive.",
-      "A typical packet or tin of vegetable soup will contain additives from 15 all these groups. And it's not just packaged convenience foods that contain additives. Cheese, carbonated or fizzy drinks, margarine, biscuits, jam, tinned fish also contain them. In fact, any factory-made food does so.",
-      "In several countries, the use of food additives is controlled by 20 government regulations. The UK list of permitted additives is based on a list produced by the European Community (EC). Additives on the EC list are generally assumed to be safe to use. However, some people have expressed doubts about the safety of some of them, and some are not allowed in the United States. This is sufficient cause for concern, 25 particularly when we consider that small amounts of additives soon add up. (It is estimated that each member of the British population eats between three and seven kilograms of additives per year.) Is it right that potentially harmful substances are put into our food without our knowledge?",
-      "30 ______ From the point of view of the health of the consumer, the answer appears obvious, but ending the use of additives would have far-reaching effects. It would mean only eating fresh, locally produced food. People would have to spend much more *ime in the kitchen as there would no longer be such a thing as supermarket convenience 35 food. This would not be acceptable to many consumers iuid certainly not to the convenience food manufacturers. So it seems that additives are here to stay."
+      "Our bodies depend on the food we eat to function normally. But how many of us know what we are eating? We might think, for example, that a packet of vegetable soup only contains dried vegetables. However, this is not the case. It also contains additives. These are put into food for a number of reasons, and are grouped according to what they do.",
+      "There are four main groups: preservatives, which prevent the growth of micro-organisms which would spoil the taste or make the food dangerous to eat; anti-oxidants, which stop the food from becoming spoiled as a result of contact with air; stabilisers and emulsifiers, both of which make sure that the ingredients mix and do not separate out again; and colouring agents which colour the food in order to make it look more attractive.",
+      "A typical packet or tin of vegetable soup will contain additives from all these groups. And it's not just packaged convenience foods that contain additives. Cheese, carbonated or fizzy drinks, margarine, biscuits, jam, tinned fish also contain them. In fact, any factory-made food does so.",
+      "In several countries, the use of food additives is controlled by government regulations. The UK list of permitted additives is based on a list produced by the European Community (EC). Additives on the EC list are generally assumed to be safe to use. However, some people have expressed doubts about the safety of some of them, and some are not allowed in the United States. This is sufficient cause for concern, particularly when we consider that small amounts of additives soon add up. (It is estimated that each member of the British population eats between three and seven kilograms of additives per year.) Is it right that potentially harmful substances are put into our food without our knowledge?",
+      "From the point of view of the health of the consumer, the answer appears obvious, but ending the use of additives would have far-reaching effects. It would mean only eating fresh, locally produced food. People would have to spend much more *ime in the kitchen as there would no longer be such a thing as supermarket convenience food. This would not be acceptable to many consumers iuid certainly not to the convenience food manufacturers. So it seems that additives are here to stay."
     ],
     "footnotes": [],
     "sections": [
@@ -15512,10 +15925,10 @@ window.BOOK = [
     "rawTitle": "HOLIDAYS",
     "bookPage": "240–241",
     "paragraphs": [
-      "More than 300 million people go abroad for their holidays each year, and most of them prefer spending less on food and clothes than on holidays. Choosing the ideal holiday is not always easy, but today there is a wide range of choice, and it is easy to find something to suit your 5 taste and pocket.",
-      "Some people like planning their holiday independently. Others find making arrangements on their own difficult, so they prefer to book a package tour. It depends on where you are going, how much money you have and whether you are travelling alone or with friends and 10 family.",
-      "The obvious advantage of a package holiday is that it is simple to organise. You book the holiday through a travel agent, and transport and accommodation are all arranged for you. You don't have to worry about how you will get there or where you will stay. All you have to do 15 is pay the bill. If you take an independent holiday, on the other hand, you can spend a lot of time and money checking complicated timetables, chasing - looking for - cheap flights and trying to make hotel reservations in a language you can't even speak. In addition, package holidays are often incredibly cheap. For the price of a good dress, you 20 can have a fifteen-day holiday in a holiday resort abroad, including accommodation, meals and air travel. A similar independent holiday can cost you much more.",
-      "However, planning your own holiday has several advantages. You are free to choose where and when you want to go, how you want to 25 travel, and how long you want to stay. You can avoid the large holiday resorts which are often crowded with holidaymakers on package tours. You can eat the food of the region at reasonable prices at local restaurants instead of the international dishes that they serve in holiday resorts. Moreover, although package holidays are usually cheap, they 30 are not always cheaper. If you are willing to take a little trouble, you may be able to save money by organising a foreign holiday yourself."
+      "More than 300 million people go abroad for their holidays each year, and most of them prefer spending less on food and clothes than on holidays. Choosing the ideal holiday is not always easy, but today there is a wide range of choice, and it is easy to find something to suit your taste and pocket.",
+      "Some people like planning their holiday independently. Others find making arrangements on their own difficult, so they prefer to book a package tour. It depends on where you are going, how much money you have and whether you are travelling alone or with friends and family.",
+      "The obvious advantage of a package holiday is that it is simple to organise. You book the holiday through a travel agent, and transport and accommodation are all arranged for you. You don't have to worry about how you will get there or where you will stay. All you have to do is pay the bill. If you take an independent holiday, on the other hand, you can spend a lot of time and money checking complicated timetables, chasing - looking for - cheap flights and trying to make hotel reservations in a language you can't even speak. In addition, package holidays are often incredibly cheap. For the price of a good dress, you can have a fifteen-day holiday in a holiday resort abroad, including accommodation, meals and air travel. A similar independent holiday can cost you much more.",
+      "However, planning your own holiday has several advantages. You are free to choose where and when you want to go, how you want to travel, and how long you want to stay. You can avoid the large holiday resorts which are often crowded with holidaymakers on package tours. You can eat the food of the region at reasonable prices at local restaurants instead of the international dishes that they serve in holiday resorts. Moreover, although package holidays are usually cheap, they are not always cheaper. If you are willing to take a little trouble, you may be able to save money by organising a foreign holiday yourself."
     ],
     "footnotes": [],
     "sections": [
@@ -15673,7 +16086,7 @@ window.BOOK = [
     "rawTitle": "BODY LANGUAGE",
     "bookPage": "242–243",
     "paragraphs": [
-      "Perhaps the most surprising theory to come out of kinesics, the study of body movement, was suggested by Professor Ray Birdwhistell. He believes that physical appearance is often culturally programmed. In other words, we learn our looks - we are not bom with 5 them. A baby has generally unformed facial features, i.e. eyes, mouth, nose and chin. A baby, according to Birdwhistell, learns where to set his features by looking at those around - family and friends. This helps explain why the people of some regions of the United States look so much alike. New Englanders or Southerners have common facial 10 characteristics that cannot be explained by genetics. The exact shape of the mouth is not determined at birth, it is learned later. In fact, the final shape of the mouth is not formed until permanent teeth are set. A husband and wife together for a long time often come to look quite alike. We learn our looks from those around us. This is perhaps why in 15 a single country there are areas where people smile more than those in other areas. In the United States, for example, the Southerners smile frequently. In New England they smile less and in the western part of New York State even less. People on Madison Avenue, New York, smile less than those on Peachtree Street in Atlanta, Georgia. Therefore, 20 many Southerners find cities such as New York cold and unfriendly."
+      "Perhaps the most surprising theory to come out of kinesics, the study of body movement, was suggested by Professor Ray Birdwhistell. He believes that physical appearance is often culturally programmed. In other words, we learn our looks - we are not bom with them. A baby has generally unformed facial features, i.e. eyes, mouth, nose and chin. A baby, according to Birdwhistell, learns where to set his features by looking at those around - family and friends. This helps explain why the people of some regions of the United States look so much alike. New Englanders or Southerners have common facial characteristics that cannot be explained by genetics. The exact shape of the mouth is not determined at birth, it is learned later. In fact, the final shape of the mouth is not formed until permanent teeth are set. A husband and wife together for a long time often come to look quite alike. We learn our looks from those around us. This is perhaps why in a single country there are areas where people smile more than those in other areas. In the United States, for example, the Southerners smile frequently. In New England they smile less and in the western part of New York State even less. People on Madison Avenue, New York, smile less than those on Peachtree Street in Atlanta, Georgia. Therefore, many Southerners find cities such as New York cold and unfriendly."
     ],
     "footnotes": [],
     "sections": [
@@ -15734,7 +16147,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "F2.T3.F4.F",
+            "answerText": "F",
             "answer": 1
           },
           {
@@ -15745,7 +16158,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "3",
@@ -15755,7 +16170,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "4",
@@ -15765,7 +16182,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "1",
@@ -15776,7 +16195,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "F2.T3.F4.F",
+            "answerText": "F",
             "answer": 1
           },
           {
@@ -15787,7 +16206,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           }
         ]
       },
@@ -15806,9 +16227,9 @@ window.BOOK = [
     "rawTitle": "COMPUTERS IN THE MODERN WORLD",
     "bookPage": "243–244",
     "paragraphs": [
-      "The computer is a fairly new invention, but it has already become very important in the modern world, especially in government, science, business, and education. Since computers are very efficient, schools, banks and other organisations use them for many kinds of work in 5 which speed is essential.",
-      "For example, banks often use computers to monitor accounts. In many city banks, computers keep all the records of customers' deposits and withdrawals. Customers can also do their banking ât any time of the day, thanks to computers. They can go to an outside window where 10 they punch a code number on a computer. The computer will take care of their deposit or withdrawal. If they are depositing, they put their money in an envelope and insert it in the machine. If the customer is withdrawing, the machine will return money in an envelope. Customers can pay bills without going to the bank since the computers in banks 15 can communicate with computers in other places. People find it more convenient than having to carry cash or cheques with them when they go shopping. When the customer buys something at a store, the computer can immediately subtract money from the customer's bank account and add it to the store's account.",
-      "20 ______ Computers help us in other areas, too. They help scientists do many experiments. Because of computers, we have made progress in many areas, such as health care, communications systems, business management, and space exploration. Large hotels, airlines, and other businesses use computers too to control reservations, keep records, pay 25 employees and compute bills.",
+      "The computer is a fairly new invention, but it has already become very important in the modern world, especially in government, science, business, and education. Since computers are very efficient, schools, banks and other organisations use them for many kinds of work in which speed is essential.",
+      "For example, banks often use computers to monitor accounts. In many city banks, computers keep all the records of customers' deposits and withdrawals. Customers can also do their banking ât any time of the day, thanks to computers. They can go to an outside window where they punch a code number on a computer. The computer will take care of their deposit or withdrawal. If they are depositing, they put their money in an envelope and insert it in the machine. If the customer is withdrawing, the machine will return money in an envelope. Customers can pay bills without going to the bank since the computers in banks can communicate with computers in other places. People find it more convenient than having to carry cash or cheques with them when they go shopping. When the customer buys something at a store, the computer can immediately subtract money from the customer's bank account and add it to the store's account.",
+      "Computers help us in other areas, too. They help scientists do many experiments. Because of computers, we have made progress in many areas, such as health care, communications systems, business management, and space exploration. Large hotels, airlines, and other businesses use computers too to control reservations, keep records, pay employees and compute bills.",
       "In fact, computers are more efficient today than ever before, and it is difficult to imagine the world without them. But it is very easy to predict the importance of these 'thinking machines' in the future."
     ],
     "footnotes": [],
@@ -15944,12 +16365,12 @@ window.BOOK = [
     "rawTitle": "THE COMPUTER",
     "bookPage": "245–246",
     "paragraphs": [
-      "The automatic electronic digital computer is a machine that utilizes electronic circuits to manipulate data expressed in a symbolic form according to specific rules in a predetermined but self-directed way. In brief, it is a machine which uses electronic circuits to handle symbolic 5 data. However, even this simplified definition is somewhat hard to absorb as a whole so let's look at its individual parts to understand it better.",
-      "First of all, the computer is a machine. This means that it is inanimate. As it is non-living, it requires an outside power source and 10 without this source it stops working. This also means it can perform only those activities for which the basic capabilities have been specifically designed into the machine. In other words, it is limited to its designed capabilities and the directions given to it. If separated from its outside power source, it ceases to function.",
-      "15 ______ Second, it is automatic. This means that once started, it continues to run without outside interference. Third, it is electronic; that is, it is made up of electronic circuits and runs on electrical energy.",
-      "Fourth, the computer is a symbol manipulator. It manipulates data, not physical entities. These data are represented as electronic impulses 20 within the machine. These electronic signals are combined to form number (digital) representations of data. Electronic devices are two-state devices. For example, a switch is either on or off, a spot on the surface of a magnetic tape is either magnetized or not magnetized. Therefore, it seems natural and reasonable to use the base 2 or binary number system 25 as the basic data-representation method in the computer. Only two digits exist in the binary number system, 0 (zero) and 1 (one). They can easily be matched to the two states of the electronic devices. Combinations of 0's and l's can be used to represent non-numeric data as well as numeric data.",
-      "Fifth, the computer must follow specific rules in manipulating data. 30 These rules are, in the main, the rules of Boolean algebra. That is, the computer can perform only the processes of addition, subtraction, multiplication, division, and comparison in addition to data transfer between components. Sixth, the computer must follow a predetermined sequence of processes. That is, someone (the programmer) must 35 prepare a programme for the computer to follow.",
-      "Finally, the computer can follow the predetermined sequence in a self-directed way. It can store the programme within its own memory and then follow it through under its own direction, without outside guidance. That is, the computer can be made, in effect, to learn a 40 process, store the instructions in its memory, and follow them through, unaided by further supervision and direction. This stored-programme characteristic is what differentiates the computer from other data processing machines. The instructions are stored in the memory and the 45 memory is accessible to a user. Since the memory is within reach of the user, the instructions can be changed easily. The computer can thus be given the ability to handle many different jobs. It is much more flexible than the \"programmable\" accounting machines because its programmes are a sequence of logic and arithmetic operations."
+      "The automatic electronic digital computer is a machine that utilizes electronic circuits to manipulate data expressed in a symbolic form according to specific rules in a predetermined but self-directed way. In brief, it is a machine which uses electronic circuits to handle symbolic data. However, even this simplified definition is somewhat hard to absorb as a whole so let's look at its individual parts to understand it better.",
+      "First of all, the computer is a machine. This means that it is inanimate. As it is non-living, it requires an outside power source and without this source it stops working. This also means it can perform only those activities for which the basic capabilities have been specifically designed into the machine. In other words, it is limited to its designed capabilities and the directions given to it. If separated from its outside power source, it ceases to function.",
+      "Second, it is automatic. This means that once started, it continues to run without outside interference. Third, it is electronic; that is, it is made up of electronic circuits and runs on electrical energy.",
+      "Fourth, the computer is a symbol manipulator. It manipulates data, not physical entities. These data are represented as electronic impulses within the machine. These electronic signals are combined to form number (digital) representations of data. Electronic devices are two-state devices. For example, a switch is either on or off, a spot on the surface of a magnetic tape is either magnetized or not magnetized. Therefore, it seems natural and reasonable to use the base 2 or binary number system as the basic data-representation method in the computer. Only two digits exist in the binary number system, 0 (zero) and 1 (one). They can easily be matched to the two states of the electronic devices. Combinations of 0's and l's can be used to represent non-numeric data as well as numeric data.",
+      "Fifth, the computer must follow specific rules in manipulating data. These rules are, in the main, the rules of Boolean algebra. That is, the computer can perform only the processes of addition, subtraction, multiplication, division, and comparison in addition to data transfer between components. Sixth, the computer must follow a predetermined sequence of processes. That is, someone (the programmer) must prepare a programme for the computer to follow.",
+      "Finally, the computer can follow the predetermined sequence in a self-directed way. It can store the programme within its own memory and then follow it through under its own direction, without outside guidance. That is, the computer can be made, in effect, to learn a process, store the instructions in its memory, and follow them through, unaided by further supervision and direction. This stored-programme characteristic is what differentiates the computer from other data processing machines. The instructions are stored in the memory and the 45 memory is accessible to a user. Since the memory is within reach of the user, the instructions can be changed easily. The computer can thus be given the ability to handle many different jobs. It is much more flexible than the \"programmable\" accounting machines because its programmes are a sequence of logic and arithmetic operations."
     ],
     "footnotes": [],
     "sections": [
@@ -16116,10 +16537,10 @@ window.BOOK = [
     "bookPage": "247–248",
     "paragraphs": [
       "Julia Elliott looks at television.",
-      "At any time between four in the afternoon and midnight, at least ten million viewers are sure to be watching television; this figure can even rise to 35 million at peak viewing hours. With such large numbers involved, there are those who would maintain that television is in 5 danger of becoming a national disease.",
-      "The average man or woman spends about a third of his or her life asleep, and a further third at work. The remaining third is leisure time, mostly evenings and weekends, and it is during this time that people are free to occupy themselves in any way they see fit. In our great 10 grand-fathers' days, the choice of entertainment was strictly limited, but nowadays there is an enormous variety of things to do. The vast majority of the population, though, seems to be quite content to spend their evenings goggling at the television. Even when they go out, the choice of a pub can be influenced by which one has a colour one; it is, 15 in fact, the introduction of colour that has prompted an enormous growth in the box's popularity, and there can be little likelihood of this popularity diminishing in the near future. If, then, we have to live with the monster, we must study its effects.",
-      "Firstly, the belief that the great boom in television's popularity is 20 destroying the art of conversation - a widely-held middle-class opinion - seems to be false. How many conversations does one hear prefaced with the remarks, 'Did you see so-and-so last night? Good, wasn't it!, which suggests that television has had a beneficial rather than detrimental effect on conversational habits; at least people have 25 something to talk about! Secondly, it is said to be broadening people's horizons by introducing them to new ideas and activities - ideas which may eventually lead them into new hobbies and pastimes. In the last few years, there has been a vast increase in educational programmes, from the more serious Open University, to Yoga and the joys of 30 amateur gardening. Already, then, people have a lot to thank the small screen for, and in all probability the future will see many more grateful viewers who have discovered new pursuits through the telly's inventive genius.",
-      "Television, the most important invention of the twentieth century, is 35 bound to be exerting a major influence in the life of the modern man. That it will also continue to grow in popularity as the years go by is virtually certain."
+      "At any time between four in the afternoon and midnight, at least ten million viewers are sure to be watching television; this figure can even rise to 35 million at peak viewing hours. With such large numbers involved, there are those who would maintain that television is in danger of becoming a national disease.",
+      "The average man or woman spends about a third of his or her life asleep, and a further third at work. The remaining third is leisure time, mostly evenings and weekends, and it is during this time that people are free to occupy themselves in any way they see fit. In our great 10 grand-fathers' days, the choice of entertainment was strictly limited, but nowadays there is an enormous variety of things to do. The vast majority of the population, though, seems to be quite content to spend their evenings goggling at the television. Even when they go out, the choice of a pub can be influenced by which one has a colour one; it is, in fact, the introduction of colour that has prompted an enormous growth in the box's popularity, and there can be little likelihood of this popularity diminishing in the near future. If, then, we have to live with the monster, we must study its effects.",
+      "Firstly, the belief that the great boom in television's popularity is 20 destroying the art of conversation - a widely-held middle-class opinion - seems to be false. How many conversations does one hear prefaced with the remarks, 'Did you see so-and-so last night? Good, wasn't it!, which suggests that television has had a beneficial rather than detrimental effect on conversational habits; at least people have something to talk about! Secondly, it is said to be broadening people's horizons by introducing them to new ideas and activities - ideas which may eventually lead them into new hobbies and pastimes. In the last few years, there has been a vast increase in educational programmes, from the more serious Open University, to Yoga and the joys of amateur gardening. Already, then, people have a lot to thank the small screen for, and in all probability the future will see many more grateful viewers who have discovered new pursuits through the telly's inventive genius.",
+      "Television, the most important invention of the twentieth century, is bound to be exerting a major influence in the life of the modern man. That it will also continue to grow in popularity as the years go by is virtually certain."
     ],
     "footnotes": [],
     "sections": [
@@ -16182,7 +16603,9 @@ window.BOOK = [
             "id": "1",
             "q": "Line 4, 'maintain' means ______ .",
             "options": [
-              "a) claim b) keep in good condition c) argue against"
+              "a) claim",
+              "b) keep in good condition",
+              "c) argue against"
             ],
             "type": "mcq",
             "skill": "vocab"
@@ -16191,7 +16614,9 @@ window.BOOK = [
             "id": "2",
             "q": "Line 13, 'goggling' means ______ .",
             "options": [
-              "a) staring ______ b) noticing ______ c) seeing"
+              "a) staring",
+              "b) noticing",
+              "c) seeing"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -16201,7 +16626,9 @@ window.BOOK = [
             "id": "3",
             "q": "Line 15, 'prompted' means ______ .",
             "options": [
-              "a) resulted from b) taken place c) caused"
+              "a) resulted from",
+              "b) taken place",
+              "c) caused"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -16211,7 +16638,9 @@ window.BOOK = [
             "id": "4",
             "q": "Line 17, 'diminishing' means ______ .",
             "options": [
-              "a) increasing ______ b) decreasing ______ c) stopping"
+              "a) increasing",
+              "b) decreasing",
+              "c) stopping"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -16221,7 +16650,9 @@ window.BOOK = [
             "id": "5",
             "q": "Line 24, 'detrimental* means ______ .",
             "options": [
-              "a) damaging ______ b) positive ______ c) essential"
+              "a) damaging",
+              "b) positive",
+              "c) essential"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -16340,7 +16771,7 @@ window.BOOK = [
               "a) Americans have been using the metric system for ten years",
               "b) 2/3 of all the Americans will use the metric system before the year 2000",
               "c) the children who learn the metric system at school will be the ones to make the change",
-              "d) young people who learn the metric system at school don't see its advantages i. A few major companies ______ .",
+              "d) young people who learn the metric system at school don't see its advantages i. A few major companies.",
               "a) are using the metric system",
               "b) are cutting the money they allot for metric programmes",
               "c) s%ve money by using the metric system",
@@ -16418,10 +16849,10 @@ window.BOOK = [
     "rawTitle": "THE CASH MACHINE",
     "bookPage": "251–252",
     "paragraphs": [
-      "The modern cash machine was created during the early 1970's. Until then, a few banks had cash dispensers which worked like drinks machines and gave out packets of money. Today there are 16,000 cash machines in Britain, 2,600 of which have been installed in the last year 5 and in the United States there are 80,000. Britain has the fourth highest number of machines in the world.",
-      "The height of the modern cash machines is designed to be comfortable for most people. The keyboard is positioned so that it is easy to use for both right and left-handed people. The machines enable 10 customers to carry out various banking transactions. To be able to do this, every customer needs to have a special plastic card issued by the bank.",
-      "There is a magnetic strip on the back of the plastic card. This is made up of three tracks, similar to three strips of the cassette tape. The first 15 track contains your name, the second has bank information (such as your account number), and the third track has more details about you. A card reader, like a tape recorder, reads the magnetic strip when the card is put into the machine.",
-      "The information is sent to the bank's central computer, often 20 hundreds of miles away. While this is taking place, the personal identification number (PIN) is typed in by the customer using the keyboard. The information is checked by the computer and if it is correct, a message is sent back to the machine allowing you to use it. To withdraw money, the amount needed is typed in. This information is 30 sent to the computer holding details of the customer's account. After the",
+      "The modern cash machine was created during the early 1970's. Until then, a few banks had cash dispensers which worked like drinks machines and gave out packets of money. Today there are 16,000 cash machines in Britain, 2,600 of which have been installed in the last year and in the United States there are 80,000. Britain has the fourth highest number of machines in the world.",
+      "The height of the modern cash machines is designed to be comfortable for most people. The keyboard is positioned so that it is easy to use for both right and left-handed people. The machines enable customers to carry out various banking transactions. To be able to do this, every customer needs to have a special plastic card issued by the bank.",
+      "There is a magnetic strip on the back of the plastic card. This is made up of three tracks, similar to three strips of the cassette tape. The first track contains your name, the second has bank information (such as your account number), and the third track has more details about you. A card reader, like a tape recorder, reads the magnetic strip when the card is put into the machine.",
+      "The information is sent to the bank's central computer, often hundreds of miles away. While this is taking place, the personal identification number (PIN) is typed in by the customer using the keyboard. The information is checked by the computer and if it is correct, a message is sent back to the machine allowing you to use it. To withdraw money, the amount needed is typed in. This information is 30 sent to the computer holding details of the customer's account. After the",
       "bank account has been checked to see if there is enough money, the",
       "cash is given out. About £100,000 is held inside each cash machine."
     ],
@@ -16503,7 +16934,7 @@ window.BOOK = [
       },
       {
         "label": "D",
-        "instruction": "Complete the chart to show how a customer withdraws money from the cash machine. The computer The machine will A customer puts and types the allow you to use it the —> ______ \"> :. ** the information. if into the machine i. The computer checks if The customer types there is enough money in the ______ .",
+        "instruction": "Complete the chart to show how a customer withdraws money from the cash machine. The computer The machine will A customer puts —> and types the the allow you to use it the information. \"> :. ** if into the machine i. The computer checks if The customer types there is enough money in the.",
         "events": [],
         "items": []
       }
@@ -16516,11 +16947,11 @@ window.BOOK = [
     "rawTitle": "FAIR PLAY FOR WOMEN'S FOOTBALL",
     "bookPage": "253–254",
     "paragraphs": [
-      "The Football Association (F. A.) has always been rather traditional in its administration of the game. In 1921 its members elected to ban women from playing football; they didn't say women were not capable of playing football, just that they wouldn't be allowed to play on proper 5 fields with qualified officials in any organised way. And once in force, that rule was rigidly applied for 49 years.",
-      "What broke down the resistance of the F.A. to women's football was the 1966 World Cup. Female teams began to appear everywhere and within three years established teams were playing football in 10 structured leagues. The Women's Football Association (W.F.A.) was formed in 1969 with 51 clubs as members, and the F.A. revoked its infamous ban in 1970 in the face of strong W.F.A. representation. Other countries followed Britain's example and in 1971 international football bodies F.I.F.A. and U.E.F.A. decided that their members must 15 not only recognise the women's game but take steps to see that it be properly controlled. The first England international women's team was picked in 1972 and won its first game (against Scotland) 3-2. The W.F.A. has now got a domestic membership of 200 clubs playing in 23 leagues.",
-      "20 ______ Managers of men's clubs often complain about foreign clubs buying their best players. Well, the same thing happens in women's football. In Italy they play women's football professionally and have bought many of the star players. Sallie Jackson of Fulham and Millwall's Shauna Williams are two of the best players who have gone to play in 25 Italy. 'When a woman has no prospect of getting a job, and is offered the chance to do something she loves- and get paid for it - who can blame her?' commented league official Flo Bilton.",
-      "Nowadays, in some schools boys and girls can play football together in their school team. You may have seen recent stories about girls who 30 are star players in their boys' school team, but they cannot play in important official games because the F.A. won't allow them to play. F.A. Secretary Ted Croker is coming under increasing pressure from girl players who are angry at being dropped.",
-      "At senior level women's football differs from the men's game in that 35 the emphasis is on skill rather than strength, on stylish play instead of aggression. Apart from that it is remarkably similar - with the same complaints about fouls, foul language on the field and foul fields."
+      "The Football Association (F. A.) has always been rather traditional in its administration of the game. In 1921 its members elected to ban women from playing football; they didn't say women were not capable of playing football, just that they wouldn't be allowed to play on proper fields with qualified officials in any organised way. And once in force, that rule was rigidly applied for 49 years.",
+      "What broke down the resistance of the F.A. to women's football was the 1966 World Cup. Female teams began to appear everywhere and within three years established teams were playing football in structured leagues. The Women's Football Association (W.F.A.) was formed in 1969 with 51 clubs as members, and the F.A. revoked its infamous ban in 1970 in the face of strong W.F.A. representation. Other countries followed Britain's example and in 1971 international football bodies F.I.F.A. and U.E.F.A. decided that their members must not only recognise the women's game but take steps to see that it be properly controlled. The first England international women's team was picked in 1972 and won its first game (against Scotland) 3-2. The W.F.A. has now got a domestic membership of 200 clubs playing in 23 leagues.",
+      "Managers of men's clubs often complain about foreign clubs buying their best players. Well, the same thing happens in women's football. In Italy they play women's football professionally and have bought many of the star players. Sallie Jackson of Fulham and Millwall's Shauna Williams are two of the best players who have gone to play in Italy. 'When a woman has no prospect of getting a job, and is offered the chance to do something she loves- and get paid for it - who can blame her?' commented league official Flo Bilton.",
+      "Nowadays, in some schools boys and girls can play football together in their school team. You may have seen recent stories about girls who are star players in their boys' school team, but they cannot play in important official games because the F.A. won't allow them to play. F.A. Secretary Ted Croker is coming under increasing pressure from girl players who are angry at being dropped.",
+      "At senior level women's football differs from the men's game in that the emphasis is on skill rather than strength, on stylish play instead of aggression. Apart from that it is remarkably similar - with the same complaints about fouls, foul language on the field and foul fields."
     ],
     "footnotes": [],
     "sections": [
@@ -16675,8 +17106,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "detail",
-            "answerText": "b",
-            "answer": "b"
+            "answerText": "In 1969.",
+            "answer": "In 1969."
           }
         ]
       },
@@ -16695,7 +17126,9 @@ window.BOOK = [
               "d) control"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -16707,7 +17140,9 @@ window.BOOK = [
               "d) operated"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           }
         ]
       }
@@ -16720,14 +17155,14 @@ window.BOOK = [
     "rawTitle": "WHAT IS NEWS?",
     "bookPage": "255–256",
     "paragraphs": [
-      "'All the news that fits' is the company motto displayed on the front page of The New York Times. No form of mass media can carry every newsworthy event. The reason for this is that all are constrained by costs and availability of space and time. For instance, the average daily 5 newspaper fills approximately 62 percent of its space with advertising, leaving only 38 percent for news accounts, along with human interest stories, and pure entertainment features.",
-      "Network television news is even more limited. Each half-hour programme contains only twenty-two to twenty-three minutes of news 10 and human interest stories. Contrary to what many people think, news is not simply out there; it must be picked from a multitude of happenings, only a few of which will ever be covered. What then is news? Perhaps the best explanation is that 'news is what reporters, editors, and producers decide is news.'",
-      "15 ______ Doris Graber has identified certain criteria most often used in selecting stories. First of all, to be regarded as news, the story must have an effect on the audience, that is, the events told in newspapers or shown on television must be relevant to people's lives. Events in the Middle East, for example, are news for American people when they 20 have an effect on American hostages there.",
-      "Another criterion for newsworthiness is the presence of violence, conflict, disaster or scandal. Violent crime, for example, dominates all contemporary news. Even non-violent conflict makes news. No one pays attention when one hundred members of the Congress come out of 25 a White House meeting and say that the president's programme is great. But if one of the members says, \"]t is awful.\" then that's news.",
-      "Familiarity is also an element of an event to become news. Events are more likely to be dealt with as news when they involve individuals that the public already knows. Approximately 85 per cent of the 30 domestic news stories on television and in news magazines involve well-known people. Unknown people are most newsworthy as victims of crime or natural disasters.",
-      "The final criterion is that stories must be novel to attract the attention of the media. They must be what reporters call 'breaking stories' and 35 they must also be unusual. The routine is considered unworthy even though it may sometimes have a significant effect on people's lives. As a former editor of the old New York Sun put it, \"When a dog bites a man, that is not news, because it happens so often. But if a man bites a dog, that is news.\"",
-      "40 To this list might be added the availability of individuals for interviews. Reporters rely almost exclusively on interviewing and only occasionally on the reading of documents. The dependence on the interview results partly from the need to personalize the news, especially in television journalism, with its demand for visuals. The fact 45 that most reporters find document analysis dull and boring also increases their dependence on interviews. Whatever the cause, the result is a bias in favour of those willing and able to talk.",
-      "These criteria have little to do with the importance of news stories. They stress mainly ways of keeping the audience interested. Because 50 media outlets make their profit from the sale of advertising, they must keep their ratings and circulations high."
+      "'All the news that fits' is the company motto displayed on the front page of The New York Times. No form of mass media can carry every newsworthy event. The reason for this is that all are constrained by costs and availability of space and time. For instance, the average daily newspaper fills approximately 62 percent of its space with advertising, leaving only 38 percent for news accounts, along with human interest stories, and pure entertainment features.",
+      "Network television news is even more limited. Each half-hour programme contains only twenty-two to twenty-three minutes of news and human interest stories. Contrary to what many people think, news is not simply out there; it must be picked from a multitude of happenings, only a few of which will ever be covered. What then is news? Perhaps the best explanation is that 'news is what reporters, editors, and producers decide is news.'",
+      "Doris Graber has identified certain criteria most often used in selecting stories. First of all, to be regarded as news, the story must have an effect on the audience, that is, the events told in newspapers or shown on television must be relevant to people's lives. Events in the Middle East, for example, are news for American people when they have an effect on American hostages there.",
+      "Another criterion for newsworthiness is the presence of violence, conflict, disaster or scandal. Violent crime, for example, dominates all contemporary news. Even non-violent conflict makes news. No one pays attention when one hundred members of the Congress come out of a White House meeting and say that the president's programme is great. But if one of the members says, \"]t is awful.\" then that's news.",
+      "Familiarity is also an element of an event to become news. Events are more likely to be dealt with as news when they involve individuals that the public already knows. Approximately 85 per cent of the domestic news stories on television and in news magazines involve well-known people. Unknown people are most newsworthy as victims of crime or natural disasters.",
+      "The final criterion is that stories must be novel to attract the attention of the media. They must be what reporters call 'breaking stories' and they must also be unusual. The routine is considered unworthy even though it may sometimes have a significant effect on people's lives. As a former editor of the old New York Sun put it, \"When a dog bites a man, that is not news, because it happens so often. But if a man bites a dog, that is news.\"",
+      "To this list might be added the availability of individuals for interviews. Reporters rely almost exclusively on interviewing and only occasionally on the reading of documents. The dependence on the interview results partly from the need to personalize the news, especially in television journalism, with its demand for visuals. The fact that most reporters find document analysis dull and boring also increases their dependence on interviews. Whatever the cause, the result is a bias in favour of those willing and able to talk.",
+      "These criteria have little to do with the importance of news stories. They stress mainly ways of keeping the audience interested. Because media outlets make their profit from the sale of advertising, they must keep their ratings and circulations high."
     ],
     "footnotes": [],
     "sections": [
@@ -16740,25 +17175,29 @@ window.BOOK = [
             "id": "1",
             "q": "Line 19, 'they' refers to ______ .",
             "options": [
-              "a) American people ______ c) people's lives",
-              "b) events in the Middle East ______ d) news"
+              "a) American people",
+              "c) people's lives",
+              "b) events in the Middle East",
+              "d) news"
             ],
             "type": "mcq",
             "skill": "reference",
             "answerText": "b",
-            "answer": 1
+            "answer": 2
           },
           {
             "id": "2",
             "q": "Line 26, 'If refers to ______ .",
             "options": [
-              "a) a White House meeting ______ c) non-violent conflict",
-              "b) the president's programme ______ d) contemporary news"
+              "a) a White House meeting",
+              "c) non-violent conflict",
+              "b) the president's programme",
+              "d) contemporary news"
             ],
             "type": "mcq",
             "skill": "reference",
             "answerText": "b",
-            "answer": 1
+            "answer": 2
           },
           {
             "id": "3",
@@ -16778,17 +17217,24 @@ window.BOOK = [
             "id": "4",
             "q": "Line 3, 'constrained' means ______ .",
             "options": [
-              "a) excused b) developed c) limited d) cancelled"
+              "a) excused",
+              "b) developed",
+              "c) limited",
+              "d) cancelled"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "5",
             "q": "Line 33, 'novel' here means ______ .",
             "options": [
-              "a) unusual b) unworthy c) reasonable d) routine"
+              "a) unusual",
+              "b) unworthy",
+              "c) reasonable",
+              "d) routine"
             ],
             "type": "mcq",
             "skill": "vocab",
@@ -16938,13 +17384,13 @@ window.BOOK = [
     "bookPage": "258–261",
     "paragraphs": [
       "Only a generation ago, Mauritania's capital city was many days' walk from the Sahara. Today it is in the Sahara. The sand blows \\ through the city streets and piles up against walls and fences. The desert stretches out as far as the eye can see.",
-      "5 ______ In some parts of the Amazon rain forest in Brazil, all the trees 2 have been cut down. The earth lies bare and dry in the hot sun. Nothing grows there anymore.",
-      "Over vast areas of every continent, the rainfall and vegetation necessary for life are disappearing. Already more than 40 per cent of 10 the earth's land is desert or desert-like. About 628 million people 3 (one out of seven) live in these dry regions. In the past, they have managed to survive, but with difficulty. Now, largely through problems caused by modern life, their existence is threatened by the slow, steady spread of the earth's deserts.",
-      "15 Many countries first became concerned about the subject in the 4 1970's after a terrible drought and famine destroyed Africa's Sahel, the fragile desert along the south edge of the Sahara. Thousands of 4 people died even though there was a worldwide effort to send food and medicine to the starving people.",
-      "20 ______ Droughts and crop failures are not new in desert regions. They have been a fact of life for thousands of years. However, few people lived in desert regions in the past. They kept few animals and they moved frequently. Today's problems are caused in great part by distinctly modern factors. In the Sahel, for example, Africans 25 benefited from improvements in public health and modern farming 5 methods. New water wells encouraged people to settle down on the land near the wells. The population grew. Farmers planted more crops and enlarged their herds of cattle, sheep, and goats. They became dependent on the new wells. When the drought came, the 30 crops failed and the cattle ate all the grass around the overworked wells. The fragile land quickly iost its topsoil and became nothing but sand end dust.",
-      "Many countries are experiencing similar problems. Poor land is farmed until it is worn out, and trees are cut for firewood, leaving 35 the sou unprotected against wind and rain. In Peru, Chile, and Brazil, some areas that were once covered with forests now look like the moon. In India, some areas have been so badly damaged by fanning and nee cutting that mud now flows into the Indus and 6 Ganges rivers. Cattle, sheep, and goats add to the problem by eating 40 grass and other plants faster than they can grow back. In the United States, some highly populated areas (such as Los Angeles) are really deserts. Water must be earned through pipes from hundreds of miles away and tjhiş. affects the water supply of other California communities.",
-      "45 ______ Scientists still do not understand all the complex problems of the desert, but there have been many ideas for saving the land Saudi Arabia has planted 10 million trees to prevent the sand from taking over fertile areas. The Israelis are again using some of the water 7 collection systems left by the ancient peoples in the Negev desert. 50 They plan to water their orchards with the extra water. Some Sahel farmers still raise cattle on their poor farmland, but before the cattle are sold, they are taken to greener lands in the south to get fat.",
-      "The spread of the deserts affects most countries. The big question today is, how can an expanding world population find food and 8 55 space without destroying the land it lives on? For many countries, fighting the desert is the only chance to avoid starvation, destruction, and disaster."
+      "In some parts of the Amazon rain forest in Brazil, all the trees 2 have been cut down. The earth lies bare and dry in the hot sun. Nothing grows there anymore.",
+      "Over vast areas of every continent, the rainfall and vegetation necessary for life are disappearing. Already more than 40 per cent of the earth's land is desert or desert-like. About 628 million people 3 (one out of seven) live in these dry regions. In the past, they have managed to survive, but with difficulty. Now, largely through problems caused by modern life, their existence is threatened by the slow, steady spread of the earth's deserts.",
+      "Many countries first became concerned about the subject in the 4 1970's after a terrible drought and famine destroyed Africa's Sahel, the fragile desert along the south edge of the Sahara. Thousands of 4 people died even though there was a worldwide effort to send food and medicine to the starving people.",
+      "Droughts and crop failures are not new in desert regions. They have been a fact of life for thousands of years. However, few people lived in desert regions in the past. They kept few animals and they moved frequently. Today's problems are caused in great part by distinctly modern factors. In the Sahel, for example, Africans benefited from improvements in public health and modern farming 5 methods. New water wells encouraged people to settle down on the land near the wells. The population grew. Farmers planted more crops and enlarged their herds of cattle, sheep, and goats. They became dependent on the new wells. When the drought came, the crops failed and the cattle ate all the grass around the overworked wells. The fragile land quickly iost its topsoil and became nothing but sand end dust.",
+      "Many countries are experiencing similar problems. Poor land is farmed until it is worn out, and trees are cut for firewood, leaving the sou unprotected against wind and rain. In Peru, Chile, and Brazil, some areas that were once covered with forests now look like the moon. In India, some areas have been so badly damaged by fanning and nee cutting that mud now flows into the Indus and 6 Ganges rivers. Cattle, sheep, and goats add to the problem by eating grass and other plants faster than they can grow back. In the United States, some highly populated areas (such as Los Angeles) are really deserts. Water must be earned through pipes from hundreds of miles away and tjhiş. affects the water supply of other California communities.",
+      "Scientists still do not understand all the complex problems of the desert, but there have been many ideas for saving the land Saudi Arabia has planted 10 million trees to prevent the sand from taking over fertile areas. The Israelis are again using some of the water 7 collection systems left by the ancient peoples in the Negev desert. They plan to water their orchards with the extra water. Some Sahel farmers still raise cattle on their poor farmland, but before the cattle are sold, they are taken to greener lands in the south to get fat.",
+      "The spread of the deserts affects most countries. The big question today is, how can an expanding world population find food and 8 space without destroying the land it lives on? For many countries, fighting the desert is the only chance to avoid starvation, destruction, and disaster."
     ],
     "footnotes": [],
     "sections": [
@@ -17138,22 +17584,26 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "main",
-            "answerText": "6 2. 4 3. 7",
-            "answer": "6 2. 4 3. 7"
+            "answerText": "6",
+            "answer": "6"
           },
           {
             "id": "2",
             "q": "The disaster which made people realize that there is a problem.",
             "options": [],
             "type": "open",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "4",
+            "answer": "4"
           },
           {
             "id": "3",
             "q": "Some suggested solutions to the problems of spreading deserts.",
             "options": [],
             "type": "open",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "7",
+            "answer": "7"
           }
         ]
       },
@@ -17264,7 +17714,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -17408,12 +17860,12 @@ window.BOOK = [
     "bookPage": "264–265",
     "paragraphs": [
       "\"NOTHING, NOTHING, nothing giving you protection.\" These words belong to the adventurer Reinhold Messner of Antarctica, who crossed it without the help of dogs or machines, Messner was the first man who reached the top of Mount Everest alone without bottled 5 oxygen. His companion was Arved Fuchs of Germany, the first man to reach both Poles on foot in the same year.",
-      "The Canadian company Adventure Network ensured that they would support them from air until their starting point. But after arriving at the Canadian camp at Patriot Hills, the two men learned that there was not 10 enough fuel to transport them to the Filchner Ice Shelf, their planned starting point. Instead, they had to set out from the inland edge of the Ronne Ice Shelf.",
-      "On November 13, 1989, Messner and Fuchs set out on skis. A day later a stiff wind carried off Messner's rubber sleeping pad, which was 15 used as a barrier between him and the icy ground. Four days later they lost their mileage indicator, forcing them to depend on other means to guess the distance they travelled each day. Bad weather, poor radio communication, and difficulty crossing giant fields of ice and snow slowed their arrival at their first supply place at the Thiel Mountains. By 20 the time they arrived, on December 6, Fuchs's feet were suffering from ill-fitting ski boots. Messner complained to their Canadian suppliers: \"If I were alone, I could go twice as fast.\" In his diary entry of November 24, he. had spoken more sympathetically of Fuchs's feet: \"Sore and suffused with blood so badly that even his feet cannot be seen. Every 25 step he takes hurts him.\"",
-      "Next stop : the South Pole, where they arrived early on New Year's Eve. They were near U.S. Amundsen-Scott Station. Five Americans from the station welcomed them. For Messner it was a moment of mixed emotions: \"You ski a thousand kilometers through complete 30 stillness and vastness, and suddenly you see domes, containers, and masts.\" As for Fuchs, he was \"happy just to be there.\"",
+      "The Canadian company Adventure Network ensured that they would support them from air until their starting point. But after arriving at the Canadian camp at Patriot Hills, the two men learned that there was not enough fuel to transport them to the Filchner Ice Shelf, their planned starting point. Instead, they had to set out from the inland edge of the Ronne Ice Shelf.",
+      "On November 13, 1989, Messner and Fuchs set out on skis. A day later a stiff wind carried off Messner's rubber sleeping pad, which was used as a barrier between him and the icy ground. Four days later they lost their mileage indicator, forcing them to depend on other means to guess the distance they travelled each day. Bad weather, poor radio communication, and difficulty crossing giant fields of ice and snow slowed their arrival at their first supply place at the Thiel Mountains. By the time they arrived, on December 6, Fuchs's feet were suffering from ill-fitting ski boots. Messner complained to their Canadian suppliers: \"If I were alone, I could go twice as fast.\" In his diary entry of November 24, he. had spoken more sympathetically of Fuchs's feet: \"Sore and suffused with blood so badly that even his feet cannot be seen. Every step he takes hurts him.\"",
+      "Next stop : the South Pole, where they arrived early on New Year's Eve. They were near U.S. Amundsen-Scott Station. Five Americans from the station welcomed them. For Messner it was a moment of mixed emotions: \"You ski a thousand kilometers through complete stillness and vastness, and suddenly you see domes, containers, and masts.\" As for Fuchs, he was \"happy just to be there.\"",
       "They left three days later, following the general route across the Polar Plateau, through the Transantarctic Mountains, then onto the Ross Ice Shelf.",
-      "35 ______ Because of his sore feet, Fuchs often arrived more than an hour late to camp. Messner didn't want to wait so he preferred to put up the tent by himself. It was a difficult procedure in the high winds. Their occasional use of parachute sails increased their daily mileage. Once, before the Pole, Messner lost control of his sail, fell, and cut open his 40 right elbow. \"How easily you can break a leg or an arm,\" Fuchs commented later.",
-      "Finally, on February 12, after a journey of 92 days covering 1,550 miles, Messner and Fuchs reached New Zealand's Scott Base, on McMurdo Sound. That same day a team of explorers led by Will Steger 45 and Jean-Louis Etienne was 3,300 miles into its own seven-month crossing of Antarctica, using dogsleds. Both achievements, though different in scale and concept, add to the heroic legacy of adventure and exploration left by such men as Amundsen, Shackleton, and Scott."
+      "Because of his sore feet, Fuchs often arrived more than an hour late to camp. Messner didn't want to wait so he preferred to put up the tent by himself. It was a difficult procedure in the high winds. Their occasional use of parachute sails increased their daily mileage. Once, before the Pole, Messner lost control of his sail, fell, and cut open his 40 right elbow. \"How easily you can break a leg or an arm,\" Fuchs commented later.",
+      "Finally, on February 12, after a journey of 92 days covering 1,550 miles, Messner and Fuchs reached New Zealand's Scott Base, on McMurdo Sound. That same day a team of explorers led by Will Steger and Jean-Louis Etienne was 3,300 miles into its own seven-month crossing of Antarctica, using dogsleds. Both achievements, though different in scale and concept, add to the heroic legacy of adventure and exploration left by such men as Amundsen, Shackleton, and Scott."
     ],
     "footnotes": [],
     "sections": [
@@ -17560,8 +18012,8 @@ window.BOOK = [
     "rawTitle": "INFLATION",
     "bookPage": "266–267",
     "paragraphs": [
-      "Inflation is a modern economic disease which all consumers suffer from. When we are told that we have got a pay rise, we are naturally pleased. However, when we go to the shops, we find that we can actually buy less than we could a month ago. How is this possible? The 5 reason, of course, lies in the fact that prices are rising all the time and general price increases are larger than the pay rises we receive. Moreover, the money we have carefully saved in the bank cannot buy the house that we want because the price of the house has doubled.",
-      "It seems that our salaries have gone down although our employers 10 have told us they have increased. Therefore, it is not suprising that political parties win or lose elections according to how well they convince people that inflation can be controlled by their policies. In other words, the ordinary voter will support a government which persuades him that they will make pay rises equal to the increase of 15 prices in the shops, and they will also restore - bring back to its original state - the value of money. As a result of this situation, we find that governments lose elections due to their economic policies. People are impatient and prefer to vote for a new government instead of waiting for old economic methods of action to become effective. Unfortunately, 20 promises about controlling prices and salaries are not generally kept because there is no simple cure for the complex disease of inflation."
+      "Inflation is a modern economic disease which all consumers suffer from. When we are told that we have got a pay rise, we are naturally pleased. However, when we go to the shops, we find that we can actually buy less than we could a month ago. How is this possible? The reason, of course, lies in the fact that prices are rising all the time and general price increases are larger than the pay rises we receive. Moreover, the money we have carefully saved in the bank cannot buy the house that we want because the price of the house has doubled.",
+      "It seems that our salaries have gone down although our employers have told us they have increased. Therefore, it is not suprising that political parties win or lose elections according to how well they convince people that inflation can be controlled by their policies. In other words, the ordinary voter will support a government which persuades him that they will make pay rises equal to the increase of prices in the shops, and they will also restore - bring back to its original state - the value of money. As a result of this situation, we find that governments lose elections due to their economic policies. People are impatient and prefer to vote for a new government instead of waiting for old economic methods of action to become effective. Unfortunately, promises about controlling prices and salaries are not generally kept because there is no simple cure for the complex disease of inflation."
     ],
     "footnotes": [],
     "sections": [
@@ -17743,9 +18195,9 @@ window.BOOK = [
     "rawTitle": "HOME-SCHOOLING",
     "bookPage": "268–269",
     "paragraphs": [
-      "Although education is compulsory in the United States, it is not obligatory for all children to get their education at school. A number of parents believe that they can provide a better education for their children at home. There are about 300,000 home-schoolers in the United States 5 today. Some parents prefer teaching their children at home because they don't believe that public schools teach the correct religious values; others believe that they can provide a better education for their children themselves. Interestingly, results show that home-schooled children do better than those who go to school on national tests in reading and 10 math.",
-      "Home-schoolers learn in a different way from children attending regular schools. Learning starts with the children's interests and questions. For example, when there is heavy snowfall on a winter day, it may start a discussion or reading about climate, Alaska, polar bears 15 and winter tourism. Or a spring evening is a good time for setting up a telescope and asking questions about satellites, comets and meteors. At dinner, if the Brazilian rain forests are on the news, it could be a perfect time to take out the atlas and encyclopaedia.",
-      "Although the experience obtained by home-schooling is more 20 interesting than that received in regular schools, home- schoolers miss many important things. The home-schooler may be uncomfortable mixing with other people in adult life because he or she has never attended school. In addition, most parents are not qualified enough to teach their children and may pass on their own views to their children. 25 However, most parents don't have the time or desire to teach their children at home, so most children will continue to get their formal education at schools."
+      "Although education is compulsory in the United States, it is not obligatory for all children to get their education at school. A number of parents believe that they can provide a better education for their children at home. There are about 300,000 home-schoolers in the United States 5 today. Some parents prefer teaching their children at home because they don't believe that public schools teach the correct religious values; others believe that they can provide a better education for their children themselves. Interestingly, results show that home-schooled children do better than those who go to school on national tests in reading and math.",
+      "Home-schoolers learn in a different way from children attending regular schools. Learning starts with the children's interests and questions. For example, when there is heavy snowfall on a winter day, it may start a discussion or reading about climate, Alaska, polar bears and winter tourism. Or a spring evening is a good time for setting up a telescope and asking questions about satellites, comets and meteors. At dinner, if the Brazilian rain forests are on the news, it could be a perfect time to take out the atlas and encyclopaedia.",
+      "Although the experience obtained by home-schooling is more interesting than that received in regular schools, home- schoolers miss many important things. The home-schooler may be uncomfortable mixing with other people in adult life because he or she has never attended school. In addition, most parents are not qualified enough to teach their children and may pass on their own views to their children. However, most parents don't have the time or desire to teach their children at home, so most children will continue to get their formal education at schools."
     ],
     "footnotes": [],
     "sections": [
@@ -17760,15 +18212,17 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "a number of parents 2. parents",
-            "answer": "a number of parents 2. parents"
+            "answerText": "a number of parents",
+            "answer": "a number of parents"
           },
           {
             "id": "2",
             "q": "'others' (line 7): other",
             "options": [],
             "type": "open",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "parents",
+            "answer": "parents"
           },
           {
             "id": "3",
@@ -17776,15 +18230,17 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "children 4. the experience",
-            "answer": "children 4. the experience"
+            "answerText": "children",
+            "answer": "children"
           },
           {
             "id": "4",
             "q": "'that' (line 20) :",
             "options": [],
             "type": "open",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "the experience",
+            "answer": "the experience"
           }
         ]
       },
@@ -17873,12 +18329,12 @@ window.BOOK = [
     "rawTitle": "EXPLORERS OF AMERICA",
     "bookPage": "270–271",
     "paragraphs": [
-      "For many years people believed that Europeans were the first to travel to America and that it was discovered by the Italian explorer Christopher Columbus. But, in fact, many travellers had reached America before him. Some historians claim that sailors from China 5 crossed the Pacific to Mexico in AD 460. According to others, although there is not enough evidence, Asians other than the Chinese crossed the Bering Strait to Alaska long before this date and moved through North America on to South America.",
-      "Irish explorers may also have visited America in the ninth and tenth 10 centuries. Irish people living in Iceland before the Norsemen, who came from Scandinavia, reached ii in the ninth century. They may have sailed from Iceland to America after the Norsemen arrived in Iceland.",
-      "The Norsemen themselves may also have visited America. We learn this from their stories. They were used to sailing long distances. Some 15 Norse stories tell of a Norseman called Bjarni Herjolfsson, who visited North America in AD 986. Another Norseman named Leif Ericsson probably lived for a time in Newfoundland in Canada and returned to Greenland. However, the first Western explorer whose success we can be sure about was Christopher Columbus. He left Spain on August 3, 20 1492, and on October 12th, he arrived in the Bahamas. Columbus thought he had arrived in the Indies, the name then used for Asia. That is why he called the people there Indians. He spent many weeks sailing around the Caribbean and then went back to Spain. He made several more voyages to the New World until 1504, though he never actually 25 landed in North America.",
+      "For many years people believed that Europeans were the first to travel to America and that it was discovered by the Italian explorer Christopher Columbus. But, in fact, many travellers had reached America before him. Some historians claim that sailors from China crossed the Pacific to Mexico in AD 460. According to others, although there is not enough evidence, Asians other than the Chinese crossed the Bering Strait to Alaska long before this date and moved through North America on to South America.",
+      "Irish explorers may also have visited America in the ninth and tenth centuries. Irish people living in Iceland before the Norsemen, who came from Scandinavia, reached ii in the ninth century. They may have sailed from Iceland to America after the Norsemen arrived in Iceland.",
+      "The Norsemen themselves may also have visited America. We learn this from their stories. They were used to sailing long distances. Some Norse stories tell of a Norseman called Bjarni Herjolfsson, who visited North America in AD 986. Another Norseman named Leif Ericsson probably lived for a time in Newfoundland in Canada and returned to Greenland. However, the first Western explorer whose success we can be sure about was Christopher Columbus. He left Spain on August 3, 1492, and on October 12th, he arrived in the Bahamas. Columbus thought he had arrived in the Indies, the name then used for Asia. That is why he called the people there Indians. He spent many weeks sailing around the Caribbean and then went back to Spain. He made several more voyages to the New World until 1504, though he never actually landed in North America.",
       "However, America was named after another Italian explorer, Amerigo Vespucci, who was a friend of Columbus' and who later explored the coastline of the New World.",
-      "Amerigo Vespucci (1451-1512) was a successful Florentine 30 businessman and navigator who was knowledgeable in geography and cosmography. He was also the financial representative of the Medici, who were influential people in the fifteenth century. It was mainly for these reasons that he got involved in various expeditions at the time, made acquintance of Columbus and was of great help to hirr Although 35 he did not actually join in any of the Columbus expeditions, he was responsible for their organisation. He obtained the ships and the necessary supplies, such as food.",
-      "Vespucci's own expeditions took place at a later date. To find answers to the questions raised by Columbus' claims to have reached 40 Asia by travelling west, Vespucci was employed by the Spanish and the Portuguese to organise new expeditions. The first of these was in 1499 - 1500, the second in 1501 -1502. During these expeditions, he travelled down the South American coastline, from Venezüella to Brazil, and discovered the mouth of the Amazon river, which received 45 plenty of attention.",
+      "Amerigo Vespucci (1451-1512) was a successful Florentine businessman and navigator who was knowledgeable in geography and cosmography. He was also the financial representative of the Medici, who were influential people in the fifteenth century. It was mainly for these reasons that he got involved in various expeditions at the time, made acquintance of Columbus and was of great help to hirr Although he did not actually join in any of the Columbus expeditions, he was responsible for their organisation. He obtained the ships and the necessary supplies, such as food.",
+      "Vespucci's own expeditions took place at a later date. To find answers to the questions raised by Columbus' claims to have reached Asia by travelling west, Vespucci was employed by the Spanish and the Portuguese to organise new expeditions. The first of these was in 1499 - 1500, the second in 1501 -1502. During these expeditions, he travelled down the South American coastline, from Venezüella to Brazil, and discovered the mouth of the Amazon river, which received plenty of attention.",
       "Although Columbus is considered the most important explorer of all times, he could not achieve what Vespucci did. Vespucci proved that America was a new continent-and not a part of Asia. For this reason, the continent was named America after him in 1507."
     ],
     "footnotes": [],
@@ -18089,10 +18545,10 @@ window.BOOK = [
     "bookPage": "272–273",
     "paragraphs": [
       "A rose-red city, half as old as time!",
-      "These words describe the ancient, ruined city of Petra, hidden in the mountains of southern Jordan. The rose-red colour comes from the sandstone of the mountains into which caves, temples, tombs and 5 monuments were built. Because it was surrounded by mountains, this beautiful city stayed undiscovered through the ages until the 18th century, when the archeologists found the way in. The first scientific investigation of the place, however, was possible towards the end of the following century.",
-      "10 ______ Today tourists can enter Petra through the same deep path, which twists for one mile through the mountain. At times, it is so narrow that the walls block out the sky leaving the traveller in complete darkness. At the end of the road the darkness suddenly turns into brilliant sunshine in the Wadi of Urn, where the magnificient columns of the 15 Treasury, Petra's most famous monument, tower up to the blue sky. The central city area lies in the Wadi Mousa and this is mainly where the most beautiful walls, steps, fountains and temples are found.",
-      "Now the city lies quietly under the hot desert sun, and nobody lives there except the archeologists, museum keepers and guides and a small 20 number of Bedouin families who still inhabit the caves high up on the hillsides. And the tourists, of course, who come every year to see the ancient, secret city of rose-red stone. They listen carefully to the guides who tell them that Petra was once a wealthy city of the ancient world. It began as a watering place for the caravans and developed into an 25 important trading centre.",
-      "The hills around Petra were settled in the fifth century B.C. by the people of an ancient tribe, the Edomites, who began to build the city. However, it was actually the Nabateans, who settled the Wadi Mousa in 310 B.C. that brought wealth and prosperity to the city. They built 30 beautiful temples to worship the sun and made delicately painted pottery. They also established a well-developed administrative system to live in peace. A long-line of Nabatean kings came to an end in 106 AD, when Petra was occupied by the Romans and became part of the Roman province of Arabia. At first, the city flourished under Roman 35 administration. The Romans built beautiful monuments and made new improvements to the city, such as the Collonade Street, which is very famous among archeological circles. However, as the economy of the whole eastern area began to change, the trade routes disappeared and Petra declined. By the sixth century AD, there was no longer any 40 mention of Petra in ancient writings."
+      "These words describe the ancient, ruined city of Petra, hidden in the mountains of southern Jordan. The rose-red colour comes from the sandstone of the mountains into which caves, temples, tombs and monuments were built. Because it was surrounded by mountains, this beautiful city stayed undiscovered through the ages until the 18th century, when the archeologists found the way in. The first scientific investigation of the place, however, was possible towards the end of the following century.",
+      "Today tourists can enter Petra through the same deep path, which twists for one mile through the mountain. At times, it is so narrow that the walls block out the sky leaving the traveller in complete darkness. At the end of the road the darkness suddenly turns into brilliant sunshine in the Wadi of Urn, where the magnificient columns of the Treasury, Petra's most famous monument, tower up to the blue sky. The central city area lies in the Wadi Mousa and this is mainly where the most beautiful walls, steps, fountains and temples are found.",
+      "Now the city lies quietly under the hot desert sun, and nobody lives there except the archeologists, museum keepers and guides and a small number of Bedouin families who still inhabit the caves high up on the hillsides. And the tourists, of course, who come every year to see the ancient, secret city of rose-red stone. They listen carefully to the guides who tell them that Petra was once a wealthy city of the ancient world. It began as a watering place for the caravans and developed into an important trading centre.",
+      "The hills around Petra were settled in the fifth century B.C. by the people of an ancient tribe, the Edomites, who began to build the city. However, it was actually the Nabateans, who settled the Wadi Mousa in 310 B.C. that brought wealth and prosperity to the city. They built beautiful temples to worship the sun and made delicately painted pottery. They also established a well-developed administrative system to live in peace. A long-line of Nabatean kings came to an end in 106 AD, when Petra was occupied by the Romans and became part of the Roman province of Arabia. At first, the city flourished under Roman administration. The Romans built beautiful monuments and made new improvements to the city, such as the Collonade Street, which is very famous among archeological circles. However, as the economy of the whole eastern area began to change, the trade routes disappeared and Petra declined. By the sixth century AD, there was no longer any 40 mention of Petra in ancient writings."
     ],
     "footnotes": [],
     "sections": [
@@ -18194,7 +18650,7 @@ window.BOOK = [
       },
       {
         "label": "C",
-        "instruction": "Complete the table. HISTORICAL DEVELOPMENT OF PETRA Settlers ______ Date ______ Cultural Contributions founded the city m",
+        "instruction": "Complete the table. HISTORICAL DEVELOPMENT OF PETRA Settlers Date Cultural Contributions founded the city m",
         "events": [],
         "items": []
       }
@@ -18207,10 +18663,11 @@ window.BOOK = [
     "rawTitle": "A SURVEY ON EDUCATION",
     "bookPage": "274–275",
     "paragraphs": [
-      "The results of a new survey published in the form of a report have led to a certain amount of discussion. The survey was conducted by a team of educationalists from Coventry University, headed by Prof. B. J. Martin. According to the report, which claims to have strong 5 statistical evidence, children who attend a number of different schools through their parents having to move around the country are not academically successful. There are also indications, says Professor Martin, of an unusually high rate of psychological disturbance among such children.",
-      "10 ______ The professor, who has long suspected that the effect on children whose parents travel to different parts of the country in search of work has not been sufficiently researched, stresses that this is not simply an expression of opinions. \"We're not dealing here with opinions\", he says. \"It's true, my personal feeling is that children should stay in one 15 school. However, our findings are based on research and not on any personal attitudes that Î or my colleagues may have on the subject.\"",
-      "Captain Thomas James, an army lecturer for the past 20 years and himself a father of two said: \"I've never heard such rubbish. As far as I'm concerned, absolutely no harm is done to the education of children 20 who change schools regularly - as long as they keep to the same system, as in our army schools. In my experience, and I've known quite a few of them, army children are as well- adjusted as any others, if not more so. What the professor doesn't appear to understand is the fact that in such situations children will adapt much better than adults.\" 25 ______ When this, was put to Professor Martin, he said they had never suggested that all such children were backward or disturbed in some way, but in their experience they had found out that the majority had problems.",
-      "\"Our findings indicate that while the extremely bright child can cope 30 with changes without harming his or her general academic progress, the majority of children suffer from constantly having to enter a new learning environment.\""
+      "The results of a new survey published in the form of a report have led to a certain amount of discussion. The survey was conducted by a team of educationalists from Coventry University, headed by Prof. B. J. Martin. According to the report, which claims to have strong statistical evidence, children who attend a number of different schools through their parents having to move around the country are not academically successful. There are also indications, says Professor Martin, of an unusually high rate of psychological disturbance among such children.",
+      "The professor, who has long suspected that the effect on children whose parents travel to different parts of the country in search of work has not been sufficiently researched, stresses that this is not simply an expression of opinions. \"We're not dealing here with opinions\", he says. \"It's true, my personal feeling is that children should stay in one school. However, our findings are based on research and not on any personal attitudes that Î or my colleagues may have on the subject.\"",
+      "Captain Thomas James, an army lecturer for the past 20 years and himself a father of two said: \"I've never heard such rubbish. As far as I'm concerned, absolutely no harm is done to the education of children who change schools regularly - as long as they keep to the same system, as in our army schools. In my experience, and I've known quite a few of them, army children are as well- adjusted as any others, if not more so. What the professor doesn't appear to understand is the fact that in such situations children will adapt much better than adults.\"",
+      "When this, was put to Professor Martin, he said they had never suggested that all such children were backward or disturbed in some way, but in their experience they had found out that the majority had problems.",
+      "\"Our findings indicate that while the extremely bright child can cope with changes without harming his or her general academic progress, the majority of children suffer from constantly having to enter a new learning environment.\""
     ],
     "footnotes": [],
     "sections": [
@@ -18329,9 +18786,9 @@ window.BOOK = [
     "bookPage": "276–277",
     "paragraphs": [
       "The Royal National Institute for the Blind (RNIB) is trying to help the 130,000 blind people in Britain. Most of these people are 75 or older, which is an age when it is difficult to make a new start.",
-      "Things are difficult if you are born blind but if you lose your sight 5 later in life, it is worse. It takes time to adjust to your new life without sight. How easily you do this depends on your age, your character and the help you get from people around you.",
-      "Think of the things we do every day like pouring a cup of tea, telling the time, or playing a game of cards. Imagine how difficult it will be to 10 do any one of them if you are blind.",
-      "RNIB grew from the idea of one man, Dr. Thomas Armitage, who formed a committee in 1868 to find the best method of reading by fingers. Armitage was a physician who had lost his sight and decided to spend the rest of his life improving conditions for blind people. He 15 thought the first thing thev needed was a good education. Schools for blind children in the nineteenth century used many different kinds of raised alphabet. Some were shaped like ordinary print, others were simplified forms of our alphabet like the Moon system, which we still use. However, most could only be produced by a printing press, so 20 there was no way for a blind person to write. With so many methods in use very few books could be published in each type. Armitage's committee took two years to decide that Braille, which could be written as well as read, was the best and now it is used all over the world, in Chinese and in Russian, in Arabic and in Greek."
+      "Things are difficult if you are born blind but if you lose your sight later in life, it is worse. It takes time to adjust to your new life without sight. How easily you do this depends on your age, your character and the help you get from people around you.",
+      "Think of the things we do every day like pouring a cup of tea, telling the time, or playing a game of cards. Imagine how difficult it will be to do any one of them if you are blind.",
+      "RNIB grew from the idea of one man, Dr. Thomas Armitage, who formed a committee in 1868 to find the best method of reading by fingers. Armitage was a physician who had lost his sight and decided to spend the rest of his life improving conditions for blind people. He thought the first thing thev needed was a good education. Schools for blind children in the nineteenth century used many different kinds of raised alphabet. Some were shaped like ordinary print, others were simplified forms of our alphabet like the Moon system, which we still use. However, most could only be produced by a printing press, so there was no way for a blind person to write. With so many methods in use very few books could be published in each type. Armitage's committee took two years to decide that Braille, which could be written as well as read, was the best and now it is used all over the world, in Chinese and in Russian, in Arabic and in Greek."
     ],
     "footnotes": [],
     "sections": [
@@ -18425,7 +18882,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -18474,10 +18933,10 @@ window.BOOK = [
     "rawTitle": "HOW TO SEE' A CITY",
     "bookPage": "277–278",
     "paragraphs": [
-      "For anyone visiting a great city for the first time and determined to get as much out of it as possible, there are two golden rules. Travel by train and arrive in the evening. The advantage of the former is that it delivers you immediately in the city centre, avoiding the traffic and the 5 depressing suburbs. An evening arrival, on the other hand, means the visit can start with relaxation. You go straight to your hotel, settle into your room, have a nice long drink - preferably in a steaming bath, and then stroll off to a small restaurant for dinner. Never, particularly on that first evening - unless it is very late or you are very, very tired- eat 10 in the hotel. Hotel restaurants, in the great cities, serve bland and boring food.",
-      "All cities look better at night; the ugly ones because you can't see them so well, the beautiful ones because - in most cases - you can see them better, thanks to lights. However, detailed sightseeing should be 15 done by day, because the museums and galleries and monuments of one kind or another are not open during the hours of darkness. But remember: cities are not only made up of museums and galleries. Above all, cities are architecture; and architecture, if looked at properly, can give you as much pleasure as any number of pictures or showcases. So 20 all we need to do is train our eye to see the architecture. The trouble is because we see it all around us, all the time, we tend not to see it at all.",
-      "Now, there are three ways of looking at the architecture of cities: on foot, from a boat on a river or canal, or from a bus. Obviously, the most important thing is to be able to look up. Most buildings, like most 25 people, get more interesting towards the top. Heads, after all, are much more interesting than feet!",
-      "Once your tour of the city is complete, return to the central square - if there is one. Find the best postcard shop, buy as many postcards as possible, note the places you still haven't seen, and think back over the 30 ones you have, with the help of these postcards. And don't forget to send several of these postcards to your home address, because when you come back home, these postcards will continue to remind you of the places you have visited, from their place on the mantelpiece in your house."
+      "For anyone visiting a great city for the first time and determined to get as much out of it as possible, there are two golden rules. Travel by train and arrive in the evening. The advantage of the former is that it delivers you immediately in the city centre, avoiding the traffic and the depressing suburbs. An evening arrival, on the other hand, means the visit can start with relaxation. You go straight to your hotel, settle into your room, have a nice long drink - preferably in a steaming bath, and then stroll off to a small restaurant for dinner. Never, particularly on that first evening - unless it is very late or you are very, very tired- eat in the hotel. Hotel restaurants, in the great cities, serve bland and boring food.",
+      "All cities look better at night; the ugly ones because you can't see them so well, the beautiful ones because - in most cases - you can see them better, thanks to lights. However, detailed sightseeing should be done by day, because the museums and galleries and monuments of one kind or another are not open during the hours of darkness. But remember: cities are not only made up of museums and galleries. Above all, cities are architecture; and architecture, if looked at properly, can give you as much pleasure as any number of pictures or showcases. So all we need to do is train our eye to see the architecture. The trouble is because we see it all around us, all the time, we tend not to see it at all.",
+      "Now, there are three ways of looking at the architecture of cities: on foot, from a boat on a river or canal, or from a bus. Obviously, the most important thing is to be able to look up. Most buildings, like most people, get more interesting towards the top. Heads, after all, are much more interesting than feet!",
+      "Once your tour of the city is complete, return to the central square - if there is one. Find the best postcard shop, buy as many postcards as possible, note the places you still haven't seen, and think back over the ones you have, with the help of these postcards. And don't forget to send several of these postcards to your home address, because when you come back home, these postcards will continue to remind you of the places you have visited, from their place on the mantelpiece in your house."
     ],
     "footnotes": [],
     "sections": [
@@ -18540,7 +18999,7 @@ window.BOOK = [
         "items": [
           {
             "id": "1",
-            "q": "suburb (line 5) ______ a) without any taste 2 stroll off (line 8) ______ D) a 9,ass container with valuable objects inside ' ______ that people can look at",
+            "q": "suburb (line 5) a) without any taste 2 stroll off (line 8) D) a 9, a s s container with valuable objects inside ' that people can look at",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -18549,16 +19008,14 @@ window.BOOK = [
           },
           {
             "id": "3",
-            "q": "particularly (line 8)",
-            "options": [
-              "c) correcl|y a nd satisfactorliy"
-            ],
-            "type": "mcq",
+            "q": "particularly (line 8) c) c o r r e c l | y a n d s a t i s f a c t o r l i y",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
             "id": "4",
-            "q": "bland (line 10) ______ d) n area of a town or city away from the ______ a",
+            "q": "bland (line 10) d) an area of a town or city away from the",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -18567,7 +19024,7 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "properly (line 18) ______ centre * u ~ ~ /r„~ «m e) walk in a slow, relaxed way",
+            "q": "properly (line 18) ______ c e n t r e * u ~ ~ /r„~ «m e) walk in a slow, relaxed way",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -18576,7 +19033,7 @@ window.BOOK = [
           },
           {
             "id": "6",
-            "q": "showcase (line 19) ' ______ ' f) a wood or stone shelf above the fire place",
+            "q": "showcase (line 19) ______ ' ______ ' f) a wood or stone shelf above the fire place",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -18585,7 +19042,7 @@ window.BOOK = [
           },
           {
             "id": "7",
-            "q": "mantelpiece (line 33) p „ ______ g) eS ecia y",
+            "q": "mantelpiece (line 33) ______ g) e Spe c i a„y",
             "options": [],
             "type": "open",
             "skill": "detail",
@@ -18607,7 +19064,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -18669,16 +19128,23 @@ window.BOOK = [
     "bookPage": "279–280",
     "paragraphs": [
       "Would you jump off the Great Wall of China for £300 a day?",
-      "A stuntperson is a man or woman who does all the dangerous acting work in films. This can be anything from a simple fall into a swimming pool, to jumping from the top of a very tall building. It sounds like a crazy job that you'd have to be mad to try, but there are actually lots of 5 people who want to do it. Sarah Franzi, twenty-four, is one of Britain's sixteen professional stuntwomen. (There are a hundred and sixty stuntmen in the country.) We asked Sarah how she came to be a stuntwoman.",
-      "\"From when I was young I'd trained to be a dancer, and for seven 10 years after school I was rarely out of work. But a dancer's professional life is pretty short, and my father suggested I should think about doing stunt work after I'd given up dancing. I thought about it for the next two years. Then I decided to take the risk and started the training course.",
-      "15 ______ For six months, I worked really hard every day, all day. I had to learn different skills - sub-aqua, sky-diving, horse-riding, etc.\"",
-      "Sarah finished the course and applied to the Stunt Committee (the group which decides whether you're accepted as a professional stuntperson or not). Two weeks after she was accepted, Sarah was 20 throwing herself off the Great Wall of China in Superman IV.",
-      "\"I was very lucky to get work so quickly. I had a small part, playing a tourist who fell off the Wall after an earthquake. The tourist was rescued from death by Superman, of course. Actually, I fell 25 metres onto cardboard boxes! You can't use anything softer than those. 25 like mattresses for instance, because you'd bounce back up into view of the camera. Instead, you just have to learn to fall properly. It's quite dangerous but I enjoy taking risks which are part of the job.",
+      "A stuntperson is a man or woman who does all the dangerous acting work in films. This can be anything from a simple fall into a swimming pool, to jumping from the top of a very tall building. It sounds like a crazy job that you'd have to be mad to try, but there are actually lots of people who want to do it. Sarah Franzi, twenty-four, is one of Britain's sixteen professional stuntwomen. (There are a hundred and sixty stuntmen in the country.) We asked Sarah how she came to be a stuntwoman.",
+      "\"From when I was young I'd trained to be a dancer, and for seven years after school I was rarely out of work. But a dancer's professional life is pretty short, and my father suggested I should think about doing stunt work after I'd given up dancing. I thought about it for the next two years. Then I decided to take the risk and started the training course.",
+      "For six months, I worked really hard every day, all day. I had to learn different skills - sub-aqua, sky-diving, horse-riding, etc.\"",
+      "Sarah finished the course and applied to the Stunt Committee (the group which decides whether you're accepted as a professional stuntperson or not). Two weeks after she was accepted, Sarah was throwing herself off the Great Wall of China in Superman IV.",
+      "\"I was very lucky to get work so quickly. I had a small part, playing a tourist who fell off the Wall after an earthquake. The tourist was rescued from death by Superman, of course. Actually, I fell 25 metres onto cardboard boxes! You can't use anything softer than those. like mattresses for instance, because you'd bounce back up into view of the camera. Instead, you just have to learn to fall properly. It's quite dangerous but I enjoy taking risks which are part of the job.",
       "HOW TO BECOME A STUNTPERSON",
-      "To be accepted as a stuntperson, you have to be between 18-30 years 30 old and a full member of Equity, The Actors' Union. You also have to reach a very high standard in at least six of the skills listed below. They should fall within at least three of the groups, but not more than two of the skills should fall within any one group. The groups are:",
-      "Group A - Fighting ______ Group B - Falling",
-      "Fencing, Boxing ______ Diving",
-      "Judo or Wrestling ______ Parachuting Group C - Riding and Driving Group D - Agility and Strength Horse riding ______ Gymnastics C^r driving ______ Group E-Water Motor-cycle riding ______ Swimming",
+      "To be accepted as a stuntperson, you have to be between 18-30 years old and a full member of Equity, The Actors' Union. You also have to reach a very high standard in at least six of the skills listed below. They should fall within at least three of the groups, but not more than two of the skills should fall within any one group. The groups are:",
+      "Group A - Fighting",
+      "Group B - Falling",
+      "Fencing, Boxing",
+      "Diving",
+      "Judo or Wrestling",
+      "Parachuting Group C - Riding and Driving",
+      "Group D - Agility and Strength Horse riding",
+      "Gymnastics C^r driving",
+      "Group E-Water Motor-cycle riding",
+      "Swimming",
       "Sub-aqua"
     ],
     "footnotes": [],
@@ -18726,7 +19192,7 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "They\" (line 31): '.",
+            "q": "They\" (line 31): ______ '.",
             "options": [],
             "type": "open",
             "skill": "vocab",
@@ -18869,7 +19335,9 @@ window.BOOK = [
               "d) last four years and cost eleven million pounds"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -19032,12 +19500,12 @@ window.BOOK = [
     "rawTitle": "FRIENDSHIP",
     "bookPage": "285–286",
     "paragraphs": [
-      "Friends play an important part in our lives, and although we may take the fact of friendship for granted, we often don't clearly understand how we make friends. While we get on well with a number of people, we are usually friends with only a very few - for example, the average 5 among students is about 6 per person.",
-      "Moreover, a great many relationships come under the term 'friendship'. In all cases, two peopie like one another and enjoy being together. However, the degree of closeness between them and the reasons for their mutual interest vary greatly. In other words, there are 10 many reasons for why two people share the same interest in each other.",
-      "At the very beginning, much depends on how people meet and on positive first impressions. As we get to know peopie, we take into consideration things like age, physical attractiveness, economic and social status and intelligence. Although these factors may not seem very 15 important, it is difficult to be friends when there is a big age difference or when the backgrounds are different.",
-      "As we get closer, we become interested in actual behaviour, facial expression and tone of voice. Friends will stand closer together and will spend more time looking at each other than people who just know each 20 other. Smiles and soft voices also express friendliness. It is because they may send out the wrong signals that shy people often have difficulty in making friends. To illustrate, their nervousness may be mistaken for unfriendliness. People who do not look at the eyes of those they are speaking to are not trusted. However, those people may 25 simply lack confidence.",
-      "Some relationships become stronger with argument and discussion, but usually intimate friends have similar ideas and beliefs and share the same attitudes and interests. Although some people become close friends immediately, it usually takes time to reach this point. The more 30 intimate people become, the more they rely on one another. People want to do friends favours and hate to disappoint them.",
-      "There are no friendship ceremonies but the support and understanding that results from shared experiences and feelings seems to create a powerful relationship which can overcome differences in 35 background and age."
+      "Friends play an important part in our lives, and although we may take the fact of friendship for granted, we often don't clearly understand how we make friends. While we get on well with a number of people, we are usually friends with only a very few - for example, the average among students is about 6 per person.",
+      "Moreover, a great many relationships come under the term 'friendship'. In all cases, two peopie like one another and enjoy being together. However, the degree of closeness between them and the reasons for their mutual interest vary greatly. In other words, there are many reasons for why two people share the same interest in each other.",
+      "At the very beginning, much depends on how people meet and on positive first impressions. As we get to know peopie, we take into consideration things like age, physical attractiveness, economic and social status and intelligence. Although these factors may not seem very important, it is difficult to be friends when there is a big age difference or when the backgrounds are different.",
+      "As we get closer, we become interested in actual behaviour, facial expression and tone of voice. Friends will stand closer together and will spend more time looking at each other than people who just know each other. Smiles and soft voices also express friendliness. It is because they may send out the wrong signals that shy people often have difficulty in making friends. To illustrate, their nervousness may be mistaken for unfriendliness. People who do not look at the eyes of those they are speaking to are not trusted. However, those people may simply lack confidence.",
+      "Some relationships become stronger with argument and discussion, but usually intimate friends have similar ideas and beliefs and share the same attitudes and interests. Although some people become close friends immediately, it usually takes time to reach this point. The more intimate people become, the more they rely on one another. People want to do friends favours and hate to disappoint them.",
+      "There are no friendship ceremonies but the support and understanding that results from shared experiences and feelings seems to create a powerful relationship which can overcome differences in background and age."
     ],
     "footnotes": [],
     "sections": [
@@ -19158,29 +19626,23 @@ window.BOOK = [
           },
           {
             "id": "3",
-            "q": "Which two differences between people are likely to prevent friendship?",
-            "options": [
-              "a) ______ . b)"
-            ],
-            "type": "mcq",
+            "q": "Which two differences between people are likely to prevent friendship? a) ______ . b)",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
             "id": "4",
-            "q": "Write four characteristics of an intimate friendship. a) b) c)",
-            "options": [
-              "d) ______ : ______ \\"
-            ],
-            "type": "mcq",
+            "q": "Write four characteristics of an intimate friendship. a) b) c) d) ______ : ______ \\",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           },
           {
             "id": "5",
-            "q": "What two things seem to create a powerful relationship? a)",
-            "options": [
-              "b) ______ ;;"
-            ],
-            "type": "mcq",
+            "q": "What two things seem to create a powerful relationship? a) b) ______ ; ______ ;",
+            "options": [],
+            "type": "open",
             "skill": "detail"
           }
         ]
@@ -19195,10 +19657,10 @@ window.BOOK = [
     "bookPage": "287–288",
     "paragraphs": [
       "We can trace all the problems of the American cities back to one starting point: we Americans don't like our cities very much.",
-      "That is strange. More than three-fourths of us now live in cities, and more are flocking to them every year. We are told that the problems in 5 our cities are receiving more attention in Washington.",
-      "However, it is historically true: in the American psychology, the city has been a basically suspect institution. Americans have related urban areas to Europe, which they believed to be full of dishonesty and illegal behaviour. Moreover, they believed that cities lacked spaciousness and 10 innocence, so easily found in rural areas. Therefore, it can be said that a strong anti-urban attitude runs through American thinking. The settlement of America was a reaction to the harsh conditions in European industrial centres. People came to America because there was available land and they wanted to escape from the bad influences of the 15 cities.",
-      "What has this got to do with the unpleasant situations of the modern cities? I think it has a lot to do with it. The United States has never thought that the American cities were worthy of improvement. It was believed that cities should support themselves. The reason behind this is 20 not directly the result of a 'the city is evil, and therefore, we will not help it1 attitude. It is more indirect. Billions of dollars are spent to preserve the family farms but nothing is done about an effective programme for jobs in the cities. In addition, although there have long been government agencies which deal with agriculture, small business, 25 veterans and commerce, the Department of Urban Development wasn't set up until 1965. Now consider this: the most important housing law was not the law that provided public housing; it was the law which provided low-interest mortgages for Americans who wanted to buy a home. More than anything, this made the suburban dream a reality. 30 800,000 middle-class New Yorkers left the city for the suburbs dreaming of grass and trees and a place for their children to play in. They were replaced by unskilled workers, who represented a further cost to the cities.",
-      "In other words, the world of urban America has become a dark place 35 which doesn't deserve support or help in the minds of Americans."
+      "That is strange. More than three-fourths of us now live in cities, and more are flocking to them every year. We are told that the problems in our cities are receiving more attention in Washington.",
+      "However, it is historically true: in the American psychology, the city has been a basically suspect institution. Americans have related urban areas to Europe, which they believed to be full of dishonesty and illegal behaviour. Moreover, they believed that cities lacked spaciousness and innocence, so easily found in rural areas. Therefore, it can be said that a strong anti-urban attitude runs through American thinking. The settlement of America was a reaction to the harsh conditions in European industrial centres. People came to America because there was available land and they wanted to escape from the bad influences of the cities.",
+      "What has this got to do with the unpleasant situations of the modern cities? I think it has a lot to do with it. The United States has never thought that the American cities were worthy of improvement. It was believed that cities should support themselves. The reason behind this is not directly the result of a 'the city is evil, and therefore, we will not help it1 attitude. It is more indirect. Billions of dollars are spent to preserve the family farms but nothing is done about an effective programme for jobs in the cities. In addition, although there have long been government agencies which deal with agriculture, small business, veterans and commerce, the Department of Urban Development wasn't set up until 1965. Now consider this: the most important housing law was not the law that provided public housing; it was the law which provided low-interest mortgages for Americans who wanted to buy a home. More than anything, this made the suburban dream a reality. 800,000 middle-class New Yorkers left the city for the suburbs dreaming of grass and trees and a place for their children to play in. They were replaced by unskilled workers, who represented a further cost to the cities.",
+      "In other words, the world of urban America has become a dark place which doesn't deserve support or help in the minds of Americans."
     ],
     "footnotes": [],
     "sections": [
@@ -19213,8 +19675,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "Americans don't like their cities (very much) 2. a) They have related urban areas to Europe, which they believed to be full of dishonestv and illegal behaviour b.i They believed that cities lacked spaciousness and innocence (, so easily found in rural areasV",
-            "answer": "Americans don't like their cities (very much) 2. a) They have related urban areas to Europe, which they believed to be full of dishonestv and illegal behaviour b.i They believed that cities lacked spaciousness and innocence (, so easily found in rural areasV"
+            "answerText": "cities",
+            "answer": "cities"
           },
           {
             "id": "2",
@@ -19222,8 +19684,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "F",
-            "answer": "F"
+            "answerText": "Americans",
+            "answer": "Americans"
           },
           {
             "id": "3",
@@ -19231,8 +19693,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "The law which provided low-interest mortgages for Americans who wanted to buy a home.",
-            "answer": "The law which provided low-interest mortgages for Americans who wanted to buy a home."
+            "answerText": "F",
+            "answer": "F"
           },
           {
             "id": "4",
@@ -19240,8 +19702,8 @@ window.BOOK = [
             "options": [],
             "type": "open",
             "skill": "vocab",
-            "answerText": "Because they were dreaming of grass and trees and a place for their children to play in. /To live in a place surrounded by grass, trees and (to find) a place for their clidren to play in.",
-            "answer": "Because they were dreaming of grass and trees and a place for their children to play in. /To live in a place surrounded by grass, trees and (to find) a place for their clidren to play in."
+            "answerText": "T",
+            "answer": "T"
           }
         ]
       },
@@ -19322,7 +19784,9 @@ window.BOOK = [
             "q": "What is the main reason for ail the problems of American cities?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "Americans don't like their cities (very much) 2. a) They have related urban areas to Europe, which they believed to be full of dishonestv and illegal behaviour b.i They believed that cities lacked spaciousness and innocence (, so easily found in rural areasV",
+            "answer": "Americans don't like their cities (very much) 2. a) They have related urban areas to Europe, which they believed to be full of dishonestv and illegal behaviour b.i They believed that cities lacked spaciousness and innocence (, so easily found in rural areasV"
           },
           {
             "id": "2",
@@ -19336,14 +19800,18 @@ window.BOOK = [
             "q": "What made the suburban dream a reality?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "The law which provided low-interest mortgages for Americans who wanted to buy a home.",
+            "answer": "The law which provided low-interest mortgages for Americans who wanted to buy a home."
           },
           {
             "id": "4",
             "q": "Why did New Yorkers leave the city for the suburbs?",
             "options": [],
             "type": "open",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "Because they were dreaming of grass and trees and a place for their children to play in. /To live in a place surrounded by grass, trees and (to find) a place for their clidren to play in.",
+            "answer": "Because they were dreaming of grass and trees and a place for their children to play in. /To live in a place surrounded by grass, trees and (to find) a place for their clidren to play in."
           },
           {
             "id": "5",
@@ -19355,7 +19823,9 @@ window.BOOK = [
               "d) When different government agencies were set up."
             ],
             "type": "mcq",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "a",
+            "answer": 0
           }
         ]
       }
@@ -19468,9 +19938,9 @@ window.BOOK = [
     "rawTitle": "COMMUNICATION AND CULTURE",
     "bookPage": "290–292",
     "paragraphs": [
-      "As the basic building blocks of communication, words communicate meaning, but culture is the most important factor that influences the meanings of words. Meaning is in the person, not in the word, and each person is the product of a particular culture. Thus, if we are 5 willing to learn to communicate well in a foreign language, we must understand the culture that affects the language. In other words, culture and communication are inseparably linked. You can't have one without the other because they are interconnected. Culture gives meaning and provides the context for communication, and the ability to communicate 10 allows us to act out our cultural values and to share our language and our culture.",
-      "But our own native language and culture are so much a part of us that we take them for granted. When we travel to another country, we don't think much about our language and culture but we carry our own 15 cultural views along with our passports and luggage; we never leave them behind. Using our own culture as the standard to judge other cultures is called ethnocentrism, and although they are unintentional, our ethnocentric ways of thinking and acting often get in the way of our understanding other languages and cultures. In other words, although 20 we don't plan to be ethnocentric, we think and behave in such a way that it becomes difficult for us to understand other languages and cultures. The willingness to understand a different culture is the cure for cultural blindness. Studying a new language provides the opportunity to develop different views because we also learn the context of the culture 25 that the language belongs to.",
-      "When linguists study a new language they often compare it to their own, and consequently they gain a better understanding of not only the new language, but of their own language as well. Students who study a foreign language will also learn more about their own native tongue by 30 comparing and contrasting the two languages. You can follow the same comparative method in learning more about culture - your own, as well as others'. Remember that each culture has developed a set of patterns that are right and appropriate for that culture. If people do things differently in another culture, they are not 'wrong' - they are just 35 different and suitable for that particular culture. Always thinking that 'culturally different' means 'culturally wrong' will only promote intercultural misunderstanding and this is what we should all try to avoid."
+      "As the basic building blocks of communication, words communicate meaning, but culture is the most important factor that influences the meanings of words. Meaning is in the person, not in the word, and each person is the product of a particular culture. Thus, if we are willing to learn to communicate well in a foreign language, we must understand the culture that affects the language. In other words, culture and communication are inseparably linked. You can't have one without the other because they are interconnected. Culture gives meaning and provides the context for communication, and the ability to communicate allows us to act out our cultural values and to share our language and our culture.",
+      "But our own native language and culture are so much a part of us that we take them for granted. When we travel to another country, we don't think much about our language and culture but we carry our own cultural views along with our passports and luggage; we never leave them behind. Using our own culture as the standard to judge other cultures is called ethnocentrism, and although they are unintentional, our ethnocentric ways of thinking and acting often get in the way of our understanding other languages and cultures. In other words, although we don't plan to be ethnocentric, we think and behave in such a way that it becomes difficult for us to understand other languages and cultures. The willingness to understand a different culture is the cure for cultural blindness. Studying a new language provides the opportunity to develop different views because we also learn the context of the culture that the language belongs to.",
+      "When linguists study a new language they often compare it to their own, and consequently they gain a better understanding of not only the new language, but of their own language as well. Students who study a foreign language will also learn more about their own native tongue by comparing and contrasting the two languages. You can follow the same comparative method in learning more about culture - your own, as well as others'. Remember that each culture has developed a set of patterns that are right and appropriate for that culture. If people do things differently in another culture, they are not 'wrong' - they are just different and suitable for that particular culture. Always thinking that 'culturally different' means 'culturally wrong' will only promote intercultural misunderstanding and this is what we should all try to avoid."
     ],
     "footnotes": [],
     "sections": [
@@ -19600,7 +20070,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -19695,7 +20167,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -19705,7 +20179,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "3",
@@ -19740,8 +20216,7 @@ window.BOOK = [
             ],
             "type": "tf",
             "skill": "tf",
-            "answerText": "F",
-            "answer": 1
+            "answerText": "1"
           }
         ]
       },
@@ -19962,7 +20437,9 @@ window.BOOK = [
               "d) like the other huts in the village"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 0
           },
           {
             "id": "2",
@@ -20021,7 +20498,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "2",
@@ -20031,7 +20510,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "3",
@@ -20041,7 +20522,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "4",
@@ -20051,7 +20534,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "F",
+            "answer": 1
           },
           {
             "id": "5",
@@ -20071,7 +20556,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           }
         ]
       }
@@ -20084,7 +20571,8 @@ window.BOOK = [
     "rawTitle": "WHAT IS THIS THING CALLED LOVE?",
     "bookPage": "299–300",
     "paragraphs": [
-      "What is love? Dr. Michael R. Liebowitz, assistant professor of clinical psychiatry at Columbia University, believes that falling in love is influenced by our brain chemistry. This connection is the focus of Dr. Liebowitz's book, The Chemistry of Love. In an interview with People magazine, he discussed his neurochemical theories of romance.",
+      "What is love? Dr. Michael R. Liebowitz, assistant professor of clinical psychiatry at Columbia University, believes that falling in love is influenced by our brain chemistry. This connection is the focus of Dr. Liebowitz's book, The Chemistry of Love. In an interview with People magazine,",
+      "he discussed his neurochemical theories of romance.",
       "Don't you find it upsetting to reduce an emotion like love to a chemical equation?",
       "I'm a big believer in romance. The emotions we feel when we're in love are so powerful that when they're going on, nobody thinks about chemicals in the brain. Look at it this way. I know how digestion works. I know what goes on in my body when I eat something. But that has nothing to do with my enjoyment of a good meal.",
       "What is love, chemically speaking?",
@@ -20097,7 +20585,8 @@ window.BOOK = [
       "Our pleasure centers need a minimum level of stimulation to function. Love lowers this level. When we're in love, it takes less stimulation to give us pleasure. That's why everything feels possible when you're in love, why everything looks more beautiful.",
       "Do people work better when they're in love, or are they too distracted?",
       "When people's emotional needs are being met, they work better. Love gives you more energy, more enthusiasm.",
-      "How do you keep love alive? How do you keep the PEA flowing in your own ten-and-a-half-year marriage?",
+      "How do you keep love alive?",
+      "How do you keep the PEA flowing in your own ten-and-a-half-year marriage?",
       "You need newness, sharing, and growth, My wife has changed careers lately. We shared that. She gave me a lot of ideas for this book. We were able to share that. We're buying a new home, an old farmhouse with some land. We'll be farmers together in a small way. All these shared changes are important. The brain has to experience a change, or there will be no excitement."
     ],
     "footnotes": [],
@@ -20222,12 +20711,15 @@ window.BOOK = [
     "rawTitle": "WHO'S CRAZY?",
     "bookPage": "301–303",
     "paragraphs": [
-      "A bizarre experiment in the United States has demonstrated that psychiatrists cannot distinguish effectively between people who are mentally ill and those who are not. According to its originators, the experiment demonstrates that the conventional psychiatric diagnosis 5 may not be perfect and psychiatrists may sometimes make mistakes. The experiment also lends considerable support to the position taken by radical psychiatrists like R.D. Laing, who argue that diagnoses of mental disease are often no more than convenient labels designed to make life easier for doctors.",
-      "10 ______ Eight perfectly normal people, by shamming symptoms of a mild kind, successfully gained admission to psychiatric wards where they remained undetected during their stay. Once admitted, their behaviour was normal in every way. They stopped pretending and behaved as normally as they could, but doctors and nurses continued to treat them 15 as disturbed.",
-      "In every case but one the diagnosis was schizophrenia. Once they were labelled as mentally ill, everything the 'pseudo-patients' did tended to confirm the diagnosis in the eyes of the medical staff, though other patients in the hospital were much less easy to convince. 20 ______ To gain admission, the pseudo-patients told the whole truth about their lives, their emotions and their personal relationships - all of which were within the normal range - and lied only about their names, symptoms, and in some cases their occupations. The symptoms they complained of were hearing disembodied voices saying the words 25 'empty', 'hollow' and 'thud'. This was sufficient in every case for them to be classified as mentally ill and admitted to the hospital.",
-      "As many as a third of the real patients inside detected that they were frauds. 'You're not crazy. You're a journalist or a professor. You're checking up on the hospital,' was 2 typical comment from a real patient. 30 ______ The experiment was carried out under the supervision of Professor D.L. Rosenhan of Stanford University, himself one of the eight pseudo-patients. Writing about the experiment in this week's Science, he concludes: \"We cannot distinguish mentally ill people from sane people in mental hospitals How many people, one wonders, are 35 sane but not recognised as sans in our psychiatric institutions?.,.. How many have been stigmatised by well-intentioned, but nevertheless erroneous, diagnoses?\"",
-      "In Professor Rosenhan's view, the hospital itself is an environment that distorts judgement. As evidence, he quotes what happened to the 40 patients who asked doctors perfectly sensible questions. They took the form: \"Pardon me, Dr. X, could you tell me when I will be eligible for ground privileges?\" - or some similar request, courteously presented. In, almost three-quarters of the cases the psychiatrist's response was to walk on, looking away. Only one doctor in 25 stopped and tried to 45 answer the question.",
-      "But the clinching piece of evidence comes from another experiment in which a hospital was warned that pseudo-patients would be presenting themselves. Faced with this threat to their professional reputation, the doctors admitting patients became much more 50 conservative in their diagnoses. Of 193 patients presenting themselves, one doctor was firmly convinced that 41 were frauds, while another doctor suspected 23. In fact, no pseudo-patients had arrived at all."
+      "A bizarre experiment in the United States has demonstrated that psychiatrists cannot distinguish effectively between people who are mentally ill and those who are not. According to its originators, the experiment demonstrates that the conventional psychiatric diagnosis may not be perfect and psychiatrists may sometimes make mistakes. The experiment also lends considerable support to the position taken by radical psychiatrists like R.D. Laing, who argue that diagnoses of mental disease are often no more than convenient labels designed to make life easier for doctors.",
+      "Eight perfectly normal people, by shamming symptoms of a mild kind, successfully gained admission to psychiatric wards where they remained undetected during their stay. Once admitted, their behaviour was normal in every way. They stopped pretending and behaved as normally as they could, but doctors and nurses continued to treat them as disturbed.",
+      "In every case but one the diagnosis was schizophrenia. Once they were labelled as mentally ill, everything the 'pseudo-patients' did tended to confirm the diagnosis in the eyes of the medical staff, though other patients in the hospital were much less easy to convince.",
+      "To gain admission, the pseudo-patients told the whole truth about their lives, their emotions and their personal relationships - all of which were within the normal range - and lied only about their names, symptoms, and in some cases their occupations. The symptoms they complained of were hearing disembodied voices saying the words 'empty', 'hollow' and 'thud'. This was sufficient in every case for them to be classified as mentally ill and admitted to the hospital.",
+      "As many as a third of the real patients inside detected that they were frauds. 'You're not crazy. You're a journalist or a professor. You're checking up on the hospital,' was 2 typical comment from a real patient.",
+      "The experiment was carried out under the supervision of Professor D.L. Rosenhan of Stanford University, himself one of the eight pseudo-patients. Writing about the experiment in this week's Science, he concludes: \"We cannot distinguish mentally ill people from sane people in mental hospitals",
+      "How many people, one wonders, are sane but not recognised as sans in our psychiatric institutions?.,.. How many have been stigmatised by well-intentioned, but nevertheless erroneous, diagnoses?\"",
+      "In Professor Rosenhan's view, the hospital itself is an environment that distorts judgement. As evidence, he quotes what happened to the patients who asked doctors perfectly sensible questions. They took the form: \"Pardon me, Dr. X, could you tell me when I will be eligible for ground privileges?\" - or some similar request, courteously presented. In, almost three-quarters of the cases the psychiatrist's response was to walk on, looking away. Only one doctor in 25 stopped and tried to answer the question.",
+      "But the clinching piece of evidence comes from another experiment in which a hospital was warned that pseudo-patients would be presenting themselves. Faced with this threat to their professional reputation, the doctors admitting patients became much more conservative in their diagnoses. Of 193 patients presenting themselves, one doctor was firmly convinced that 41 were frauds, while another doctor suspected 23. In fact, no pseudo-patients had arrived at all."
     ],
     "footnotes": [],
     "sections": [
@@ -20247,7 +20739,8 @@ window.BOOK = [
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "c 2.1 3. b 4. c S.c"
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "2",
@@ -20259,7 +20752,8 @@ window.BOOK = [
               "d) discussing"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "1"
           },
           {
             "id": "3",
@@ -20271,7 +20765,9 @@ window.BOOK = [
               "d) treated them in a strange way"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "4",
@@ -20283,7 +20779,9 @@ window.BOOK = [
               "d) people with the diagnosis of schizophrenia"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "c",
+            "answer": 2
           },
           {
             "id": "5",
@@ -20307,7 +20805,8 @@ window.BOOK = [
               "d) the medical staff"
             ],
             "type": "mcq",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "i"
           },
           {
             "id": "7",
@@ -20376,13 +20875,14 @@ window.BOOK = [
     "rawTitle": "BRITISH UNIVERSITIES",
     "bookPage": "304–305",
     "paragraphs": [
-      "There are 44 universities in Britain. These are divided into three types: the old established universities, such as Oxford (founded 1249), Cambridge and Edinburgh. Oxford and Cambridge together are often called Oxbridge; the 19th century universities such as London and 5 Manchester; the new universities established after World War IT, such as Essex, Lancaster, The New University of Ulster.",
+      "There are 44 universities in Britain. These are divided into three types: the old established universities, such as Oxford (founded 1249), Cambridge and Edinburgh. Oxford and Cambridge together are often called Oxbridge; the 19th century universities such as London and Manchester; the new universities established after World War IT, such as Essex, Lancaster, The New University of Ulster.",
       "Characteristics of the universities:",
-      "The old universities consist of a collection of independent colleges. Together they form the university, which is governed by a senate, the 10 main decision-making body in the university. Some 19th century universities have a combination of independent colleges and research institutes. London University is an example. Other universities developed during the 19th century out of single university colleges in provincial cities. Because their original buildings were often built of 15 brick, they are sometimes called 'redbrick' universities. The new universities were founded after World War II because the demand for higher education had increased.",
-      "So many more people wanted to study for a degree after 1945 that even the building of new universities did not solve the problem. In 20 certain areas of the country, the existing colleges of technology and other further education colleges were combined to form polytechnics. Thus, Britain was able to meet the increasing demand for higher education degrees. There are now 30 polytechnics, offering courses in the full range of subjects, from engineering to art. The Council of 25 National Academic Awards (CNAA) supervises polytechnic examinations and makes sure that a high standard is maintained in all polytechnics.",
+      "The old universities consist of a collection of independent colleges. Together they form the university, which is governed by a senate, the main decision-making body in the university. Some 19th century universities have a combination of independent colleges and research institutes. London University is an example. Other universities developed during the 19th century out of single university colleges in provincial cities. Because their original buildings were often built of brick, they are sometimes called 'redbrick' universities. The new universities were founded after World War II because the demand for higher education had increased.",
+      "So many more people wanted to study for a degree after 1945 that even the building of new universities did not solve the problem. In certain areas of the country, the existing colleges of technology and other further education colleges were combined to form polytechnics. Thus, Britain was able to meet the increasing demand for higher education degrees. There are now 30 polytechnics, offering courses in the full range of subjects, from engineering to art. The Council of National Academic Awards (CNAA) supervises polytechnic examinations and makes sure that a high standard is maintained in all polytechnics.",
       "Some special features of British university life:",
-      "Over 90% of full-time students receive grants from public or private 30 funds. The grants are paid towards tuition and living costs. Higher education is free for those people whose parents' income is below a certain level. Degree courses, leading to a B.A. or B.Sc, usually take three years. It is almost impossible to move from one university to another during a degree course, but if you do that, you will have to 35 begin the course again.",
-      "University students attend lectures.They also attend tutorials. These are discussion classes for a small group of students. In these classes, a tutor sets work for his students. Then, the teacher and the students get together every week or fortnight to discuss and criticise the work done 40 by each student."
+      "Over 90% of full-time students receive grants from public or private funds. The grants are paid towards tuition and living costs. Higher education is free for those people whose parents' income is below a certain level. Degree courses, leading to a B.A. or B.Sc, usually take three years. It is almost impossible to move from one university to another during a degree course, but if you do that, you will have to begin the course again.",
+      "University students attend lectures.They also attend tutorials. These are discussion classes for a small group of students. In these classes, a tutor sets work for his students. Then, the teacher and the students get together every week or fortnight to discuss and criticise the work done by each student.",
+      "304"
     ],
     "footnotes": [],
     "sections": [
@@ -20517,9 +21017,9 @@ window.BOOK = [
     "bookPage": "306–307",
     "paragraphs": [
       "By Dr. Ambrose Flint",
-      "Few people nowadays regard education as a privilege. They think that education is a special right for those who get it. Almost everyone recognises that it is important for every child to have the opportunity to learn. But in my opinion there is too much emphasis on equality in 5 education and not enough on quality. The reason for this is that politics and sociology interfere with educational standards. In other words, standards of education are influenced by politics and sociology.",
-      "It is obvious that everyone is different and every child has different abilities. One may be good at mathematics, another may be good at 10 languages. Some children like academic subjects while others prefer to do things with their hands. But there are a large number of educational theorists who disregard this. They ignore the fact that every child has different abilities. Thev insist that all children are equal and so every child must receive the same education. There is little justification for this 15 point of view; such theorists cannot give acceptable explanations. Besides, every examination proves it wrong. So the theorists go further and argue that all examinations are bad because it is unfair and socially undesirable for one child to get more marks in a test than another. There is a great deal of hypocrisy and self-interest in this argument. All it 20 proves, in my view, is that the theorists are afraid of parents' reactions when their theories are put into practice and shown to be nonsense. It is only natural for parents to want their children to be more successful than others and pass examinations.",
-      "Of course it is true that forty or fifty years ago a large number of 25 children were prevented from getting a good education because their parents could not afford & But the children who suffer nowadays are the exceptionally intelligent ones. Those who are unusually intelligent suffer a lot because they do not receive individual attention. It is therefore quite clear to me that every child should have the opportunity 30 to learn, but each child should be treated as an individual."
+      "Few people nowadays regard education as a privilege. They think that education is a special right for those who get it. Almost everyone recognises that it is important for every child to have the opportunity to learn. But in my opinion there is too much emphasis on equality in education and not enough on quality. The reason for this is that politics and sociology interfere with educational standards. In other words, standards of education are influenced by politics and sociology.",
+      "It is obvious that everyone is different and every child has different abilities. One may be good at mathematics, another may be good at languages. Some children like academic subjects while others prefer to do things with their hands. But there are a large number of educational theorists who disregard this. They ignore the fact that every child has different abilities. Thev insist that all children are equal and so every child must receive the same education. There is little justification for this point of view; such theorists cannot give acceptable explanations. Besides, every examination proves it wrong. So the theorists go further and argue that all examinations are bad because it is unfair and socially undesirable for one child to get more marks in a test than another. There is a great deal of hypocrisy and self-interest in this argument. All it proves, in my view, is that the theorists are afraid of parents' reactions when their theories are put into practice and shown to be nonsense. It is only natural for parents to want their children to be more successful than others and pass examinations.",
+      "Of course it is true that forty or fifty years ago a large number of children were prevented from getting a good education because their parents could not afford & But the children who suffer nowadays are the exceptionally intelligent ones. Those who are unusually intelligent suffer a lot because they do not receive individual attention. It is therefore quite clear to me that every child should have the opportunity to learn, but each child should be treated as an individual."
     ],
     "footnotes": [],
     "sections": [
@@ -20532,32 +21032,43 @@ window.BOOK = [
             "id": "1",
             "q": "Line 1, a 'privilege' is ______ .",
             "options": [
-              "a) the act of getting something ______ c) the opportunity to learn",
-              "b) a special right ______ d) an opinion which few people hold"
+              "a) the act of getting something",
+              "c) the opportunity to learn",
+              "b) a special right",
+              "d) an opinion which few people hold"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 2
           },
           {
             "id": "2",
             "q": "Line 6, to 'interfere with' is to ______ .",
             "options": [
-              "a) put too much emphasis on ______ ) influence c",
-              "b) reduce the quality of ______ d) be against standards"
+              "a) put too much emphasis on",
+              "c) influence",
+              "b) reduce the quality of",
+              "d) be against standards"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c"
+            "answerText": "c",
+            "answer": 1
           },
           {
             "id": "3",
             "q": "Line 12, to 'disregard' is to ______ .",
             "options": [
-              "a) insist b) ignore c) prefer d) prove"
+              "a) insist",
+              "b) ignore",
+              "c) prefer",
+              "d) prove"
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "4",
@@ -20659,7 +21170,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -20827,10 +21340,11 @@ window.BOOK = [
     "rawTitle": "WHERE ARE WE GOING?",
     "bookPage": "310–311",
     "paragraphs": [
-      "In 1829, when Stephenson entered his invention, the steam engine, for a competition, people were shocked to find that it was possible to travel at a dangerous speed of 36 m.p.h. There were many powerful opponents of the railway companies. Stage-coach owners, innkeepers 5 and horse dealers all saw their means of living threatened by the new rival: the canal companies became aware of a powerful competitor. If railway transport was to become widespread, they would lose their jobs. Another group of people who were against the introduction of the railways into Britain were those who were interested in the natural 10 conservation of the country. Trains were considered to be dangerous and it was said that they frightened cows and hens, killed birds with their smoke, and set houses on'f ire with their sparks. One man summed up the general feeling of the people when he said, \"The locomotion monster carrying eight tons of goods, navigated by a tail of smoke and 15 sulphur, comes through every man's ground between Manchester and Liverpool.\"",
-      "On the other hand, communication was certainly helped by the railways, now that trains were being used in postal service. And what made communication even faster was the electric telegraph, which was 20 introduced in 1840. The introduction of railways influenced other aspects of life as well. The laying of the tracks provided work for thousands and transporting people and goods w? made easier. In fact, travelling by rail soon became a common thing in everyone's life, and it is now difficult to imagine a world without railways or any other form 25 of rapid transport.",
+      "In 1829, when Stephenson entered his invention, the steam engine, for a competition, people were shocked to find that it was possible to travel at a dangerous speed of 36 m.p.h. There were many powerful opponents of the railway companies. Stage-coach owners, innkeepers and horse dealers all saw their means of living threatened by the new rival: the canal companies became aware of a powerful competitor. If railway transport was to become widespread, they would lose their jobs. Another group of people who were against the introduction of the railways into Britain were those who were interested in the natural conservation of the country. Trains were considered to be dangerous and it was said that they frightened cows and hens, killed birds with their smoke, and set houses on'f ire with their sparks. One man summed up the general feeling of the people when he said, \"The locomotion monster carrying eight tons of goods, navigated by a tail of smoke and sulphur, comes through every man's ground between Manchester and Liverpool.\"",
+      "On the other hand, communication was certainly helped by the railways, now that trains were being used in postal service. And what made communication even faster was the electric telegraph, which was introduced in 1840. The introduction of railways influenced other aspects of life as well. The laying of the tracks provided work for thousands and transporting people and goods w? made easier. In fact, travelling by rail soon became a common thing in everyone's life, and it is now difficult to imagine a world without railways or any other form 25 of rapid transport.",
       "But how much faster do we want to travel? How much further can transport be developed? Do we want the sea and air to be as cluttered as the roads, which are overcrowded with cars?",
-      "Apparently more and more means of transport ai eing invented. 30 For example, ten years ago Anthony Hawker bought a house with a canal around it, which he used as a testing place for models of his latest invention, a small hovercraft, and his friends laughed. They thought it was a dangerous pastime for someone who had no formal engineering training. \"I have never been so laughed at in my life. Everyone thought 35 I was mad. I was told it was totally impossible. Everyone said it wouldn't work,\" he said. But it did work and the result is a four-seater hovercraft. Meanwhile, Anthony Hawker is working on a flying saucer. It will probably work."
+      "Apparently more and more means of transport ai",
+      "eing invented. For example, ten years ago Anthony Hawker bought a house with a canal around it, which he used as a testing place for models of his latest invention, a small hovercraft, and his friends laughed. They thought it was a dangerous pastime for someone who had no formal engineering training. \"I have never been so laughed at in my life. Everyone thought I was mad. I was told it was totally impossible. Everyone said it wouldn't work,\" he said. But it did work and the result is a four-seater hovercraft. Meanwhile, Anthony Hawker is working on a flying saucer. It will probably work."
     ],
     "footnotes": [],
     "sections": [
@@ -20849,7 +21363,9 @@ window.BOOK = [
               "d) people who are against an idea"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
@@ -20894,7 +21410,9 @@ window.BOOK = [
               "F (False)"
             ],
             "type": "tf",
-            "skill": "tf"
+            "skill": "tf",
+            "answerText": "T",
+            "answer": 0
           },
           {
             "id": "2",
@@ -20922,7 +21440,7 @@ window.BOOK = [
           },
           {
             "id": "4",
-            "q": "It didn't take people long to accept the idt ravelling by rail.",
+            "q": "It didn't take people long to accept the idt ______ ravelling by rail.",
             "options": [
               "T (True)",
               "F (False)"
@@ -20984,11 +21502,11 @@ window.BOOK = [
     "rawTitle": "ENERGY-EFFICIENT BUILDINGS",
     "bookPage": "312–314",
     "paragraphs": [
-      "Architects, builders, construction managers and corporate planners are beginning to realise that energy-efficient buildings are not only politically correct but they are also cheaper to operate and offer a healthier environment for workers. These advantages are being 5 demonstrated by such structures as the Natural Resources Defense Council headquarters in New York City, the Environmental Defense Fund building in Washington, the Internationale Nederlanden Group Bank in Amsterdam and a regional government centre now under construction in Marseilles.",
-      "10 ______ Even the famous Wal-Mart chain is getting in on the act. The retailer is designing an 'environmental store' in Lawrence, Kansas, that could become the prototype for all future Wal-Marts. This first model will be built mostly of wood and concrete block-materials that require 33% less energy to produce than steel, and feature an elaborate, high-efficiency 15 lighting system enhanced by skylights that use holographic films to spread daylight evenly over the space. The store will have its own recycling centre so that shipping boxes never have to leave the site. And for the ultimate in recycling, the entire structure is designed to be converted easily to housing in the event that Wal-Mart decides to leave 20 the building.",
-      "The motivation for going green is sometimes idealistic, sometimes materialistic and usually a little of both. There is no question that traditional office structures are environmentally wasteful and destructive. In the U.S., such buildings account for one-third of the 25 nation's peak electricity consumption: they are costly to operate and will become even more so when new energy taxes go into effect. Furthermore, office air conditioners, together with the manufacturing processes used to make building materials, emit nearly one-quarter of all ozone-depleting chlorofluorocarbons. Of more immediate concern to 30 workers is the miserable quality of the air they breathe. Because of their design and the synthetic materials they employ, between one-third and one-half of all commercial buildings are filled with polluted air, in some cases 100 times as polluted as the air on the other side of the windows.",
-      "As awareness of such problems grows, so does the movement to go 35 green. The headquarters of the National Audubon Society is another example of energy-efficient buildings. It carries a little more than half the air conditioning capacity that the buildings of its size have. Furthermore, the building employs the latest lighting technology, including tiny sensors that adjust office illumination depending on 40 whether or not people are actually using the room and how much light is streaming through the windows.",
-      "Another key part of Audubon's plan was to look at construction materials. For instance, subfloors were made from homasote, a recycled newspaper product; floor coverings were fabricated from 45 recycled glass; and reception desks were built of mahogany that was harvested in a manner that does not destroy rainforests. Audubon's chief scientist, Jan Beyea says, \"We did our job\", and adds that the facility's overall success comes from being concerned about several hundred little things, each of which by itself seems to be rather unimportant."
+      "Architects, builders, construction managers and corporate planners are beginning to realise that energy-efficient buildings are not only politically correct but they are also cheaper to operate and offer a healthier environment for workers. These advantages are being demonstrated by such structures as the Natural Resources Defense Council headquarters in New York City, the Environmental Defense Fund building in Washington, the Internationale Nederlanden Group Bank in Amsterdam and a regional government centre now under construction in Marseilles.",
+      "Even the famous Wal-Mart chain is getting in on the act. The retailer is designing an 'environmental store' in Lawrence, Kansas, that could become the prototype for all future Wal-Marts. This first model will be built mostly of wood and concrete block-materials that require 33% less energy to produce than steel, and feature an elaborate, high-efficiency lighting system enhanced by skylights that use holographic films to spread daylight evenly over the space. The store will have its own recycling centre so that shipping boxes never have to leave the site. And for the ultimate in recycling, the entire structure is designed to be converted easily to housing in the event that Wal-Mart decides to leave the building.",
+      "The motivation for going green is sometimes idealistic, sometimes materialistic and usually a little of both. There is no question that traditional office structures are environmentally wasteful and destructive. In the U.S., such buildings account for one-third of the nation's peak electricity consumption: they are costly to operate and will become even more so when new energy taxes go into effect. Furthermore, office air conditioners, together with the manufacturing processes used to make building materials, emit nearly one-quarter of all ozone-depleting chlorofluorocarbons. Of more immediate concern to workers is the miserable quality of the air they breathe. Because of their design and the synthetic materials they employ, between one-third and one-half of all commercial buildings are filled with polluted air, in some cases 100 times as polluted as the air on the other side of the windows.",
+      "As awareness of such problems grows, so does the movement to go green. The headquarters of the National Audubon Society is another example of energy-efficient buildings. It carries a little more than half the air conditioning capacity that the buildings of its size have. Furthermore, the building employs the latest lighting technology, including tiny sensors that adjust office illumination depending on whether or not people are actually using the room and how much light is streaming through the windows.",
+      "Another key part of Audubon's plan was to look at construction materials. For instance, subfloors were made from homasote, a recycled newspaper product; floor coverings were fabricated from recycled glass; and reception desks were built of mahogany that was harvested in a manner that does not destroy rainforests. Audubon's chief scientist, Jan Beyea says, \"We did our job\", and adds that the facility's overall success comes from being concerned about several hundred little things, each of which by itself seems to be rather unimportant."
     ],
     "footnotes": [],
     "sections": [
@@ -21001,21 +21519,29 @@ window.BOOK = [
             "id": "1",
             "q": "Line 12, 'prototype' means ______ .",
             "options": [
-              "a) environmental store ______ c) well-designed mcdei",
-              "b) high-efficiency material d) first model"
+              "a) environmental store",
+              "c) well-designed mcdei",
+              "b) high-efficiency material",
+              "d) first model"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
             "q": "Line 39, 'illumination' means ______ .",
             "options": [
-              "a) capacity b) lighting c) employment ______ d) conditioning"
+              "a) capacity",
+              "b) lighting",
+              "c) employment",
+              "d) conditioning"
             ],
             "type": "mcq",
             "skill": "vocab",
-            "answerText": "b"
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "3",
@@ -21157,8 +21683,7 @@ window.BOOK = [
     "bookPage": "314–316",
     "paragraphs": [
       "Although climatologists believe that global warming may eventually trigger extreme weather variations like the ones we are experiencing, they say it is too early to prove a direct connection. The outbreak of freakish weather could also have been partly caused by one or more of the following large-scale atmospheric events:",
-      "EL NINO To meteorologists, the weather phenomenon named after a child is not a theory, but a recognisable and recurrent climatological event. Every few years around Christmas-time, a huge pool of warm sea water in the western Pacific begins to expand eastward toward Ecuador and disrupts weather patterns across half the earth's surface. The El Nino that began last year and is now breaking up has been linked to the flooding in Latin America, the unseasonably warm winter in North America and the droughts in Africa. PINATUBO The full effects of the eruption of Mount Pinatubo in the Philippines last June - probably the largest volcanic explosion of the 20th century - are starting to be felt this year. The volcano released 20 million tons of gas and ash into the stratosphere, where they formed a layer of dust that will scatter sunlight and could lower temperatures - by a quarter of a degree Celsius - for the next three or four years. Smoke from the Gulf-war fires, by contrast, never reached the stratosphere and had no measurable effect on the world's weather.",
-      "GREENHOUSE GASES It is known that the level of carbon dioxide, methane and other heat-trapping gases in the atmosphere has increased 50% since the start of the Industrial Revolution. Measurements also indicate that the world's average temperature has increased just over half a degree Celsius over the past 100 years. Computer models suggest that as the build-up of greenhouse gases continues, average temperatures could jump 1.7°C to 5°C over the next 60 years. Some scientists speculate that even a small rise in average temperatures could lead to greater extremes in weather patterns from time to time and place to place.",
+      "EL NINO To meteorologists, the weather phenomenon named after a child is not a theory, but a recognisable and recurrent climatological event. Every few years around Christmas-time, a huge pool of warm sea water in the western Pacific begins to expand eastward toward Ecuador and disrupts weather patterns across half the earth's surface. The El Nino that began last year and is now breaking up has been linked to the flooding in Latin America, the unseasonably warm winter in North America and the droughts in Africa. PINATUBO The full effects of the eruption of Mount Pinatubo in the Philippines last June - probably the largest volcanic explosion of the 20th century - are starting to be felt this year. The volcano released 20 million tons of gas and ash into the stratosphere, where they formed a layer of dust that will scatter sunlight and could lower temperatures - by a quarter of a degree Celsius - for the next three or four years. Smoke from the Gulf-war fires, by contrast, never reached the stratosphere and had no measurable effect on the world's weather. GREENHOUSE GASES It is known that the level of carbon dioxide, methane and other heat-trapping gases in the atmosphere has increased 50% since the start of the Industrial Revolution. Measurements also indicate that the world's average temperature has increased just over half a degree Celsius over the past 100 years. Computer models suggest that as the build-up of greenhouse gases continues, average temperatures could jump 1.7°C to 5°C over the next 60 years. Some scientists speculate that even a small rise in average temperatures could lead to greater extremes in weather patterns from time to time and place to place.",
       "The problem with sorting out these influences is that they interact in complex ways and may, to some extent, cancel each other out. Pinatubo's cooling effects could counteract the warming caused by greenhouse gases, at least over the short term. At the same time, El Nino's warming influence seems to have suppressed the early cooling effects of Pinatubo.",
       "Predicting the weather is, in the best of circumstances, a game of chance. Even with the most powerful supercomputers, forecasters will never be able to see ahead more than a couple of weeks with any accuracy. The main reason is that some of the influences that shape our weather are man-made. Experts say it could be 20 or 30 years before they know for certain what effect the build-up of greenhouse gases, the destruction of ancient forests or the depletion of the ozone layer have had. Policy-makers looking for excuses not to halt those trends will always be abie to point to scientific uncertainty. As climatologist Schneider puts it, \"We're insulting the system at a faster rate than we can understand.\" The risk is that by the time we understand what is happening to the weather, it may be too late to do anything about if."
     ],
@@ -21305,9 +21830,9 @@ window.BOOK = [
     "rawTitle": "AUTOMATION",
     "bookPage": "317–318",
     "paragraphs": [
-      "Automation is a component of technology. Technology, on the other hand, is the application of science to daily life. Man lived hundreds of thousands of years without it, until the Industrial Revolution in the eighteenth century. But 90 per cent of the people lived in poverty then. 5 Since the first Industrial Revolution, and during the present day 'automation revolution', the number of people who live in poverty in the industrialised countries has fallen to about 20 per cent.",
-      "Although technology solves many problems, it also creates many new ones. In the first place, new technology is necessary to correct the 10 harmful effects of previous technology; for example, if 'after burners' were made for automobile exhausts, air would be as clean as it was before the automobile polluted it. Secondly, a new technology may be possible but not economical, as in the case of solar energy. Thirdly, nearly all forms of technology can be for the good of man. But unless 15 technological advances are clearly understood, they can do more harm than good. This is also true for automation.",
-      "Furthermore, mass production techniques have produced a dependency on machines, which hasn't been full recognized yet. Although living standards in the industrialized world are the highest in 20 history, much of industry has become dependent on automated machinery, and people have become dependent on its products, such as washers, dryers and automobiles."
+      "Automation is a component of technology. Technology, on the other hand, is the application of science to daily life. Man lived hundreds of thousands of years without it, until the Industrial Revolution in the eighteenth century. But 90 per cent of the people lived in poverty then. Since the first Industrial Revolution, and during the present day 'automation revolution', the number of people who live in poverty in the industrialised countries has fallen to about 20 per cent.",
+      "Although technology solves many problems, it also creates many new ones. In the first place, new technology is necessary to correct the harmful effects of previous technology; for example, if 'after burners' were made for automobile exhausts, air would be as clean as it was before the automobile polluted it. Secondly, a new technology may be possible but not economical, as in the case of solar energy. Thirdly, nearly all forms of technology can be for the good of man. But unless technological advances are clearly understood, they can do more harm than good. This is also true for automation.",
+      "Furthermore, mass production techniques have produced a dependency on machines, which hasn't been full recognized yet. Although living standards in the industrialized world are the highest in history, much of industry has become dependent on automated machinery, and people have become dependent on its products, such as washers, dryers and automobiles."
     ],
     "footnotes": [],
     "sections": [
@@ -21385,9 +21910,9 @@ window.BOOK = [
     "bookPage": "318–319",
     "paragraphs": [
       "Automation is causing 'high levels of conflict' on the shop floor - not between management and trade unions, but between those who operate machines manually and those who supervise computer-operated machines - according to a report published today.",
-      "5 ______ The study says \"this new phenomenon may be changing the nature of industrial relations\". The applied psychologist who wrote the report claims that in introducing automation, firms spend 90% of their effort on technical and financial issues and less than 10% on the human and organisational ones. He accused firms of \"lack of communication and 10 failure to offer chances for participation\".",
+      "The study says \"this new phenomenon may be changing the nature of industrial relations\". The applied psychologist who wrote the report claims that in introducing automation, firms spend 90% of their effort on technical and financial issues and less than 10% on the human and organisational ones. He accused firms of \"lack of communication and failure to offer chances for participation\".",
       "\"An increasing trend is for management to involve human resource specialists at the strategic planning stage,\" he explained. \"The differences between old and new methods can become very wide if technology is not viewed as a partnership between man and machine,\" 15 he added. He also argues that \"more attention needs to be paid to job redesign, machinery layout, training and bonuses for those who possess special skills.\"",
-      "One of the surprising conclusions of this report, however, is that \"original fears that automation would bring about widespread loss of 20 jobs have been reduced over time.\""
+      "One of the surprising conclusions of this report, however, is that \"original fears that automation would bring about widespread loss of jobs have been reduced over time.\""
     ],
     "footnotes": [],
     "sections": [
@@ -21464,7 +21989,7 @@ window.BOOK = [
     "bookPage": "320–321",
     "paragraphs": [
       "The 1982 eruption of Mexico's El Chichon volcano sent vast quantities of ash high into the stratosphere. If a University of New Mexico scientist is correct, the ash which went up hasn't all come down yet.",
-      "5 ______ Most scientists assume that volcanic ash falls to earth within a year or two after an eruption. But Frans J.M. Rietmeijer says that he can show that tiny particles collected in 1985 by a balloon above Texas had come out from El Chichon. What's more, he believes that because volcanic particles are flat and fall more slowly than spherical particles, 10 thev may remain aloft for a hundred years or more. The balloon was originally designed to collect particles of meteoric origin. It took samples of the air at an altitude of 35 kilometres - near the top of El Chichon's plume of ash. Rietmeijer says the particles that he analysed chemically match the ash from the volcano."
+      "Most scientists assume that volcanic ash falls to earth within a year or two after an eruption. But Frans J.M. Rietmeijer says that he can show that tiny particles collected in 1985 by a balloon above Texas had come out from El Chichon. What's more, he believes that because volcanic particles are flat and fall more slowly than spherical particles, thev may remain aloft for a hundred years or more. The balloon was originally designed to collect particles of meteoric origin. It took samples of the air at an altitude of 35 kilometres - near the top of El Chichon's plume of ash. Rietmeijer says the particles that he analysed chemically match the ash from the volcano."
     ],
     "footnotes": [],
     "sections": [
@@ -21555,11 +22080,11 @@ window.BOOK = [
     "bookPage": "321–323",
     "paragraphs": [
       "Advertising is about creating images, and this is especially true when advertising food and drink. What the food looks like is more important than what it tastes like.",
-      "To sell food successfully, it must look appetizing. Milk must look 5 cold, bread must look freshly-baked, fruit must look juicy. Television advertising of food often uses movement. Obviously, food looks especially tasty when it moves. Chocolate sauce looks more delicious when you see it being poured over ice cream than if it is in a bowl.",
-      "Sound effects - but not background music - also help to sell food: 10 sausages frying in a pan are mouth-watering. A TV advertisement for a brand of coffee had the sound of coffee being poured in the background. The advertisement was so successful that it lasted five years.",
-      "The colour of food and the colour of packaging are also very 15 important. If the colour of the food looks wrong, people won't eat it because they associate food with certain colours. Nobody would eat blue bread or drink blue beer. Therefore, in advertising food, purple gray and, in some cases, white are unpopular colours.",
-      "How people expect something to taste often influences how it 20 actually does taste. Researchers gave some mineral water to two groups of people. They told one group that the water was mineral water and asked: \"What does it taste like?\" The answer was: \"It tastes nice.\" Then the researchers told the other group that the mineral water was tap water. The second group said the water tasted a bit strange and not very 25 nice. The word 'tap' created an unpleasant image of chlorine.",
-      "It is the same for packaging. A food manufacturer was trying to decide whether to sell his product in a glass jar or a can. He gave a group of people the same product in both a glass jar and a can and asked them to taste it. They all claimed that the product in the glass jar 30 tasted better.",
+      "To sell food successfully, it must look appetizing. Milk must look cold, bread must look freshly-baked, fruit must look juicy. Television advertising of food often uses movement. Obviously, food looks especially tasty when it moves. Chocolate sauce looks more delicious when you see it being poured over ice cream than if it is in a bowl.",
+      "Sound effects - but not background music - also help to sell food: sausages frying in a pan are mouth-watering. A TV advertisement for a brand of coffee had the sound of coffee being poured in the background. The advertisement was so successful that it lasted five years.",
+      "The colour of food and the colour of packaging are also very important. If the colour of the food looks wrong, people won't eat it because they associate food with certain colours. Nobody would eat blue bread or drink blue beer. Therefore, in advertising food, purple gray and, in some cases, white are unpopular colours.",
+      "How people expect something to taste often influences how it actually does taste. Researchers gave some mineral water to two groups of people. They told one group that the water was mineral water and asked: \"What does it taste like?\" The answer was: \"It tastes nice.\" Then the researchers told the other group that the mineral water was tap water. The second group said the water tasted a bit strange and not very 25 nice. The word 'tap' created an unpleasant image of chlorine.",
+      "It is the same for packaging. A food manufacturer was trying to decide whether to sell his product in a glass jar or a can. He gave a group of people the same product in both a glass jar and a can and asked them to taste it. They all claimed that the product in the glass jar tasted better.",
       "So it seems to be true, image is everything."
     ],
     "footnotes": [],
@@ -21579,7 +22104,9 @@ window.BOOK = [
               "d) find"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -21690,11 +22217,11 @@ window.BOOK = [
     "rawTitle": "ARE YOU REALLY A NON-SMOKER?",
     "bookPage": "324–325",
     "paragraphs": [
-      "The results of a study done in Japan showed that wives who did not smoke but were exposed to their husbands' cigarette smoke developed lung cancer at a much higher rate than those whose husbands did not smoke. For them, the risk of developing lung cancer was directly 5 related to the amount their husbands smoked. This was about one-third of the risk of developing lung cancer taken by smokers.",
-      "This study strengthens the thesis that the effect of tobacco smoke on the non-smoker, which has been called passive, secondhand or involuntary smoking, may be a cause of lung cancer in the general 10 population.",
-      "The study also strengthens the evidence which implies that passive smoking is a health hazard. A study published last year suggested that passive smoking might cause damage to the small airways in the lungs of non-smokers. Other studies have suggested that passive smoking 15 may worsen non-smokers' pre-existing chronic heart and lung conditions.",
-      "Lung cancer is a major health problem throughout the world. It is estimated that in 1997, 122,000 Americans will be told that they have lung cancer. Moreover, only about 10 per cent of these will live another 20 five or more years because of the ineffectiveness of available treatments.",
-      "The lungs are the leading sites of cancer in the U.S. among men who are 35 and over. In women, lung cancer deaths are rising so fast that experts expect them to exceed breast cancer deaths by the middle of this 25 decade, becoming the No.l cancer killer of women.",
+      "The results of a study done in Japan showed that wives who did not smoke but were exposed to their husbands' cigarette smoke developed lung cancer at a much higher rate than those whose husbands did not smoke. For them, the risk of developing lung cancer was directly related to the amount their husbands smoked. This was about one-third of the risk of developing lung cancer taken by smokers.",
+      "This study strengthens the thesis that the effect of tobacco smoke on the non-smoker, which has been called passive, secondhand or involuntary smoking, may be a cause of lung cancer in the general population.",
+      "The study also strengthens the evidence which implies that passive smoking is a health hazard. A study published last year suggested that passive smoking might cause damage to the small airways in the lungs of non-smokers. Other studies have suggested that passive smoking may worsen non-smokers' pre-existing chronic heart and lung conditions.",
+      "Lung cancer is a major health problem throughout the world. It is estimated that in 1997, 122,000 Americans will be told that they have lung cancer. Moreover, only about 10 per cent of these will live another five or more years because of the ineffectiveness of available treatments.",
+      "The lungs are the leading sites of cancer in the U.S. among men who are 35 and over. In women, lung cancer deaths are rising so fast that experts expect them to exceed breast cancer deaths by the middle of this decade, becoming the No.l cancer killer of women.",
       "As evidence linking the rise of lung cancer with cigarette smoking has increased, many experts have theorized that passive smokers have a greater risk of developing lung cancer than those who are not exposed to smoke. Such theories are based on the knowledge that second-hand smoke of cigarettes contains large amounts of toxic substances."
     ],
     "footnotes": [],
@@ -21714,7 +22241,9 @@ window.BOOK = [
               "d) one-third of the risk to direct smokers"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -21811,12 +22340,12 @@ window.BOOK = [
     "rawTitle": "SCHOOL INSPECTORS",
     "bookPage": "326–327",
     "paragraphs": [
-      "England's 400 inspectors provide small teams to go into selected schools for inspection every year. This is sometimes because they have been criticised by parents, councillors or the press. There may be other reasons: possibly a school is known for its particularly high standards, 5 in which case the Inspectorate will wish to learn the secret and pass it on to the Minister concerned. Possibly, an informal inspector's visit has already dug up signs of trouble. This would certainly lead to a fuller inspection. The inspection may take 3-5 days or sometimes longer according to school type or size.",
-      "10 ______ Schools cannot refuse to be inspected; nor can the inspectors order the dismissal of any member of staff. Teachers are not their concern. Teaching is. This is not to say that an awful teacher will be ignored. Remarks will certainly be made to the headmaster and the chief education officer - but they will be verbal, not written.",
-      "15 ______ So what is it that the inspectors do? For one thing, they will want to take a close look at the courses offered and what standards are achieved by pupils. They also compare teachers' qualifications with the subjects they teach. All too often teachers qualified in, say, history are forced to teach maths, where there is a shortage.",
-      "20 ______ Examination results are also looked at carefully, so are the school's disciplinary arrangements, its accommodation (do pupils have to sit in the corridors or in mobile classrooms; are lavatories outside; does the roof leak when it rains?) and the textbooks and equipment used.",
-      "Before leaving the inspected school, the inspectors will give the head 25 and local authority leader some indication of its findings. So the reports, which take some months to put together and print, do not come as a total surprise.",
-      "There are about 30,000 schools, colleges and polytechnics in England. Although there are only about 250 formal inspections a year, 30 visits are far more numerous. Last year alone, three out of four secondary schools, one-quarter of all primary and middle schools, almost half of the special schools, nine out of ten higher education colleges were visited."
+      "England's 400 inspectors provide small teams to go into selected schools for inspection every year. This is sometimes because they have been criticised by parents, councillors or the press. There may be other reasons: possibly a school is known for its particularly high standards, in which case the Inspectorate will wish to learn the secret and pass it on to the Minister concerned. Possibly, an informal inspector's visit has already dug up signs of trouble. This would certainly lead to a fuller inspection. The inspection may take 3-5 days or sometimes longer according to school type or size.",
+      "Schools cannot refuse to be inspected; nor can the inspectors order the dismissal of any member of staff. Teachers are not their concern. Teaching is. This is not to say that an awful teacher will be ignored. Remarks will certainly be made to the headmaster and the chief education officer - but they will be verbal, not written.",
+      "So what is it that the inspectors do? For one thing, they will want to take a close look at the courses offered and what standards are achieved by pupils. They also compare teachers' qualifications with the subjects they teach. All too often teachers qualified in, say, history are forced to teach maths, where there is a shortage.",
+      "Examination results are also looked at carefully, so are the school's disciplinary arrangements, its accommodation (do pupils have to sit in the corridors or in mobile classrooms; are lavatories outside; does the roof leak when it rains?) and the textbooks and equipment used.",
+      "Before leaving the inspected school, the inspectors will give the head and local authority leader some indication of its findings. So the reports, which take some months to put together and print, do not come as a total surprise.",
+      "There are about 30,000 schools, colleges and polytechnics in England. Although there are only about 250 formal inspections a year, visits are far more numerous. Last year alone, three out of four secondary schools, one-quarter of all primary and middle schools, almost half of the special schools, nine out of ten higher education colleges were visited."
     ],
     "footnotes": [],
     "sections": [
@@ -21829,10 +22358,15 @@ window.BOOK = [
             "id": "1",
             "q": "Line 7, 'dug up' means",
             "options": [
-              "a) discovered b) made a hole c) removed from ground d) searched"
+              "a) discovered",
+              "b) made a hole",
+              "c) removed from ground",
+              "d) searched"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -21929,10 +22463,11 @@ window.BOOK = [
     "rawTitle": "PAIN",
     "bookPage": "328–329",
     "paragraphs": [
-      "Pain is a common and definite event which can be easily recognised; but the observation of its effect on character or behaviour is less easy, less complete, and less exact, especially in the temporary relation of doctor and patient. In spite of this difficulty, certain impressions 5 gradually take form in the course of medical practice, and are confirmed as experience grows.",
-      "A short attack of severe physical pain is overwhelming while it lasts. The sufferer is not usually loud in his complaints. He will beg for relief but does not waste his breath on explaining his troubles. It is 10 unusual for him to lose control and to become wild and irrational. It is rare for the severest physical pain to become in this sense unbearable. When short, severe, physical pain passes, it leaves no obvious alteration in behaviour.",
-      "Long-continued pain has more noticeable effects. It is often accepted 15 with little or no complaint and great strength and resignation are developed, resulting in a determination to conceal suffering. Only some victims of chronic pain become irritable in character, selfishly expecting care from others all the time. The wonder is that the failures are so few and the heroes so many; there is a challenge in physical pain which 20 most can recognise and answer.",
-      "Mental pain is less dramatic than physical pain, but it is more common and also harder to bear. The frequent attempt to conceal mental pain increases the burden; it is easier to say 'My tooth is aching' than to say 'My heart is broken'. Yet, if the cause is accepted and faced, the 25 conflict will strengthen and purify the character and in time die pain will usually pass. Sometimes, however, it persists and the effect is devastating. In such cases if the cause is not faced or not recognised, it produces the state of chronic mental illness. But some, by heroism, overcome even chronic mental pain. They produce brilliant work and 30 strengthen, harden and sharpen their characters till the}' become like steel."
+      "Pain is a common and definite event which can be easily recognised; but the observation of its effect on character or behaviour is less easy, less complete, and less exact, especially in the temporary relation of doctor and patient. In spite of this difficulty, certain impressions gradually take form in the course of medical practice, and are confirmed as experience grows.",
+      "A short attack of severe physical pain is overwhelming while it lasts. The sufferer is not usually loud in his complaints. He will beg for relief but does not waste his breath on explaining his troubles. It is unusual for him to lose control and to become wild and irrational. It is rare for the severest physical pain to become in this sense unbearable. When short, severe, physical pain passes, it leaves no obvious alteration in behaviour.",
+      "Long-continued pain has more noticeable effects. It is often accepted with little or no complaint and great strength and resignation are developed, resulting in a determination to conceal suffering. Only some victims of chronic pain become irritable in character, selfishly expecting care from others all the time. The wonder is that the failures are so few and the heroes so many; there is a challenge in physical pain which most can recognise and answer.",
+      "Mental pain is less dramatic than physical pain, but it is more common and also harder to bear. The frequent attempt to conceal mental pain increases the burden; it is easier to say 'My tooth is aching' than to say 'My heart is broken'. Yet, if the cause is accepted and faced, the conflict will strengthen and purify the character and in time die pain will usually pass. Sometimes, however, it persists and the",
+      "effect is devastating. In such cases if the cause is not faced or not recognised, it produces the state of chronic mental illness. But some, by heroism, overcome even chronic mental pain. They produce brilliant work and strengthen, harden and sharpen their characters till the}' become like steel."
     ],
     "footnotes": [],
     "sections": [
@@ -21951,7 +22486,9 @@ window.BOOK = [
               "d) cause"
             ],
             "type": "mcq",
-            "skill": "reference"
+            "skill": "reference",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
@@ -21997,7 +22534,7 @@ window.BOOK = [
           },
           {
             "id": "5",
-            "q": "______ will usually heip the sufferer to overcome it",
+            "q": "will usually heip the sufferer to overcome it",
             "options": [
               "a) Facing tne cause of mental pain",
               "b) Trying to hide mental pain",
@@ -22034,12 +22571,12 @@ window.BOOK = [
     "rawTitle": "TYPHOONS",
     "bookPage": "330–333",
     "paragraphs": [
-      "Typhoons destroy about 1.5% of the national product of South East Asian countries every year. Much of this damage cannot be avoided, even using the most modern technology. However, because of the need to give people as much warning as possible, an international network of 5 meteorological stations keeps watch on the movement of typhoons. A typhoon warning centre, established by the UK on the island of Guam in 1959, regularly sends aircraft into suspected storm areas to measure winds, movement and pressure. Orbiting continuously around the world, satellites take pictures and plot changes in the direction of 10 storms. However, problems still remain because 24-hour forecasts of storm movements can be inaccurate by as much as 100 miles, and 3-day predictions are often 300 miles off course. For example, in 1960 Typhoon Mary appeared to be heading for land about 70 miles west of Hong Kong, but it changed course during the night and smashed 15 through the centre of the area in the early hours of the morning. This typhoon left 11 people dead, 11 missing, 130 injured and about 300 boats sunk or wrecked.",
-      "Another example is Typhoon Vera, which crashed across Taiwan on August 1, 1977. It left 38 people dead and 175 injured, and crippled the 20 seaport city of Keelung. Power supplies to about 60% of Taipei's two million people were cut for about two days and the enormous gales flattened 54 houses. They partially damaged another 50 in the island's northern and central areas. Among other effects, two major fires broke out in Taipei City and one of these burned down 5 stores. Needless to 25 say, the cost of all this damage was enormous and disasters of this kind are unfortunately repeated many times a year throughout the world.",
-      "Control of typhoons lies in understanding them better. Good predictions are a method of control because action can be taken to limit their destructive force. For better understanding and improved 30 predictions of typhoons, scientists must learn much more about tropical weather, and some major research projects, such as the Global Atmospheric Research Programme, begun in 1974, are now under way. Meteorologists also consider the possibility of modifying the typhoon's direction by seeding hurricane clouds to force them to release 35 their rain before they would under normal conditions.",
-      "However, researchers in Asia are doubtful about the advisability of interfering with typhoons although they cost the region a great deal in money and lives. They warn that because man does not yet have sufficient knowledge, he should not yet begin large-scale weather 40 modification. Much of Asia's vital food-growing areas lie in easily flooded, open delta lands along the sea coast and so any substantial change in weather patterns could have potentially disastrous effects. It is estimated that as much as 25% of the water required for Asian paddy fields and reservoirs comes from typhoons, and so it seems better to 45 have typhoon damage than to have no typhoons at all. For example, in the autumn of 1974, Hong Kong residents were warned to prepare themselves for water rationing. The reservoirs were very low because of a long drought. The outlook was bad, but then two typhoons in a month provided Hong Kong's reservoirs with 22 billion gallons of 50 water.",
-      "Since typhoons cannot be prevented, the best that can be done is to develop typhoon warning systems, such as the one in Hong Kong itself. In 1975, a number of other Asian nations requested typhoon predictions from Hong Kong and a computer now helps in the 55 preparation of these valuable forecasts.",
-      "Prediction is not the only important issue, however. For the community to be prepared for a typhoon is as important as a warning. Countries are now encouraged to create their own national disaster organisations, which will respond to emergencies with temporary 60 housing, food, medical aid and communications. People in vulnerable coastal villages are being taught how to build large safety mounds higher than the flood level in order to protect themselves against flooding."
+      "Typhoons destroy about 1.5% of the national product of South East Asian countries every year. Much of this damage cannot be avoided, even using the most modern technology. However, because of the need to give people as much warning as possible, an international network of meteorological stations keeps watch on the movement of typhoons. A typhoon warning centre, established by the UK on the island of Guam in 1959, regularly sends aircraft into suspected storm areas to measure winds, movement and pressure. Orbiting continuously around the world, satellites take pictures and plot changes in the direction of storms. However, problems still remain because 24-hour forecasts of storm movements can be inaccurate by as much as 100 miles, and 3-day predictions are often 300 miles off course. For example, in 1960 Typhoon Mary appeared to be heading for land about 70 miles west of Hong Kong, but it changed course during the night and smashed through the centre of the area in the early hours of the morning. This typhoon left 11 people dead, 11 missing, 130 injured and about 300 boats sunk or wrecked.",
+      "Another example is Typhoon Vera, which crashed across Taiwan on August 1, 1977. It left 38 people dead and 175 injured, and crippled the seaport city of Keelung. Power supplies to about 60% of Taipei's two million people were cut for about two days and the enormous gales flattened 54 houses. They partially damaged another 50 in the island's northern and central areas. Among other effects, two major fires broke out in Taipei City and one of these burned down 5 stores. Needless to say, the cost of all this damage was enormous and disasters of this kind are unfortunately repeated many times a year throughout the world.",
+      "Control of typhoons lies in understanding them better. Good predictions are a method of control because action can be taken to limit their destructive force. For better understanding and improved predictions of typhoons, scientists must learn much more about tropical weather, and some major research projects, such as the Global Atmospheric Research Programme, begun in 1974, are now under way. Meteorologists also consider the possibility of modifying the typhoon's direction by seeding hurricane clouds to force them to release their rain before they would under normal conditions.",
+      "However, researchers in Asia are doubtful about the advisability of interfering with typhoons although they cost the region a great deal in money and lives. They warn that because man does not yet have sufficient knowledge, he should not yet begin large-scale weather modification. Much of Asia's vital food-growing areas lie in easily flooded, open delta lands along the sea coast and so any substantial change in weather patterns could have potentially disastrous effects. It is estimated that as much as 25% of the water required for Asian paddy fields and reservoirs comes from typhoons, and so it seems better to have typhoon damage than to have no typhoons at all. For example, in the autumn of 1974, Hong Kong residents were warned to prepare themselves for water rationing. The reservoirs were very low because of a long drought. The outlook was bad, but then two typhoons in a month provided Hong Kong's reservoirs with 22 billion gallons of water.",
+      "Since typhoons cannot be prevented, the best that can be done is to develop typhoon warning systems, such as the one in Hong Kong itself. In 1975, a number of other Asian nations requested typhoon predictions from Hong Kong and a computer now helps in the preparation of these valuable forecasts.",
+      "Prediction is not the only important issue, however. For the community to be prepared for a typhoon is as important as a warning. Countries are now encouraged to create their own national disaster organisations, which will respond to emergencies with temporary housing, food, medical aid and communications. People in vulnerable coastal villages are being taught how to build large safety mounds higher than the flood level in order to protect themselves against flooding."
     ],
     "footnotes": [],
     "sections": [
@@ -22058,7 +22595,8 @@ window.BOOK = [
               "d) whose pictures are taken"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "c l b"
           },
           {
             "id": "2",
@@ -22166,7 +22704,7 @@ window.BOOK = [
             ],
             "type": "mcq",
             "skill": "detail",
-            "answerText": "c 10. c lie"
+            "answerText": "c 10. c l i e"
           },
           {
             "id": "10",
@@ -22204,13 +22742,12 @@ window.BOOK = [
     "bookPage": "333–334",
     "paragraphs": [
       "Massive and unreliable, the first computers of thirty years ago are as dead as the dinosaur. Today, computers are 30,000 times smaller and 10,000 times cheaper. High-speed, low-cost computing power has begun to convert science fiction into reality.",
-      "5 ______ What will the world of tfce future be like? Here are some ideas to consider:",
-      "A divided society? The coming of the microelectronics will benefit many people: others may be left behind. People at risk are those who can't afford to use new technology, or who can't understand it. 10 Something can be done for both groups - public viewdata terminals can give free access to information, and new machines, including computers, can be made easy to use, only if time, money and care are spent on programming them.",
-      "Variety or uniformity? Will we be surrounded by an enormous 15 variety of products? Or will the result of microelectronics be cheap uniformity? Either of these is possible. The main factor is the cost of writing programmes. If the cost remains high, the same product will have to be made in large quantities - in order to spread the cost. To get variety, programming costs need to come down. There are signs that 20 this may happen: some manufacturers are now using chips which can be cheaply programmed for simple functions.",
-      "Goodbye humans? It is quite likely that, with the increasing use of computers people will work at home and do their banking and shopping at home. The result of tuis could be an introverted and 25 immobile society, where individuals live in their private world of video games and computer holograms. On the other hand, people seem to need human contact, and to enjoy the social aspects of office life and escaping from their homes.",
-      "Beyond the human brain? A simple electronic calculator goes far 30- beyond the human brain in speed and accuracy but only in a very closely defined field. In the future, computers will be better than humans in more and more ways. It is predicted by some people that the intellectual capabilities of the human brain will be overtaken in the early",
-      "years of the next century. If this happens, we will no longer be the most 35 intelligent beings on the planet. No one knows how we would deal with",
-      "this unpleasant situation successfully."
+      "What will the world of tfce future be like? Here are some ideas to consider:",
+      "A divided society? The coming of the microelectronics will benefit many people: others may be left behind. People at risk are those who can't afford to use new technology, or who can't understand it. Something can be done for both groups - public viewdata terminals can give free access to information, and new machines, including computers, can be made easy to use, only if time, money and care are spent on programming them.",
+      "Variety or uniformity? Will we be surrounded by an enormous variety of products? Or will the result of microelectronics be cheap uniformity? Either of these is possible. The main factor is the cost of writing programmes. If the cost remains high, the same product will have to be made in large quantities - in order to spread the cost. To get variety, programming costs need to come down. There are signs that this may happen: some manufacturers are now using chips which can be cheaply programmed for simple functions.",
+      "Goodbye humans? It is quite likely that, with the increasing use of computers people will work at home and do their banking and shopping at home. The result of tuis could be an introverted and immobile society, where individuals live in their private world of video games and computer holograms. On the other hand, people seem to need human contact, and to enjoy the social aspects of office life and escaping from their homes.",
+      "Beyond the human brain? A simple electronic calculator goes far 30beyond the human brain in speed and accuracy",
+      "but only in a very closely defined field. In the future, computers will be better than humans in more and more ways. It is predicted by some people that the intellectual capabilities of the human brain will be overtaken in the early years of the next century. If this happens, we will no longer be the most intelligent beings on the planet. No one knows how we would deal with this unpleasant situation successfully."
     ],
     "footnotes": [],
     "sections": [
@@ -22315,16 +22852,17 @@ window.BOOK = [
     "bookPage": "335–337",
     "paragraphs": [
       "Almost three-fourths of the earth is under the ocean. Until recently, people didn't know what the ocean bottom, or floor, was like.",
-      "The ocean floor is substantially different from what we thought. After World War I, scientists made a new machine. This machine told 5 them what the bottom of the ocean was like and told how deep the ocean is in each place. For a long time, many people thought the ocean floor was flat. Now we know that there are large mountains and deep holes on the ocean floor.",
-      "There are three kinds of ocean floor under the water: the continental 10 shelf, the continental slope, and the deep ocean floor. The continental shelf goes all around the continents. (The continents are North America, South America, Europe, Australia, Asia, Africa, and Antarctica.) The water is not more than 600 feet deep above the continental shelf. The sun can only shine down about 600 feet into the water. Plants and 15 animals need sunshine to live so most of the fish in the ocean live above the continental shelf.",
-      "The continental shelves were part of the continents many thousands of years ago. Later, the water came over them. That's why oil and minerals can be found in the continental shelf as well as in the land. 20 ______ Oceanographers are scientists who study the oceans. They think the continental shelves will be very important to us some day. They are trying to learn how to live and work under the water, at dephts of 500 feet or more.",
-      "The continental slope begins where the continental shelf ends. At the 25 edge of the continental shelf, the continental slope suddenly goes down two or three miles. Some continental slopes are like the side of a mountain; some are like a wall. All are very high. The largest one is five miles high, which is higher than any slope on the land. There are large canyons in the continental slopes. The canyons look like the Grand 30 Canyon, but they are larger.",
+      "The ocean floor is substantially different from what we thought. After World War I, scientists made a new machine. This machine told them what the bottom of the ocean was like and told how deep the ocean is in each place. For a long time, many people thought the ocean floor was flat. Now we know that there are large mountains and deep holes on the ocean floor.",
+      "There are three kinds of ocean floor under the water: the continental shelf, the continental slope, and the deep ocean floor. The continental shelf goes all around the continents. (The continents are North America, South America, Europe, Australia, Asia, Africa, and Antarctica.) The water is not more than 600 feet deep above the continental shelf. The sun can only shine down about 600 feet into the water. Plants and animals need sunshine to live so most of the fish in the ocean live above the continental shelf.",
+      "The continental shelves were part of the continents many thousands of years ago. Later, the water came over them. That's why oil and minerals can be found in the continental shelf as well as in the land.",
+      "Oceanographers are scientists who study the oceans. They think the continental shelves will be very important to us some day. They are trying to learn how to live and work under the water, at dephts of 500 feet or more.",
+      "The continental slope begins where the continental shelf ends. At the edge of the continental shelf, the continental slope suddenly goes down two or three miles. Some continental slopes are like the side of a mountain; some are like a wall. All are very high. The largest one is five miles high, which is higher than any slope on the land. There are large canyons in the continental slopes. The canyons look like the Grand Canyon, but they are larger.",
       "The deep ocean floor, which is the real bottom of the ocean, begins at the end of the continental slope. It is the largest and deepest of the three kinds of ocean bottom and it makes up half of all the earth's surface.",
-      "35 ______ Oceanographers have found a large range, or line, of mountains called the Mid-Atlantic Ridge on the ocean floor. This mountain range is 10,000 miles long. It goes through the Atlantic Ocean from Iceland to southern Africa. Many of the mountains in this range are 10,000 feet",
+      "Oceanographers have found a large range, or line, of mountains called the Mid-Atlantic Ridge on the ocean floor. This mountain range is 10,000 miles long. It goes through the Atlantic Ocean from Iceland to southern Africa. Many of the mountains in this range are 10,000 feet",
       "T",
-      "40 high with a mile or more of water. However, a few mountains in the Mid-Atlantic Ridge are even higher. We can see their tops above the ocean surface. The Azore Islands, near Portugal, are really the tops of some of these mountains.",
-      "The Pacific Ocean has large mountains, too. The Hawaiian Islands 45 are tops of mountains 32,000 feet high. There are some large, long holes in the ocean bottom called trenches. One of the deepest is near New Zealand. This trench is seven miles deep and is 1600 miles long and is big enough to hold six Grand Canyons.",
-      "Now we know that there are mountains, canyons, and trenches 50 under the ocean. Soon people will be able to live and work on the continental shelves. However, it will be a long time before people can reach the deep ocean floor."
+      "high with a mile or more of water. However, a few mountains in the Mid-Atlantic Ridge are even higher. We can see their tops above the ocean surface. The Azore Islands, near Portugal, are really the tops of some of these mountains.",
+      "The Pacific Ocean has large mountains, too. The Hawaiian Islands are tops of mountains 32,000 feet high. There are some large, long holes in the ocean bottom called trenches. One of the deepest is near New Zealand. This trench is seven miles deep and is 1600 miles long and is big enough to hold six Grand Canyons.",
+      "Now we know that there are mountains, canyons, and trenches under the ocean. Soon people will be able to live and work on the continental shelves. However, it will be a long time before people can reach the deep ocean floor."
     ],
     "footnotes": [],
     "sections": [
@@ -22343,7 +22881,9 @@ window.BOOK = [
               "d) The continental shelf is the real bottom of the ocean."
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -22412,9 +22952,9 @@ window.BOOK = [
     "rawTitle": "MOTORWAYS",
     "bookPage": "337–339",
     "paragraphs": [
-      "When modern motorways first began to be built in certain parts of the British countryside, where the existing road and rail networks had been somehow left untouched, nature lovers, conservationists, environmentalists and others made loud and bitter protest. Their 5 objections to the continuing destruction of the shrinking countryside by the planners and bulldozers of the government ministries fell on deaf ears. In other words, the objections were not taken into consideration. The latter insisted that Britain was in urgent need of an improved fast-traffic system. Towns needed bypasses, cities needed circular 10 routes that directed heavy traffic away from their already congested centres. Distant parts of the United Kingdom had to be linked up to an efficient road network that would serve the needs of motorists, transport companies and tourists alike for many decades to come. It was regrettable, of course, that as the road network expanded, more 15 agricultural land would be swallowed up but there were more important issues involved than birds*, bees and butterflies.",
-      "It is ironical, therefore, that since the construction of new motorways, there has been a new and exciting development. It is a remarkable fact that in the uninhabited no-man's-land between the busy 20 carriageways, numerous, unplanned nature reserves have established themselves. On the unused land, the creatures that the bulldozers displaced - moles, voles, mice and rabbits - and those creatures that live on this land - foxes, stoats, owls and birds of prey - have survived. They have created their own success story against all the odds, and now 25 occupy this new land, which is calm among the speeding lines of traffic, safe from any human threat, and where they live and multiply.",
-      "In brief, the construction of motorways has been unable to interfere with the life cycle of wild animals. The wheel, it seems, has come full circle. Former nature reserves of field and woodland, once so fiercely 30 protected, have disappeared under the layers of motorway. But now they are on the wasteland alongside the motorways. We preserve endangered species and animal life in such newly-designated 'protecte areas.'"
+      "When modern motorways first began to be built in certain parts of the British countryside, where the existing road and rail networks had been somehow left untouched, nature lovers, conservationists, environmentalists and others made loud and bitter protest. Their objections to the continuing destruction of the shrinking countryside by the planners and bulldozers of the government ministries fell on deaf ears. In other words, the objections were not taken into consideration. The latter insisted that Britain was in urgent need of an improved fast-traffic system. Towns needed bypasses, cities needed circular routes that directed heavy traffic away from their already congested centres. Distant parts of the United Kingdom had to be linked up to an efficient road network that would serve the needs of motorists, transport companies and tourists alike for many decades to come. It was regrettable, of course, that as the road network expanded, more agricultural land would be swallowed up but there were more important issues involved than birds*, bees and butterflies.",
+      "It is ironical, therefore, that since the construction of new motorways, there has been a new and exciting development. It is a remarkable fact that in the uninhabited no-man's-land between the busy carriageways, numerous, unplanned nature reserves have established themselves. On the unused land, the creatures that the bulldozers displaced - moles, voles, mice and rabbits - and those creatures that live on this land - foxes, stoats, owls and birds of prey - have survived. They have created their own success story against all the odds, and now occupy this new land, which is calm among the speeding lines of traffic, safe from any human threat, and where they live and multiply.",
+      "In brief, the construction of motorways has been unable to interfere with the life cycle of wild animals. The wheel, it seems, has come full circle. Former nature reserves of field and woodland, once so fiercely protected, have disappeared under the layers of motorway. But now they are on the wasteland alongside the motorways. We preserve endangered species and animal life in such newly-designated 'protecte areas.'"
     ],
     "footnotes": [],
     "sections": [
@@ -22433,7 +22973,9 @@ window.BOOK = [
               "d) getting bigger"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -22566,7 +23108,9 @@ window.BOOK = [
               "d) is the natural result of social progress"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -22649,9 +23193,10 @@ window.BOOK = [
     "rawTitle": "LAW OF CONSERVATION OF MATTER: EVERYTHING MUST GO SOMEWHERE",
     "bookPage": "342–344",
     "paragraphs": [
-      "We always talk about consuming or using up matter resources, but actually we don't consume any matter. We only borrow some of the earth's resources for a while - taking them from the earth, carrying them to another part of the globe, processing them, using them, and then 5 discarding, reusing, or recycling them. In the process of using matter, we may change it to another form. But we can neither create nor destroy any measurable amount of matter. This results from the law of conservation of matter: In any ordinary physical or chemical change, matter is neither created nor destroyed but merely changed from one 10 form to another. This law tells us that we can never really throw any matter away. Everything must go somewhere and all we can do is to recycle some of the matter we think we have thrown away.",
-      "We can collect dust and soot from the smokestacks of industrial plants, but these solid wastes must then go somewhere. Cleaning up 15 smoke is a misleading practice, because the invisible gaseous and very tiny particle pollutants left are often more damaging than the large solid particles that are removed. We can collect garbage and remove solid wastes from sewage, but they must either be burned (air pollution), dumped into rivers, lakes, and oceans (water pollution) or deposited on 20 the land (soil pollution and water pollution if they wash away).",
-      "We can reduce air pollution from the internal combustion engines in cars by using electric cars. But since electric car batteries must be recharged every day, we will have to build more electric power plants. If these are coal-fired, their smokestacks will add additional and even 25 more dangerous air pollutants to the air; more land will be scarred from strip mining, and more water will be polluted from the acids that tend to leak out of coal mines. We could use nuclear power plants to produce the extra electricity needed. But then we risk greater heat or thermal pollution of rivers and other bodies of water used to cool such plants. 30 ______ Although we can certainly make the environment cleaner, talk of 'cleaning up the environment' and 'pollution free' cars, products, or industries is a scientific absurdity. The law of conservation of matter tells us that we will always be faced with pollution of some sort. Thus, we are also faced with the problem of trade-off. In turn, these 35 frequently involve subjective and controversial scientific, political, economic, and ethical judgments about what is a dangerous pollutant level, to what degree a pollutant must be controlled, and what amount of money we are willing to pay to reduce a pollutant to a harmless level."
+      "We always talk about consuming or using up matter resources, but actually we don't consume any matter. We only borrow some of the earth's resources for a while - taking them from the earth, carrying them to another part of the globe, processing them, using them, and then discarding, reusing, or recycling them. In the process of using matter, we may change it to another form. But we can neither create nor destroy any measurable amount of matter. This results from the law of conservation of matter: In any ordinary physical or chemical change, matter is neither created nor destroyed but merely changed from one form to another. This law tells us that we can never really throw any matter away. Everything must go somewhere and all we can do is to recycle some of the matter we think we have thrown away.",
+      "We can collect dust and soot from the smokestacks of industrial plants, but these solid wastes must then go somewhere. Cleaning up smoke is a misleading practice, because the invisible gaseous and very tiny particle pollutants left are often more damaging than the large solid particles that are removed. We can collect garbage and remove solid wastes from sewage, but they must either be burned (air pollution), dumped into rivers, lakes, and oceans (water pollution) or deposited on the land (soil pollution and water pollution if they wash away).",
+      "We can reduce air pollution from the internal combustion engines in cars by using electric cars. But since electric car batteries must be recharged every day, we will have to build more electric power plants. If these are coal-fired, their smokestacks will add additional and even more dangerous air pollutants to the air; more land will be scarred from strip mining, and more water will be polluted from the acids that tend to leak out of coal mines. We could use nuclear power plants to produce the extra electricity needed. But then we risk greater heat or thermal pollution of rivers and other bodies of water used to cool such plants.",
+      "Although we can certainly make the environment cleaner, talk of 'cleaning up the environment' and 'pollution free' cars, products, or industries is a scientific absurdity. The law of conservation of matter tells us that we will always be faced with pollution of some sort. Thus, we are also faced with the problem of trade-off. In turn, these frequently involve subjective and controversial scientific, political, economic, and ethical judgments about what is a dangerous pollutant level, to what degree a pollutant must be controlled, and what amount of money we are willing to pay to reduce a pollutant to a harmless level."
     ],
     "footnotes": [],
     "sections": [
@@ -22670,7 +23215,9 @@ window.BOOK = [
               "d) matter can be thrown away only under certain conditions"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -22739,9 +23286,10 @@ window.BOOK = [
     "rawTitle": "THE PALEOLITHIC AGE",
     "bookPage": "344–346",
     "paragraphs": [
-      "Life in the Paleolithic Age was perilous and uncertain at best. Survival depended on the success of the hunt, but the hunt often brought sudden and violent death. In some instances, Paleolithic people were their own worst enemies. At times they fought each other for 5 control of hunting grounds, and some early hunters played an important part in wiping out less aggressive people. On occasion Paleolithic people seem to have preyed on one another. One of the indications that Neanderthal Man was at times cannibalistic, that is, hunted human beings, comes from a cave in Yugoslavia, where investigators found 10 human bones burned and split open.",
-      "On the other hand, the people of the Paleolithic Age were responsible for some striking accomplishments. The most obvious one is the use of the stone implements that gave the period its name. The ability to make and use tools gave Paleolithic people the means to change their 15 environment. They could compete with larger and stronger animals and could hunt animals faster and more ferocious than themselves. In the frozen wastes of the north, they hunted the mammoth, the woolly rhinoceros, and the reindeer. In milder southern climates, they hunted deer, squirrels, and rabbits. The demands of the hunt sharpened their 20 intelligence. They supplemented their diet by collecting fruits, nuts, and seeds, and in the process they discovered the plant world around them. Paleolithic people learned to control fire and to make clothes from the skins of their prey:",
-      "The most striking accomplishments of Paleolithic people were 25 intellectual. The development of the human brain made possible thought and symbolic logic. An invisible world opened up to homo sapiens. Unlike animals, whose behaviour is the result of instinct, Paleolithic people used reason to govern their actions. Thought and language permitted the experience of the old to be passed on to the young. 30 ______ Paleolithic people produced the first art. They decorated the walls of their caves with paintings of animals and scenes of the hunt. They also began to fashion clay models of pregnant women and of animals. These first examples of art illustrate the way in which early men and women communicated to others their experience of the past and hope for the 35 future. Many of the paintings, such as those at Altamira in Spain and Lascaux in France, are found deep in the caves, in areas not easily accessible. These areas were probably places of ritual and initiation» where young men were taken when they joined the ranks of the hunters."
+      "Life in the Paleolithic Age was perilous and uncertain at best. Survival depended on the success of the hunt, but the hunt often brought sudden and violent death. In some instances, Paleolithic people were their own worst enemies. At times they fought each other for control of hunting grounds, and some early hunters played an important part in wiping out less aggressive people. On occasion Paleolithic people seem to have preyed on one another. One of the indications that Neanderthal Man was at times cannibalistic, that is, hunted human beings, comes from a cave in Yugoslavia, where investigators found human bones burned and split open.",
+      "On the other hand, the people of the Paleolithic Age were responsible for some striking accomplishments. The most obvious one is the use of the stone implements that gave the period its name. The ability to make and use tools gave Paleolithic people the means to change their environment. They could compete with larger and stronger animals and could hunt animals faster and more ferocious than themselves. In the frozen wastes of the north, they hunted the mammoth, the woolly rhinoceros, and the reindeer. In milder southern climates, they hunted deer, squirrels, and rabbits. The demands of the hunt sharpened their intelligence. They supplemented their diet by collecting fruits, nuts, and seeds, and in the process they discovered the plant world around them. Paleolithic people learned to control fire and to make clothes from the skins of their prey:",
+      "The most striking accomplishments of Paleolithic people were intellectual. The development of the human brain made possible thought and symbolic logic. An invisible world opened up to homo sapiens. Unlike animals, whose behaviour is the result of instinct, Paleolithic people used reason to govern their actions. Thought and language permitted the experience of the old to be passed on to the young.",
+      "Paleolithic people produced the first art. They decorated the walls of their caves with paintings of animals and scenes of the hunt. They also began to fashion clay models of pregnant women and of animals. These first examples of art illustrate the way in which early men and women communicated to others their experience of the past and hope for the future. Many of the paintings, such as those at Altamira in Spain and Lascaux in France, are found deep in the caves, in areas not easily accessible. These areas were probably places of ritual and initiation» where young men were taken when they joined the ranks of the hunters."
     ],
     "footnotes": [],
     "sections": [
@@ -22760,7 +23308,9 @@ window.BOOK = [
               "d) helped"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "a",
+            "answer": 0
           },
           {
             "id": "2",
@@ -22907,7 +23457,9 @@ window.BOOK = [
               "d) it is possible to predict that the age structure of the society will change significantly"
             ],
             "type": "mcq",
-            "skill": "main"
+            "skill": "main",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "2",
@@ -23013,7 +23565,9 @@ window.BOOK = [
               "d) publicize high speed trains that could travel round the world"
             ],
             "type": "mcq",
-            "skill": "detail"
+            "skill": "detail",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -23045,7 +23599,7 @@ window.BOOK = [
           },
           {
             "id": "4",
-            "q": "Radioactive substances were transported in special containers _ _ _ _ __.",
+            "q": "Radioactive substances were transported in special containers _ _ _ _ _ _.",
             "options": [
               "a) as there was little risk of collision with other trains",
               "b) after the objections and protest campaigns of villagers",
@@ -23120,14 +23674,14 @@ window.BOOK = [
     "rawTitle": "HOW TO STOP COMPUTER ABUSE",
     "bookPage": "352–355",
     "paragraphs": [
-      "More and more, the operations of our businesses, governments, and financial institutions are controlled by information that exists only inside computer memories. Anyone clever enough to modify this information for his own purposes can reap substantial rewards. Even worse, a 5 number of people who have done this and been caught at it have managed to get away without punishment. A recent Stanford Research Institute study of computer abuse was based on 160 case histories, which probably are just the tip of the iceberg. After all» we only know about the unsuccessful computer crimes. How many successful ones 10 have gone undetected is anybody's guess.",
-      "For the last decade or so, computer programmers have concentrated on making it easy for people to use computer systems. Unfortunately, in some situations the systems are all too easy to use; they don't impose nearly enough restrictions to safeguard confidential information or to 15 prevent unauthorized persons from changing the information in a file.",
-      "A computer system needs a sure way of identifying the people who are authorized to use it. The identification procedure has to be quick and convenient. Besides, it should be so thorough that there is little chance of the computer being fooled by a clever imposter, who dishonestly 20 pretends to be an authorized user. At the same time, the computer must not reject legitimate users. Unfortunately, no identification system currently in use meets all these requirements.",
-      "At present, signatures are widely used to identify credit-card holders, but it takes an expert to detect a good forgery. Sometimes even a human 25 expert is deceived, and there is no reason to believe that a computer could do any better. A variation is to have the computer analyse a person's hand movements as he signs his name instead of analysing the signature itself. Advocates of this method claim that different persons' hand movements are sufficiently distinct to identify them. And while a 30 forger might learn to duplicate another person's signature, he probably would not move his hand exactly the way the person whose signature he was forging did.",
-      "Photographs are also sometimes used for identification. But, people find it inconvenient to stop by a bank or credit-card company and be 35 photographed. Companies might lose business if they made the pictures an absolute requirement. Also, photographs are less useful these days, when people frequently change their appearance by changing the way they wear their hair. Finally, computer programmes for analysing photographs are still highly experimental.",
-      "40 ______ Cash-dispensing systems often use two identification numbers: one is recorded on a magnetic strip on the identification card, and the other is given to the card holder. When the user inserts his card into the cash-dispensing terminal, or the automatic money machine, he keys in the identification nur. ıber he has been given. The computer checks to 45 see that the number recorded on the card and the one keyed in by the user both refer to the same person. Someone who stole the card would not know what number had to be keyed in order to use it. This method currently is the one most widely used for identifying computer users.",
-      "For a long time, fingerprints have provided a method of positive 50 identification. But they suffer from two problems, one technical and one psychological. The technical problem is that there is no simple system for comparing fingerprints electronically. Also, most methods of taking fingerprints are messy. The psychological problem is that fingerprints are strongly associated in the public mind with police 55 procedures. Because most people associate being fingerprinted with being arrested, they almost surely v/ould resist being fingerprinted for routine identification.",
-      "Voiceprints may be more promising. With these, the user has only to speak a few words into a microphone for the computer to analyse his 60 voice. There are no psychological pioblems here. And technically it is easier to take and analyse voiceprints than fingerprints. Also, for remote computer users, the identifying words could be transmitted over the telephone. However, voiceprints still require more research. It has yet to be proved that the computer cannot be fooled by mimics. Also, 65 technical difficulties arise when the voice is subjected to the noise and distortion of a telephone line."
+      "More and more, the operations of our businesses, governments, and financial institutions are controlled by information that exists only inside computer memories. Anyone clever enough to modify this information for his own purposes can reap substantial rewards. Even worse, a number of people who have done this and been caught at it have managed to get away without punishment. A recent Stanford Research Institute study of computer abuse was based on 160 case histories, which probably are just the tip of the iceberg. After all» we only know about the unsuccessful computer crimes. How many successful ones have gone undetected is anybody's guess.",
+      "For the last decade or so, computer programmers have concentrated on making it easy for people to use computer systems. Unfortunately, in some situations the systems are all too easy to use; they don't impose nearly enough restrictions to safeguard confidential information or to prevent unauthorized persons from changing the information in a file.",
+      "A computer system needs a sure way of identifying the people who are authorized to use it. The identification procedure has to be quick and convenient. Besides, it should be so thorough that there is little chance of the computer being fooled by a clever imposter, who dishonestly pretends to be an authorized user. At the same time, the computer must not reject legitimate users. Unfortunately, no identification system currently in use meets all these requirements.",
+      "At present, signatures are widely used to identify credit-card holders, but it takes an expert to detect a good forgery. Sometimes even a human expert is deceived, and there is no reason to believe that a computer could do any better. A variation is to have the computer analyse a person's hand movements as he signs his name instead of analysing the signature itself. Advocates of this method claim that different persons' hand movements are sufficiently distinct to identify them. And while a forger might learn to duplicate another person's signature, he probably would not move his hand exactly the way the person whose signature he was forging did.",
+      "Photographs are also sometimes used for identification. But, people find it inconvenient to stop by a bank or credit-card company and be photographed. Companies might lose business if they made the pictures an absolute requirement. Also, photographs are less useful these days, when people frequently change their appearance by changing the way they wear their hair. Finally, computer programmes for analysing photographs are still highly experimental.",
+      "Cash-dispensing systems often use two identification numbers: one is recorded on a magnetic strip on the identification card, and the other is given to the card holder. When the user inserts his card into the cash-dispensing terminal, or the automatic money machine, he keys in the identification nur. ıber he has been given. The computer checks to see that the number recorded on the card and the one keyed in by the user both refer to the same person. Someone who stole the card would not know what number had to be keyed in order to use it. This method currently is the one most widely used for identifying computer users.",
+      "For a long time, fingerprints have provided a method of positive identification. But they suffer from two problems, one technical and one psychological. The technical problem is that there is no simple system for comparing fingerprints electronically. Also, most methods of taking fingerprints are messy. The psychological problem is that fingerprints are strongly associated in the public mind with police procedures. Because most people associate being fingerprinted with being arrested, they almost surely v/ould resist being fingerprinted for routine identification.",
+      "Voiceprints may be more promising. With these, the user has only to speak a few words into a microphone for the computer to analyse his voice. There are no psychological pioblems here. And technically it is easier to take and analyse voiceprints than fingerprints. Also, for remote computer users, the identifying words could be transmitted over the telephone. However, voiceprints still require more research. It has yet to be proved that the computer cannot be fooled by mimics. Also, technical difficulties arise when the voice is subjected to the noise and distortion of a telephone line."
     ],
     "footnotes": [],
     "sections": [
@@ -23146,7 +23700,9 @@ window.BOOK = [
               "d) use"
             ],
             "type": "mcq",
-            "skill": "vocab"
+            "skill": "vocab",
+            "answerText": "b",
+            "answer": 1
           },
           {
             "id": "2",
@@ -23228,7 +23784,9 @@ window.BOOK = [
               "d) how the person moves his hand while signing"
             ],
             "type": "mcq",
-            "skill": "inference"
+            "skill": "inference",
+            "answerText": "d",
+            "answer": 3
           },
           {
             "id": "8",

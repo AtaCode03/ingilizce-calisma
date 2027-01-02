@@ -1,0 +1,124 @@
+{
+  "passages": [
+    {
+      "id": "p17_21",
+      "text": "It is difficult to estimate the number of Berbers in the world today because many members of this heterogeneous ethnic group do not define themselves as Berber. The details of the origins of the Berber people are not known for certain, (17)---- the Berbers are generally considered the original population of North Africa. It is likely that the Berbers descended, perhaps thousands of years ago, from people who expanded west from an eastern origin along the southern rim of the Mediterranean Sea. The Berbers (18)---- numerous invasions and occupations throughout their history. (19)---- many attempts by imperial forces to eradicate or absorb the Berbers, their culture is still vibrant. The Berber population is distributed (20)---- the countries of North Africa. Generally speaking, it is likely that most northwest African Arabs are of Berber origin. Although precise statistics are (21)---- now, experts estimate that 35-80% of the all Berbers live in Morocco, with the remainder found in Algeria, Libya, and Tunisia."
+    },
+    {
+      "id": "p22_26",
+      "text": "Over the past 50 years, palaeontologists have spent a great deal of time investigating the last of the dinosaurs. (22)----, it is only more recently that they have begun to get acquainted with some of the first. From discoveries in the 1990s, it (23)---- the earliest dinosaurs emerged about 228 million years ago in the middle of the Triassic period. But fieldwork in eastern Africa has taken the dinosaur record back even further, (24)---- altering our image of what the first dinosaurs were like. In 2013, researchers described Nyasasaurus parringtoni (25)---- a 245-million-year-old partial skeleton unearthed in Tanzania. The skeleton is too fragmented to tell if it is definitively one of the first dinosaurs, but (26)---- more complete remains of related animals, it gives us clues about what the first ones were like."
+    }
+  ],
+  "questions": [
+    {
+      "num": 17,
+      "stem": "",
+      "options": [
+        "if",
+        "so",
+        "given that",
+        "but",
+        "just as"
+      ]
+    },
+    {
+      "num": 18,
+      "stem": "",
+      "options": [
+        "had been witnessing",
+        "were to witness",
+        "are witnessing",
+        "would have witnessed",
+        "have witnessed"
+      ]
+    },
+    {
+      "num": 19,
+      "stem": "",
+      "options": [
+        "By means of",
+        "In addition to",
+        "Due to",
+        "With the aim of",
+        "Despite"
+      ]
+    },
+    {
+      "num": 20,
+      "stem": "",
+      "options": [
+        "with",
+        "across",
+        "about",
+        "at",
+        "for"
+      ]
+    },
+    {
+      "num": 21,
+      "stem": "",
+      "options": [
+        "irreversible",
+        "irrefutable",
+        "inevitable",
+        "unavailable",
+        "unconventional"
+      ]
+    },
+    {
+      "num": 22,
+      "stem": "",
+      "options": [
+        "At least",
+        "Therefore",
+        "To illustrate",
+        "Even so",
+        "Otherwise"
+      ]
+    },
+    {
+      "num": 23,
+      "stem": "",
+      "options": [
+        "used to be believed",
+        "had to be believed",
+        "should be believed",
+        "can be believed",
+        "might be believed"
+      ]
+    },
+    {
+      "num": 24,
+      "stem": "",
+      "options": [
+        "dramatically",
+        "supposedly",
+        "temporarily",
+        "slightly",
+        "randomly"
+      ]
+    },
+    {
+      "num": 25,
+      "stem": "",
+      "options": [
+        "along",
+        "over",
+        "among",
+        "towards",
+        "from"
+      ]
+    },
+    {
+      "num": 26,
+      "stem": "",
+      "options": [
+        "in terms of",
+        "along with",
+        "in spite of",
+        "as to",
+        "except for"
+      ]
+    }
+  ]
+}

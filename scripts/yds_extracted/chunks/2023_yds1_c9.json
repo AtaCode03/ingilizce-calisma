@@ -1,0 +1,82 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 74,
+      "stem": "Anticipatory socialisation is a term used to describe a variety of programmes offered by organisations that allow prospective employees to gain work experience prior to full-time employment. Each programme is designed to help individuals, usually high school or college students, develop an accurate self-concept, gain a realistic understanding of various career fields and organisational environments, and allow a check for a fit between individual characteristics and the demands of different jobs. ---- They also allow participants to become accustomed to the informal side of an organisation through exposure to the less structured employee networks and norms that exist within the hiring company.",
+      "options": [
+        "Through these programmes, prospective employees can become acclimated to an organisation's formal mission, policies and culture prior to fully joining the organisation as a regular employee.",
+        "Research into these programmes has expanded recently, reflecting greater interest in the design of these programmes.",
+        "Current employees that assist students during their stay in the organisation report feeling satisfied because they think that their organisation approves their skills as mentors.",
+        "Such programmes are quite appealing to most organisations as they have additional workforce but they do not need to pay for it, though it sometimes leads to exploitation.",
+        "It is estimated that three quarters of all college students complete an internship during their academic careers."
+      ]
+    },
+    {
+      "num": 75,
+      "stem": "In the television news industry, the short blurb aimed at getting you to watch a programme is called a 'tease'. The tease is designed to be very effective, very quick, lasting about ten seconds or less, and the information it contains works like a headline. Viewers are enticed to keep watching with promises of exclusive stories and footage, good-looking hosts, and good journalism. ---- And it does not cease with the end of the programme since when the news is over, you are still pleaded with to return the next day for an early morning newscast, which in turn will entice the next news programme and so on. If news programmers had it their way, you would watch a steady diet of news programmes 24/7 with only brief breaks for advertising.",
+      "options": [
+        "In the world of news and entertainment, where actors who have played lawyers on a television series are even called to give speeches at lawyer's conventions.",
+        "Television broadcasters are trained to identify the errors made when creating a programme.",
+        "The best news programme may not have ratings as high as a news programmes with a very effective tease.",
+        "The whole system is designed to stop you, the audience, from using the remote-control button to switch channels.",
+        "There are bright men and women who are knowledgeable journalists and who can and do work as TV newscasters."
+      ]
+    },
+    {
+      "num": 76,
+      "stem": "(I) The vertical farming concept is simple: growing crops on vertically-stacked levels, rather than side by side in a field. (II) It costs hundreds of thousands of sterlings to erect a mid-sized vertical farm, and its energy use is prohibitively high. (III) Instead of the Sun, the vertical farm uses artificial light, and where there is ordinarily soil, growers use nutritious water, or evenly-dispersed mist. (IV) Vertical farms take up an insignificant amount of land compared to conventional farms. (V) They use almost no water, do not flush contaminants into the ecosystem, and can be built where people actually live.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 77,
+      "stem": "(I) In the 3rd and 2nd millennia BCE, Eurasian networks of commercial and information exchanges reached further than ever before. (II) By 2000 BCE, there existed trading cities in Central Asia that had contacts with Mesopotamia, northern India, and China, linking vast areas of Eurasia into loose networks of exchange. (III) Late in the first millennium BCE, goods and ideas began travelling regularly from the Mediterranean to China and vice versa along what came to be known as the Silk Roads. (IV) The appearance of agricultural technologies supported larger, denser, and more varied communities and created first urban civilisations. (V) The scale of these exchange networks may help explain the universalistic claims of religions of this era, such as Zoroastrianism, Buddhism, and Christianity.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 78,
+      "stem": "(I) Venus is the same size as Earth, and has an atmosphere, but it is too close to the Sun for oceans to form. (II) On Earth the oceans absorb carbon dioxide from the air, reducing the greenhouse effect. (III) But on Venus there are no oceans, so all the carbon dioxide erupted by the planet's volcanoes has stayed in its atmosphere. (IV) When plants, soil, and water warm up, more water evaporates from their surfaces and ends up in the atmosphere as water vapour. (V) The result is a hugely powerful greenhouse effect that raises the surface temperature of Venus to above 500°C hot enough to melt lead.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 79,
+      "stem": "(I) More than 300 ways to convert widely available chemical waste into a range of drugs and fertilisers have been identified by a software program. (II) The software created a vast database of all the possible combinations of chemicals and the processes that could be used to combine them. (III) The researchers behind the tool believe it will optimise the chemical industry and allow the recycling of by-products that would otherwise need to be stored. (IV) Running on a single high-end server, the program took about a month to calculate the hundreds of billions of combinations. (V) These were then narrowed down to only those processes that led to the creation of drugs, fertilisers or other useful molecules.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    },
+    {
+      "num": 80,
+      "stem": "(I) Dogs both faithful and frightening have featured in classical myths, legends, and folk tales throughout the ages and in all countries. (II) People have been writing about dogs for around 2,000 years, but the earliest books were practical guides for people who kept dogs for working, primarily hunting. (III) None is more loyal than Argos, Odysseus's hunting dog, who waits 20 years to welcome his master home. (IV) When Odysseus arrives back to his homeland, Ithaca, Argos is the first to recognise him. (V) And possibly none is more monstrous than the three-headed hound Cerberus, keeper of the entrance to Hades, whose capture was the 12th and most dangerous Labour of Hercules.",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ]
+    }
+  ]
+}

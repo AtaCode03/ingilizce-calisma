@@ -1,0 +1,115 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 27,
+      "stem": "Though we often hear that people are aging better in many respects and the age 60 is the new 50, ----.",
+      "options": [
+        "there is a need for a wide scale research on people born in different decades so that it is possible to nail down actual physical and mental differences in the ways we are aging",
+        "a study from Finland strikingly demonstrates some of the details of generational changes creating a difference in aging by comparing adults from different age groups",
+        "there are many reasons such as improved medical care, avoidance from smoking and more importantly, keeping active in daily life that help aged people to enjoy better life standards",
+        "you may be shocked to notice how soft bodies people used to have a few decades ago and how they seemed anchored in their chairs when they were barely pushing the age 60",
+        "recent studies comparing populations from different parts of the world show that this situation is not across the board and it depends on social, behavioural, and economic factors"
+      ]
+    },
+    {
+      "num": 28,
+      "stem": "Although many hormones produced by human organs have a wide variety of actions, ----.",
+      "options": [
+        "located at the base of the brain, the pituitary gland produces many hormones that regulate other organs",
+        "the common purpose of all hormones is to facilitate organ-to-organ communication necessary for body physiology",
+        "hormones are released into the bloodstream whereby they travel to organs they affect, known as target organs",
+        "one way to classify endocrine disorders is based on if a condition is due to excess production or underproduction of hormone",
+        "hormone production by an endocrine organ is regulated by complex interactions, called feedback loops"
+      ]
+    },
+    {
+      "num": 29,
+      "stem": "While older people seem to take longer to learn verbal material than do the young, ----.",
+      "options": [
+        "they perform better when the learning process is self-paced and meaningful",
+        "aging effects on cognitive functioning are investigated by research approaches",
+        "this change appears to account for the gradual decrease in speed of responding",
+        "they are rarely observed to improve in long-term memory through regular practice",
+        "the young are equally agile in tasks that require the use of short-term memory"
+      ]
+    },
+    {
+      "num": 30,
+      "stem": "Although the national high school dropout rate in the US has declined since the 1970s and remained stable over the past several years, ----.",
+      "options": [
+        "dropouts more often come from low-income families and members of ethnic minorities",
+        "graduation rate is the proportion of a given age range who have earned a high school diploma",
+        "the issue is still a significant concern for educators and policy makers alike",
+        "schools play a significant role in a student's decision to either drop out or persist",
+        "school is often perceived as an unwelcoming place for students at risk for dropping out"
+      ]
+    },
+    {
+      "num": 31,
+      "stem": "Though archaeologists feel like they have fully figured out a historical phenomenon, ----.",
+      "options": [
+        "they study different rocks used for making stone tools, building monuments, and all kinds of other human uses",
+        "they have unchanging opinions when it comes to certain issues such as Egyptology",
+        "they may sometimes stumble on an entire cache of documents that utterly transforms their understanding of an ancient period",
+        "they are in agreement that the new collection of 382 clay tablets deserve to be treated as the oldest documents of diplomacy ever found",
+        "they have always been intrigued by the idea of being first to bring an archive of an ancient civilisation into daylight"
+      ]
+    },
+    {
+      "num": 32,
+      "stem": "The population of African elephants has decreased rapidly over the last few decades ----.",
+      "options": [
+        "so that they will not be classified as endangered when more individuals live in the wild",
+        "since it is estimated that an infrasonic call by a male elephant could in fact cover an area of 30 sq km",
+        "because the situation is worsening in respect of poaching and loss of habitat",
+        "as far as movements of herds are being tracked through forests and grasslands",
+        "just as animal identification through imagery is being more accurately monitored"
+      ]
+    },
+    {
+      "num": 33,
+      "stem": "How your gut reacts to the calories is decisive in whether your dinner ends up being burned as fuel or stored as fat, ----.",
+      "options": [
+        "given that many people tend to underestimate their calorie intake when they self-report their diet",
+        "no matter how much attention you pay to calculate the amount of energy to be taken from calories on your plate",
+        "supposing that there is emerging evidence of calorie burning boosted by prebiotics found in oats and garlic",
+        "while research suggests that overcooking food can cause you to absorb more calories and carbs",
+        "as far as researchers investigate if absorption of calories varies according to the time of the day they are consumed"
+      ]
+    },
+    {
+      "num": 34,
+      "stem": "Hypnotherapy is mostly associated with the idea of losing one's consciousness and getting under the control of others during entertainment shows, ----.",
+      "options": [
+        "even though it is actually a useful clinical technique frequently referred to for patients with insomnia and sleepwalking",
+        "because its effectiveness depends on the individual, the severity of the problem, and how long it has been going on",
+        "while you may not even start hypnosis until the second or third session after your hypnotist understands why and how you are struggling",
+        "whether it allows people to enter a state free of worry and anxiety by allowing their brain function and heart rate to slow down",
+        "since you may try hypnotherapy especially when you play a piece of calming music while sitting in a comfortable chair"
+      ]
+    },
+    {
+      "num": 35,
+      "stem": "----, there is a more precise scale in use today that is based on the mathematics of motions caused by the earthquake.",
+      "options": [
+        "Although the Richter Scale is mentioned most often in the media when an earthquake occurs",
+        "By the time one of the first scales developed to measure the true magnitude was invented by American seismologists",
+        "Just as geologists measure the intensity of earthquakes in order to compare and judge potential damage",
+        "Because scientists use moment magnitude when describing an earthquake event to the public",
+        "In case seismologists effectively measure the magnitude of an earthquake through innovative techniques"
+      ]
+    },
+    {
+      "num": 36,
+      "stem": "Children who are shy may be at risk for lower academic achievement ----.",
+      "options": [
+        "unless social anxiety makes it difficult for children to think clearly and communicate effectively",
+        "since participation in discussions and social interactions are important for the attainment of learning objectives",
+        "although some research suggests that, on average, shy children are less verbally competent compared to their peers",
+        "in case teachers assign them lower grades in several areas including reading comprehension and written expression",
+        "even if in some cases the anxiety associated with school entry may result in selective mutism in such children"
+      ]
+    }
+  ]
+}

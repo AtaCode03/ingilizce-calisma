@@ -1,0 +1,181 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 1,
+      "stem": "Climate scientists claim that urban areas are disproportionately affected by rising temperatures, which is a disparity that has significant health ---- on urban settlers.",
+      "options": [
+        "enhancements",
+        "facilities",
+        "implications",
+        "demonstrations",
+        "provisions"
+      ]
+    },
+    {
+      "num": 2,
+      "stem": "Extracurricular activities are those sponsored by and usually held at school but that are not part of the academic curriculum, and they often involve some time ---- outside of the regular school day.",
+      "options": [
+        "commitment",
+        "mitigation",
+        "conservation",
+        "statement",
+        "sentiment"
+      ]
+    },
+    {
+      "num": 3,
+      "stem": "The term ‘nutrient potential’ means the amount of plant nutrients in the rooting depth of soils being directly or indirectly ---- to plant roots.",
+      "options": [
+        "adaptable",
+        "accessible",
+        "vulnerable",
+        "comparable",
+        "applicable"
+      ]
+    },
+    {
+      "num": 4,
+      "stem": "Wales and England are two different countries that look, sound and feel alike, but often the greatest offence to Welsh people is when those very obvious differences are ---- disregarded or patronised.",
+      "options": [
+        "admirably",
+        "conclusively",
+        "overtly",
+        "feasibly",
+        "sufficiently"
+      ]
+    },
+    {
+      "num": 5,
+      "stem": "Snoring that is thought to be caused by excessive weight may be ---- by a sensible weight loss and exercise program.",
+      "options": [
+        "released",
+        "exceeded",
+        "curtailed",
+        "ensured",
+        "revived"
+      ]
+    },
+    {
+      "num": 6,
+      "stem": "Customs are those activities that have been approved by a social group and have been ---- from generation to generation until they have become habitual.",
+      "options": [
+        "handed down",
+        "stood out",
+        "carried away",
+        "brought in",
+        "come over"
+      ]
+    },
+    {
+      "num": 7,
+      "stem": "Although dingoes evolved from domestic dogs that ---- to Australia from elsewhere, they ---- feral once humans no longer controlled their breeding or survival.",
+      "options": [
+        "have been brought / had gone",
+        "had been brought / went",
+        "were to be brought / would go",
+        "are brought / have gone",
+        "would be brought / were going to go"
+      ]
+    },
+    {
+      "num": 8,
+      "stem": "A study found that a diet rich in vegetables, fruit, fish, cereals and monounsaturated fats, such as olive oil, ---- the loss of brain cells and ---- you mentally sharper for longer.",
+      "options": [
+        "reduced / should have kept",
+        "reduces / could keep",
+        "will reduce / must have kept",
+        "has reduced / need to keep",
+        "had reduced / might keep"
+      ]
+    },
+    {
+      "num": 9,
+      "stem": "Inspired by classical texts hinting at the possibility of ---- the Indian Ocean and eager to exploit the riches of the East, Portuguese explorers Bartolomeu Dias and Vasco da Gama became the first Europeans ---- the Cape of Good Hope.",
+      "options": [
+        "having reached / to have rounded",
+        "reaching / to round",
+        "reach / to be rounding",
+        "being reached / having rounded",
+        "having been reached / rounding"
+      ]
+    },
+    {
+      "num": 10,
+      "stem": "Nutrients enter cells lining the intestine and then are drawn into underlying cells, where they may enter either the lymph or bloodstream ---- distribution to tissues ---- the body.",
+      "options": [
+        "about / by",
+        "for / throughout",
+        "at / over",
+        "under / within",
+        "into / across"
+      ]
+    },
+    {
+      "num": 11,
+      "stem": "By extracting the clay component ---- soil and mixing it with sodium silicate, researchers were able to produce a material that could flow easily ---- a 3D printer, but hardens quickly to form a strong, load-bearing structure.",
+      "options": [
+        "for / with",
+        "into / upon",
+        "from / through",
+        "beyond / towards",
+        "within / over"
+      ]
+    },
+    {
+      "num": 12,
+      "stem": "---- biofuels are presented as a more environmental source of fuel for cars and trucks, if they are produced at the expense of rainforests, the net environmental effect will be far worse even than using fossil fuel.",
+      "options": [
+        "Although",
+        "Since",
+        "As long as",
+        "Just as",
+        "Unless"
+      ]
+    },
+    {
+      "num": 13,
+      "stem": "From the perspective of childhood studies, play is a key concept ---- it provides one of the most important contexts for child-focused research that enables insight into the social worlds of children.",
+      "options": [
+        "because",
+        "unless",
+        "as if",
+        "though",
+        "as soon as"
+      ]
+    },
+    {
+      "num": 14,
+      "stem": "---- the World Wide Web is still developing rapidly, it is difficult to say which particular skills, backgrounds, or training will become the most crucial for finding employment in this occupation in the future.",
+      "options": [
+        "Once",
+        "As",
+        "Only when",
+        "Just as",
+        "Whether"
+      ]
+    },
+    {
+      "num": 15,
+      "stem": "Culture can be defined as the integrated pattern of human knowledge, belief, and behaviour that is ---- a result of ---- integral to the human capacity for learning and transmitting knowledge to succeeding generations.",
+      "options": [
+        "both / and",
+        "the more / the more",
+        "so / that",
+        "whether / or",
+        "such / that"
+      ]
+    },
+    {
+      "num": 16,
+      "stem": "In many countries today, professions that traditionally were dominated by males, such as law, medicine, and engineering, are becoming more balanced ---- gender.",
+      "options": [
+        "in case of",
+        "in terms of",
+        "as a result of",
+        "as opposed to",
+        "thanks to"
+      ]
+    }
+  ]
+}

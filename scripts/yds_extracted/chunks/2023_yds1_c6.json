@@ -1,0 +1,102 @@
+{
+  "passages": [
+    {
+      "id": "p55_58",
+      "text": "What exactly do actors contribute to film artistry, and how do they do it? Lee Strasberg, a teacher, theorist of acting, and a leader of the Actors Studio, suggested that the most effective film performers were those who did not act. “They try not to act, but to be themselves, to respond or react”, he said. Strasberg used the Stanislavski method from Konstantin Stanislavski, who was a director at the Moscow Art Theatre and wrote a number of books on acting. A central tenet of the Stanislavski method was that actors were not to show emotion in the traditional manner of the stage, but to speak and gesture in a manner one would use in private life. In the context of the Actors Studio, the Stanislavski method emphasised an individualised and psychological approach to acting. It required a performer to draw on his or her own self, experiences, and memories that could inform a characterisation and shape how a character might speak or move. Characters were thus shown to have an inner life rather than being stereotyped figures representing a single concept (the good girl, the brutish boss, etc.). They could become complex human beings with multiple and contradictory feelings. It was the ability to convey the complexity of a character's inner feelings that made Actors Studio-trained successful performers Marlon Brando, Montgomery Clift and James Dean such iconic figures of the 20th century."
+    },
+    {
+      "id": "p59_62",
+      "text": "Since the first scholarly conference on artificial intelligence (AI), a large number of successful AI programs and robots have been built. Robots routinely explore the depths of the ocean and distant planets, and the AI program called Deep Blue was able to defeat the grand master chess champion Garry Kasparov after a series of highly publicised matches. As impressive as these accomplishments are, critics still maintain that AI has yet to achieve the goal of creating a program or robot that can truly operate on its own for any significant length of time. AI programs and robots are not yet advanced enough to survive on their own, or interact with the world in the same way that a natural creature might. So far AI programs have not been able to succeed in solving problems outside of narrowly-defined domains. For instance, Deep Blue can play chess with the greatest players on the planet but it cannot do anything else. What scientists really crave for achieving in AI studies is to create programs that not only play world-class chess but also hold conversations with people, interact with the outside world, plan and coordinate goals and projects, have independent personalities, and perhaps exhibit some form of consciousness. However, critics claim that AI will not achieve these latter goals in years to come."
+    }
+  ],
+  "questions": [
+    {
+      "num": 55,
+      "stem": "Which of the following is true of the Stanislavski method?",
+      "options": [
+        "It established a set of strict acting principles to which all performers and directors must conform.",
+        "It provided a similar approach to film artistry, in line with what most books on acting previously suggested.",
+        "It encouraged performers to act as they normally would do in their private lives.",
+        "It was first developed by Konstantin Stanislavski and then reformulated by Lee Strasberg, who had many books on acting.",
+        "Its contribution to film artistry was poorly understood despite its popularity among actors."
+      ]
+    },
+    {
+      "num": 56,
+      "stem": "The approach adopted in Stanislavski method requires performers to ----.",
+      "options": [
+        "control how they speak or move according to the director's demands",
+        "make a distinction between their own emotions and those of the character they will play",
+        "overcome their contradictory feelings about other characters in the same film",
+        "make predictions about the inner life of stereotyped figures like the good girl or the brutish boss",
+        "benefit from their own personality to shape the features of the character they are to portray"
+      ]
+    },
+    {
+      "num": 57,
+      "stem": "According to the Stanislavski method, which of the following contributes to an actor's performance?",
+      "options": [
+        "Learning how to play stereotyped characters",
+        "Ignoring his or her own feelings when reflecting the inner life of a character",
+        "Comparing his or her performance with that of an iconic figure",
+        "Trying to display the intricate feelings of a character",
+        "Acting based on traditional manners of the stage"
+      ]
+    },
+    {
+      "num": 58,
+      "stem": "What does the passage mainly focus on?",
+      "options": [
+        "The advantages and limitations of the Stanislavski method",
+        "How to play a stereotyped character with the Stanislavski method",
+        "The use of emotions to accurately portray a character",
+        "The Stanislavski method and its basic requirements",
+        "Successful performers from the Actors Studio"
+      ]
+    },
+    {
+      "num": 59,
+      "stem": "Which of the following is true about Deep Blue?",
+      "options": [
+        "It failed to exhibit satisfactory performance in areas other than chess.",
+        "It was considered more successful than research robots exploring oceans and space.",
+        "It was closely controlled by a human when it defeated the grand master chess champion.",
+        "It suffered from some major setbacks despite its ultimate success in defeating a chess master.",
+        "It was originally created to fulfil some functions other than playing chess matches."
+      ]
+    },
+    {
+      "num": 60,
+      "stem": "According to the passage, which of the following is a major weakness of AI robots?",
+      "options": [
+        "Lacking the necessary capacity to be reprogrammable",
+        "Poor performance in some popular sports matches",
+        "Inability to interact with the environment naturally",
+        "Imitating the interaction in the real world",
+        "Inability to function for long periods of time, despite the current scientific endeavour"
+      ]
+    },
+    {
+      "num": 61,
+      "stem": "According to the passage, which of the following is not one of the goals about future AI robots?",
+      "options": [
+        "Robots that behave autonomously",
+        "Robots that can explore the outer space",
+        "Robots that are aware of their surroundings",
+        "Robots with genuine communication skills",
+        "Robots with some organisational skills"
+      ]
+    },
+    {
+      "num": 62,
+      "stem": "Which of the following is the main idea of the passage?",
+      "options": [
+        "Throughout the short history of artificial intelligence, a number of breakthroughs have been achieved by scientists who have been carrying out studies on it.",
+        "AI robots like Deep Blue are currently not capable of achieving multi-purpose tasks and they will not be able to do so without vast amount of funding.",
+        "Although scientists have made significant progress in the field, AI robots will not be able to accomplish a wide range of tasks in the foreseeable future.",
+        "Scientists' future projections about AI robots hardly resemble those made by the general public as far as the future of robots and AI are considered.",
+        "One of the greatest dreams of scientists running AI programs is to create robots that can reciprocally communicate with other robots."
+      ]
+    }
+  ]
+}

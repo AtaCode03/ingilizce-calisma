@@ -1,0 +1,115 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 27,
+      "stem": "While ancient astronomers noticed some spots on the Sun's surface, ----.",
+      "options": [
+        "Christoph Scheiner's suggestion that sunspots were satellites of the Sun was later dismissed",
+        "they tried to devise sophisticated tools to observe celestial bodies",
+        "it was not until the invention of the telescope that scientists could look systematically at the Sun",
+        "they advanced an interest in sunspots, developing a number of theories",
+        "Galileo Galilei debated on the nature of sunspots through letters to Marc Welser"
+      ]
+    },
+    {
+      "num": 28,
+      "stem": "----, scientists are turning to this area as a potential screening target for early signs of Alzheimer’s, an incurable neurodegenerative disease.",
+      "options": [
+        "Even if the still-growing brain branches off to form the retina during an embryo's development",
+        "As evidence builds that changes in the brain can manifest in the retina",
+        "Although retina is closely related to brain tissue and can be examined through the pupil",
+        "While the retina, composed of several layers of neurons, is a part of the nervous system",
+        "Unless retinal screenings are used to mark the onset of symptoms for neurological disorders"
+      ]
+    },
+    {
+      "num": 29,
+      "stem": "While 'literacy' is basically thought of as the ability to read and to write, ----.",
+      "options": [
+        "the central role of language in the emergence of key literacy-related skills raises important questions about the nature of literacy development",
+        "children's literacy development is a product of both early experiences, such as parent-child book reading, and later experiences, such as reading instruction at school",
+        "those in poor countries must be supported to acquire literacy so that they can take an active part in the development of their countries",
+        "the definition of literacy has been expanded, involving the use of various sources such as audio-visual materials and computers",
+        "most students and their parents are still not aware of the importance of developing digital literacy to improve school success"
+      ]
+    },
+    {
+      "num": 30,
+      "stem": "----, although it did not have as much impact in the scientific arena as the development of still photography, which had wrought a revolution in astronomy.",
+      "options": [
+        "Astronomy was regarded as a way of recording the outer world through our senses and observation capability",
+        "Cinema takes advantage of optical illusions of continuous movement from a series of still images",
+        "The advent of cinema in the 1890s was a highly significant advancement in recording technology",
+        "Cinematography was limited in the accurate representation of mundane life until the late 1920s",
+        "The employment of cinema as documentary reportage was always secondary to its role as a medium of entertainment"
+      ]
+    },
+    {
+      "num": 31,
+      "stem": "----, but it took centuries to grow into the ferocious force that would strike fear across the then known world.",
+      "options": [
+        "The myth involving the Roman way of living endured long after the last soldiers of the empire died",
+        "The Roman army is remembered today as the mightiest fighting machine that the ancient world had ever seen",
+        "Soldiers in the Roman army continued to erect forts and collect taxes even at times of war",
+        "Rome's army was raised on an as-need basis from the citizenry based on property qualifications",
+        "Roman soldiers were more literate than the general population and were more likely to leave records of their lives"
+      ]
+    },
+    {
+      "num": 32,
+      "stem": "Although no single security technology can make a system completely safe, ----.",
+      "options": [
+        "using them together with recognised security practices provides many impediments to intruders and malware",
+        "the cyber security community has failed to respond to the growing threat with new technologies and guidelines",
+        "companies whose computer systems get attacked are more often held liable for the harm it causes their customers",
+        "software developers now take security more seriously than they did at the turn of the century",
+        "many see security not as the top priority but as a trade-off with other objectives, such as functionality and performance"
+      ]
+    },
+    {
+      "num": 33,
+      "stem": "Although cholera, one of the most devastating of all human diseases, is endemic in some areas of the world, ----.",
+      "options": [
+        "treatment strategies have been devised that have cut the fatality rate of cholera to 1% in the last decades",
+        "severe diarrhoea and vomiting that characterise this disease can lead to death due to dehydration",
+        "it is usually associated with massive migrations of people, such as those occurring during war or famine",
+        "people recovering from it continue to shed the organism in their faeces for weeks to months after the initial infection",
+        "one of the ways to prevent cholera is to identify and treat cholera carriers in areas where it is endemic"
+      ]
+    },
+    {
+      "num": 34,
+      "stem": "It is easy to get distracted halfway through a newspaper article, ----.",
+      "options": [
+        "but reading long novels is not a challenge when the narrative structure is easier to follow",
+        "since news agencies deliberately choose thought-provoking articles that hook their readers",
+        "even though the newspapers write about dull and uninteresting topics such as trivial disputes between individuals",
+        "so that narratives can be a universal form of communication and much has been written about them",
+        "while a best-selling and critically-acclaimed novel can only deal with the society’s dilemmas"
+      ]
+    },
+    {
+      "num": 35,
+      "stem": "----, there are also great environmental benefits such as advances in productivity that has been brought about by chemical use.",
+      "options": [
+        "Before the direct importance of climate's effect on agriculture has been a key focus of studies on the potential agriculture policies",
+        "Because considerable uncertainty remains about the global influence of chemical use on agricultural production",
+        "While it is easy to see some of the environmental harm caused by modern chemical-intensive agricultural production",
+        "As long as human activities negatively affect the fertility of soil and agricultural production",
+        "Given that agriculture is thought to be a principal source of water pollution, especially in developed nations"
+      ]
+    },
+    {
+      "num": 36,
+      "stem": "Small, blood-sucking bugs native to the American continent seriously afflict thousands of people every year with various diseases, ----.",
+      "options": [
+        "but none of the infections carried by them have garnered as much attention as the widely-known Zika virus",
+        "even if they are thought to be predominantly impactful on those who have been already struggling with serious health issues",
+        "so the rates are overwhelmingly high among immigrants, many of whom live in poverty with limited access to health care",
+        "though health professionals need more studies to be done to eradicate the threats posed by these bugs",
+        "yet the damage they bring to the health-care systems in South America harms a great number of people"
+      ]
+    }
+  ]
+}

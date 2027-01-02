@@ -1,0 +1,71 @@
+{
+  "passages": [],
+  "questions": [
+    {
+      "num": 68,
+      "stem": "Because of a decrease in the sense of taste, older people often increase their salt intake as well as sugar, which can contribute to high blood pressure and nutrient loss.",
+      "options": [
+        "The rise in salt and sugar intake might lead to high blood pressure and nutrient loss as well as a decline in the sense of taste in older people.",
+        "A decline in the sense of taste in older people frequently results in more salt and sugar consumption, potentially contributing to high blood pressure and nutrient loss.",
+        "Older people frequently tend to have a decreased sense of taste as a result of the increase in their salt and sugar intake, leading to high blood pressure and nutrient loss.",
+        "The contribution of high blood pressure and nutrient loss to the decline in the sense of taste in older people often manifests itself in increased salt and sugar consumption.",
+        "An increased intake of salt and sugar, and therefore a decreased sense of taste often contribute to high blood pressure as well as nutrient loss in older people."
+      ]
+    },
+    {
+      "num": 69,
+      "stem": "The Crusaders have been suspected of returning to their countries with novel microorganisms, but it was the Portuguese, with their African exploration, who brought many in Europe into contact with tropical diseases for the first time.",
+      "options": [
+        "Although the Crusaders are thought to have brought new microorganisms when they returned to their countries, the Portuguese, in fact, introduced tropical diseases to a large number of people in Europe through their exploration of Africa.",
+        "Despite the widespread suspicion that the African exploration by the Portuguese led many Europeans to be struck by tropical diseases, the Crusaders are thought to have brought unknown microorganisms when they returned to their countries.",
+        "Tropical diseases in Europe first appeared when the Crusaders returned to their countries with microorganisms new to the Europeans; however, the Portuguese are believed to have introduced them through their African exploration.",
+        "The Crusaders were not blamed for transferring tropical diseases to many in Europe because it was the Portuguese who returned to their countries from their African exploration with unfamiliar microorganisms.",
+        "It has long been thought that the Portuguese, with their African exploration, caused tropical diseases to hit Europe, yet it was the Crusaders who had contact with new microorganisms for the first time and transmitted them to many people when they returned to their countries."
+      ]
+    },
+    {
+      "num": 70,
+      "stem": "Red supergiants form when a massive star runs out of hydrogen in its core and can no longer convert hydrogen into helium via nuclear fusion.",
+      "options": [
+        "Red supergiants are the outcome of a massive star's depleting its hydrogen supplies in its core, due to its inability to turn helium into hydrogen through nuclear fusion.",
+        "Red supergiants are created by a process in which a massive star fails to turn hydrogen into helium through nuclear fusion and therefore uses up its existing deposit of hydrogen.",
+        "The emergence of a red supergiant leads to a massive star's depleting the hydrogen in its centre and losing its ability to turn hydrogen into helium through nuclear fusion.",
+        "The depletion of hydrogen at the centre of a massive star and its inability to produce helium out of hydrogen through nuclear fusion lead to the emergence of red supergiants.",
+        "Red supergiants emerge if there is no longer enough hydrogen in the core of a massive star as it fails to make use of nuclear fusion to turn hydrogen into helium."
+      ]
+    },
+    {
+      "num": 71,
+      "stem": "The use of natural gas is integrated into the economy of developed countries in many areas ranging from manufacturing to cooking, so decarbonising the natural gas systems is crucial to limit climate change.",
+      "options": [
+        "Although developed countries are aware of the importance of decarbonising natural gas systems to limit climate change, the use of natural gas is integrated into their economy in many areas of manufacturing and cooking.",
+        "To limit their influence on climate change, many developed countries have given importance to decarbonise natural gas systems and integrated it into their economies in the areas ranging from manufacturing to cooking.",
+        "Even if developed countries reduce the use of natural gas in their main economic fields such as manufacturing and cooking, it is still important for them to find ways of decarbonising the natural gas systems to control climate change.",
+        "Given that the use of natural gas is an integral part of the economy of developed countries in many fields from manufacturing to cooking, it is essential to decarbonise the natural gas systems to keep climate change under control.",
+        "Though developed countries keep using natural gas in many economic areas, among which manufacturing and cooking are the most important ones, they need to decarbonise natural gas systems due to climate change."
+      ]
+    },
+    {
+      "num": 72,
+      "stem": "Unlike chemistry, physics, or biology, astronomy is not a hands-on science- astronomers cannot experiment on the objects they study. ---- Today's technology, however, has improved the process of observing enormously. Once restricted to logging the light coming from celestial objects, astronomers can now tune into everything from radio waves to gamma rays, which all reveal what is going on in the cosmos. Electronics and computers have also revolutionised the collection of data and its analysis, meaning that astronomers have more information at their fingertips about the universe than ever before.",
+      "options": [
+        "The bigger the mirror in a telescope, the more light it can collect and the more detail that can be seen.",
+        "Space probes sent to other worlds have changed this a little, but stars and galaxies are so far away that professional astronomers continue to observe at a distance.",
+        "The ultimate telescope for astronomers seeking pin-sharp views of the depths of the universe is the James Webb Space Telescope, launched in 2022.",
+        "Most modern professional telescopes are reflectors with mirrors, situated on mountaintops.",
+        "Telescopes capture light from objects, such as stars, or galaxies, with sensitive electronic cameras that build up an exposure over hours if the object is very faint."
+      ]
+    },
+    {
+      "num": 73,
+      "stem": "Sleep tips are not straightforward. There are lots of tips to increase our chances of a good night's sleep, and avoiding caffeine tops the list. However, sleep researchers do not consider caffeine to be all bad. Another key tip is that getting exercise might help us nod off, but many people avoid doing exercise in the evening due to concerns that it might interfere with sleep. ---- On the contrary, we should go ahead if that is the time that suits us.",
+      "options": [
+        "For example, the advantage of having a nap before a long night sleep has been widely publicised as it reduces our stress.",
+        "Yet, studies suggest that a workout done at a late hour is not necessarily problematic for our sleep.",
+        "However, a recent review has highlighted that even a short walk outside can sometimes lead to an undesirable sleep state.",
+        "Similarly, what matters is to take time to have a full rest to ensure a transition to sleep after a hectic working day.",
+        "To illustrate, not only can it increase your alertness, it can also be used as a treatment for sleep apnoea, a kind of breathing disorder."
+      ]
+    }
+  ]
+}
