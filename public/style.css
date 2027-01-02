@@ -234,8 +234,8 @@ button.stop:hover i { transform: scale(1.07); }
 
 /* Answers */
 .opts, .chips, .keys { margin-top: clamp(4px, 2.6vh, 30px); }
-.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; width: min(860px, 100%); }
-.opts button { min-height: 78px; padding: 12px 20px; border-radius: 16px; border: 2.5px solid var(--edge); background: var(--tap); color: var(--on-tap); font-weight: 700; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.25; display: flex; align-items: center; justify-content: center; gap: 14px; text-align: center; transition: transform .2s var(--out), background .2s; }
+.opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: min(860px, 100%); }
+.opts button { min-width: 0; overflow-wrap: anywhere; min-height: 78px; padding: 12px 20px; border-radius: 16px; border: 2.5px solid var(--edge); background: var(--tap); color: var(--on-tap); font-weight: 700; font-size: clamp(18px, 1.9vw, 22px); line-height: 1.25; display: flex; align-items: center; justify-content: center; gap: 14px; text-align: center; transition: transform .2s var(--out), background .2s; }
 .opts button:not(:disabled):hover { transform: translateY(-3px); }
 .opts button:not(:disabled):active { transform: scale(.98); }
 .opts button:disabled { cursor: default; background: var(--surface); color: var(--ink); border-color: transparent; }
@@ -243,7 +243,7 @@ button.stop:hover i { transform: scale(1.07); }
 .opts button[data-is="no"] { background: var(--bad); color: var(--on-bad); }
 .opts button[data-is="mine"] { border-color: var(--edge); }
 .opts button.is-out { background: transparent; color: var(--ink); border-style: dashed; text-decoration: line-through; text-decoration-thickness: 2px; }
-.opts.is-list { grid-template-columns: 1fr; gap: 10px; }
+.opts.is-list { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .opts.is-list button { min-height: 60px; justify-content: flex-start; text-align: left; font-weight: 600; font-size: clamp(18px, 1.5vw, 20px); }
 .opts i { font-style: normal; font-weight: 800; }
 @keyframes pop { 35% { transform: scale(1.04); } }
@@ -256,13 +256,13 @@ button.stop:hover i { transform: scale(1.07); }
 .slot.ok { background: var(--good); color: var(--on-good); border: 3px solid transparent; }
 .slot.no { background: var(--bad); color: var(--on-bad); border: 3px solid transparent; }
 .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-.chips button { min-height: 60px; padding: 8px 24px; border-radius: 16px; border: 2.5px solid var(--edge); background: var(--tap); color: var(--on-tap); font-weight: 750; font-size: 21px; touch-action: none; cursor: grab; position: relative; }
+.chips button { max-width: 100%; min-height: 60px; padding: 8px 24px; border-radius: 16px; border: 2.5px solid var(--edge); background: var(--tap); color: var(--on-tap); font-weight: 750; font-size: 21px; touch-action: none; cursor: grab; position: relative; }
 .chips button:hover { filter: brightness(1.05); }
 .chips button:disabled { background: var(--surface); color: var(--ink); border-color: transparent; cursor: default; }
 
 /* Spelling */
 .letters { display: flex; justify-content: center; width: 100%; gap: clamp(3px, .8vw, 12px); --o: 0; }
-.letters span { flex: 0 1 min(112px, calc(100% / var(--u))); height: calc(min(132px, 15vh, 112vw / var(--u)) * 1.2); border-bottom: clamp(5px, .6vw, 9px) solid var(--ink); display: grid; place-items: center; font-size: min(132px, 15vh, 112vw / var(--u)); line-height: 1; font-weight: calc(250 + var(--o) * 650); transition: font-weight .5s var(--out), flex-basis .5s var(--out); }
+.letters span { min-width: 0; flex: 0 1 min(112px, calc(100% / var(--u))); height: calc(min(132px, 15vh, 112vw / var(--u)) * 1.2); border-bottom: clamp(5px, .6vw, 9px) solid var(--ink); display: grid; place-items: center; font-size: min(132px, 15vh, 112vw / var(--u)); line-height: 1; font-weight: calc(250 + var(--o) * 650); transition: font-weight .5s var(--out), flex-basis .5s var(--out); }
 .letters .is-empty { border-color: var(--line); }
 .letters .is-gap { border-color: transparent; flex-basis: min(40px, calc(50% / var(--u))); }
 .letters .is-now { border-color: var(--ink); background: var(--surface); border-radius: 12px 12px 0 0; }
@@ -417,8 +417,8 @@ td:first-child { font-weight: 700; }
   .track .dot { width: 24px; height: 24px; }
   .tools { padding-top: 10px; gap: 6px 12px; }
   .opts { gap: 10px; }
-  .opts button { min-height: 70px; padding: 10px 12px; }
-  .opts.is-list button { min-height: 54px; padding: 10px 14px; }
+  .opts button { min-height: 70px; padding: 10px 8px; font-size: 17px; }
+  .opts.is-list button { min-height: 54px; padding: 10px 14px; font-size: 18px; }
   .keys { max-width: 330px; }
   .keys button { width: 54px; height: 54px; }
   .chips button { padding: 8px 18px; font-size: 19px; }
