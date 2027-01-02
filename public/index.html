@@ -1,13 +1,16 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>İngilizce Çalışma — Okuma, Konu Anlatımı, Phrasal Verbs, Kelimeler & YDS</title>
+<title>İngilizce Çalışma: YDS kelimeleri, konu anlatımı, okuma ve denemeler</title>
+<meta name="description" content="YDS kelimelerini, İngilizce konularını ve gerçek sınav sorularını adım adım çalış.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;0,700;1,400&family=Lato:ital,wght@0,400;0,700;1,400&family=Spline+Sans+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="style.css?v=31">
+<meta name="theme-color" content="#bdebdb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#042f29" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2306322b'/%3E%3Cpath d='M0 22h9l8-8h15' fill='none' stroke='%238accb6' stroke-width='4'/%3E%3Ccircle cx='17' cy='14' r='6' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=32">
 <script>
   try {
     document.documentElement.dataset.theme =
@@ -17,139 +20,16 @@
 </script>
 </head>
 <body>
-  <div class="app-shell">
-    <!-- Sol Kalıcı Gezinme Rayı (Masaüstü: sabit 228px, Mobil: açılır çekmece) -->
-    <div class="rail-shade" id="railShade" hidden></div>
-    <aside class="nav-rail" id="navRail" aria-label="Ana menü">
-      <div class="rail-head">
-        <span class="rail-brand">İngilizce <em>Çalışma</em></span>
-        <button type="button" class="circle-btn rail-close" id="closeRailBtn" aria-label="Menüyü kapat">✕</button>
-      </div>
-      <nav class="mode-switch" id="modeSwitch" aria-label="Bölüm seçimi">
-        <button type="button" class="mode-btn" data-mode="home" aria-pressed="true">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
-          <span>Genel Bakış</span>
-        </button>
-        <button type="button" class="mode-btn" data-mode="reading" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v18H4.5A2.5 2.5 0 0 0 2 23"/><path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v18h7.5a2.5 2.5 0 0 1 2.5 2"/><path d="M2 5.5V23"/><path d="M22 5.5V23"/></svg>
-          <span>Okuma</span>
-        </button>
-        <button type="button" class="mode-btn" data-mode="grammar" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h7M7 17h4"/></svg>
-          <span>Konu Anlatımı</span>
-        </button>
-        <button type="button" class="mode-btn" data-mode="phrasal" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11 4.93"/><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L13 19.07"/></svg>
-          <span>Phrasal Verbs</span>
-        </button>
-        <button type="button" class="mode-btn" data-mode="vocab" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/><path d="M8 15h4"/></svg>
-          <span>Kelimeler</span>
-        </button>
-        <button type="button" class="mode-btn" data-mode="yds" aria-pressed="false">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>
-          <span>YDS Denemeleri</span>
-        </button>
-      </nav>
-      <div class="rail-foot">
-        <span class="rail-meta">Reader · 102 Konu · 8 YDS</span>
-      </div>
-    </aside>
-
-    <!-- Sağ Ana Sütun -->
-    <div class="app-main-col">
-      <!-- Minimal Editoryal Üst Çubuk (Stitch Alaska Reader tabanlı) -->
-      <header class="topbar">
-        <div class="topbar-left">
-          <button type="button" class="icon-pill rail-toggle" id="railToggleBtn" aria-label="Menüyü aç" aria-expanded="false">
-            <span class="ico" aria-hidden="true">☰</span>
-            <span class="hide-xs">Menü</span>
-          </button>
-          <button type="button" class="icon-pill" data-drawer="toc" aria-label="İçindekiler">
-            <span class="ico" aria-hidden="true">◫</span>
-            <span class="hide-xs">İçindekiler</span>
-          </button>
-          <span class="folio-badge" id="folioBadge" title="Kitap sayfa numarası">p. —</span>
-        </div>
-
-        <div class="topbar-right">
-          <a href="#questions-section" class="jump-pill" id="jumpQuestions">
-            <span class="ico" aria-hidden="true">◫</span>
-            <span>Sorular</span>
-          </a>
-          <button type="button" class="circle-btn" id="bookmarkBtn" aria-label="Yer imi ekle" aria-pressed="false" title="Yer imi">☆</button>
-          <button type="button" class="icon-pill" data-drawer="words">
-            <span>Kelimelerim</span>
-            <span class="count-pill" id="wordCount" hidden>0</span>
-          </button>
-          <button type="button" class="circle-btn" id="themeBtn" aria-label="Açık veya koyu tema" title="Tema değiştir">◐</button>
-        </div>
-      </header>
-
-      <!-- Bölünmüş Ekran (masaüstü: sol metin, sağ sorular; dar ekran: alt alta) -->
-      <main class="reader-main" id="readerMain">
-        <div class="reading-pane" id="readingPane">
-          <div class="reading-inner">
-            <!-- 1. METİN BAŞLIĞI -->
-            <section class="passage-header" aria-labelledby="articleTitle">
-              <div class="eyebrow" id="passageEyebrow">TEXT —</div>
-              <h1 class="article-title" id="articleTitle">Yükleniyor…</h1>
-            </section>
-
-            <!-- 2. PARAGRAFLAR -->
-            <section class="passage-body" id="passageBody" lang="en" aria-label="Okuma Metni"></section>
-
-            <!-- Dipnotlar (varsa) -->
-            <ol class="footnotes" id="footnotes" hidden></ol>
-          </div>
-        </div>
-
-        <div class="questions-pane" id="questionsPane">
-          <div class="questions-inner">
-            <!-- 3. SORULAR -->
-            <section class="progress-summary" id="progressSummary" aria-label="Soru ilerlemesi" hidden>
-              <div class="progress-heading">
-                <span class="progress-title">Soru ilerlemesi</span>
-                <span class="progress-meta" id="progressText" aria-live="polite">0/0 tamamlandı · 0 doğru</span>
-              </div>
-              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="questionProgressBar">
-                <div class="progress-fill" id="questionProgressFill"></div>
-              </div>
-            </section>
-            <section class="questions-wrap" id="questions-section" aria-label="Sorular"></section>
-          </div>
-        </div>
-      </main>
-
-      <!-- Alt Sayfa Gezinme Çubuğu -->
-      <nav class="pager" aria-label="Metin gezintisi">
-        <button type="button" class="btn-secondary" id="prevBtn">← Önceki Metin</button>
-        <span class="pager-pos" id="positionText"></span>
-        <button type="button" class="btn-primary" id="nextBtn">Sonraki Metin →</button>
-      </nav>
-    </div>
+  <div class="shell">
+    <nav class="nav" aria-label="Ana menü"></nav>
+    <main id="main"></main>
   </div>
-
-  <!-- Yan Çekmece (İçindekiler / Kelimelerim) -->
-  <div class="shade" id="shade" hidden></div>
-  <aside class="drawer" id="drawer" aria-labelledby="drawerTitle" hidden>
-    <div class="drawer-head">
-      <h2 id="drawerTitle"></h2>
-      <button type="button" class="circle-btn" id="closeDrawerBtn" aria-label="Kapat">✕</button>
-    </div>
-    <div class="drawer-body" id="drawerBody"></div>
-  </aside>
-
-  <!-- Tıklanabilir Kelime Balonu -->
-  <div class="popover" id="popover" role="dialog" aria-label="Kelime" hidden></div>
-
+  <div class="popover" id="popover" role="dialog" aria-label="Kelimenin anlamı" hidden></div>
+  <div class="sr-only" id="live" aria-live="polite"></div>
   <noscript>Bu sayfa JavaScript ile çalışır.</noscript>
-
-  <script src="data/book.js?v=11"></script>
-  <script src="data/grammar.js?v=15"></script>
-  <script src="data/phrasal_verbs.js?v=11"></script>
-  <script src="data/vocab.js?v=19"></script>
-  <script src="data/yds.js?v=23"></script>
-  <script src="app.js?v=28"></script>
+  <script src="core.js?v=1"></script>
+  <script src="lesson.js?v=1"></script>
+  <script src="map.js?v=1"></script>
+  <script src="app.js?v=29"></script>
 </body>
 </html>
