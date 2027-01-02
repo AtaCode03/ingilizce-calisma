@@ -214,6 +214,9 @@
   const main = $("#main");
   let cleanups = [];
   let busy = false;
+  /* current: the page in the address bar. shown: the page whose data is loaded and drawn. */
+  let current = null;
+  let shown = null;
   let keyHandler = null;
   const onLeave = (f) => cleanups.push(f);
   const onKey = (f) => (keyHandler = f);
@@ -223,6 +226,8 @@
     if (busy) return;
     busy = true;
     const run = () => {
+      /* The address changed while the transition was starting; open() will draw the new page. */
+      if (current !== shown) return (busy = false);
       cleanups.forEach((f) => f());
       cleanups = [];
       keyHandler = null;
@@ -244,15 +249,14 @@
     t.finished.catch(() => {});
   }
 
-  let current = null;
   const parse = () => {
     const [name, ...args] = decodeURIComponent(location.hash.slice(1)).split("/");
     return App.pages[name] ? { name, args } : { name: "bugun", args: [] };
   };
   function draw() {
-    const page = App.pages[current.name];
+    const page = App.pages[shown.name];
     document.body.className = [page.focus && "is-focus", page.fixed && "is-fixed"].filter(Boolean).join(" ");
-    page.render(...current.args);
+    page.render(...shown.args);
     $$(".nav a").forEach((a) => (a.dataset.nav === page.nav ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
   }
   async function open() {
@@ -272,6 +276,7 @@
     clearTimeout(slow);
     if (current !== target) return;
     busy = false;
+    shown = target;
     swap(() => {
       draw();
       scrollTo(0, 0);
