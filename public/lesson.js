@@ -51,7 +51,7 @@
     return shortCache.get(w.id);
   }
   function cutMeaning(tr) {
-    const tidy = (s) => s.replace(/-[a-zışöüç]{1,3}-/g, "").replace(/^(?:.*\/ )?(?=\S+ \S)/, "").replace(/\s*\/.*$/, "").replace(/\s+/g, " ").trim().replace(/^(ile|için|göre) /, "");
+    const tidy = (s) => s.replace(/-([a-zışöüç]{1,3})-/g, "$1").replace(/^(?:.*\/ )?(?=\S+ \S)/, "").replace(/\s*\/.*$/, "").replace(/\s+/g, " ").trim().replace(/^(ile|için|göre) /, "");
     const parts = tr
       .replace(/\(([^)]*)\)([’']\S+)?/g, (_, t) => (t.length > 14 || /bir şey|birisi|kişi|matematik|vs\.|örn/.test(t) ? "" : t))
       .split(/\s*\d\)\s*|[,;]/)
