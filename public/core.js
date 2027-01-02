@@ -109,11 +109,40 @@
   const validId = (id) => /^\d+$/.test(id) && ((+id >= 1 && +id <= 1500) || +id > 20000);
 
   const STEPS = ["intro", "link", "pick", "gap", "find", "write"];
-  function cleanLesson(l) {
-    if (!isObj(l) || !Array.isArray(l.q) || !Array.isArray(l.ids) || !Number.isInteger(l.p) || l.p < 0) return null;
-    if (!l.q.every((s) => Array.isArray(s) && STEPS.includes(s[0]) && validId(s[1])) || !l.ids.every(validId)) return null;
-    const maps = Object.fromEntries(["bad", "known", "box"].map((k) => [k, isObj(l[k]) ? l[k] : {}]));
-    return { ...l, ...maps, max: Number.isFinite(l.max) ? l.max : 0, hist: Array.isArray(l.hist) ? l.hist : [] };
+  const cleanBox = (v) => (Array.isArray(v) && v.length === 2 && v.every(Number.isFinite) ? [clamp(Math.round(v[0]), 1, 5), Math.round(v[1])] : null);
+  /* A saved lesson may come from an edited backup, so every part is checked; a broken one is dropped and the rest of the progress stays. */
+  function cleanLesson(l, withHistory = true) {
+    if (!isObj(l) || !["new", "review", "practice"].includes(l.kind) || !Array.isArray(l.ids) || !Array.isArray(l.q)) return null;
+    const ids = l.ids.map(String);
+    if (!ids.length || ids.length > 30 || l.q.length > 400 || !ids.every(validId) || !Number.isInteger(l.p) || l.p < 0 || l.p > l.q.length) return null;
+    if (!l.q.every((s) => Array.isArray(s) && STEPS.includes(s[0]) && ids.includes(String(s[1])))) return null;
+    const marks = (m) => Object.fromEntries(Object.keys(isObj(m) ? m : {}).filter((k) => m[k]).map((k) => [k, 1]));
+    const out = { kind: l.kind, ids, q: l.q.map((s) => [s[0], String(s[1])]), p: l.p, bad: marks(l.bad), known: marks(l.known), box: {}, from: {}, max: Number.isFinite(l.max) ? clamp(l.max, 0, 1) : 0, hist: [] };
+    for (const id of ids) {
+      const b = isObj(l.box) ? l.box[id] : 0;
+      out.box[id] = Number.isInteger(b) ? clamp(b, 0, 5) : 0;
+      out.from[id] = cleanBox(isObj(l.from) ? l.from[id] : null);
+    }
+    if (["vocab", "ydsvocab"].includes(l.book) && Number.isInteger(l.unit) && Number.isInteger(l.part)) Object.assign(out, { book: l.book, unit: l.unit, part: l.part });
+    if (withHistory && Array.isArray(l.hist))
+      for (const h of l.hist.slice(-30)) {
+        try {
+          const old = cleanLesson(JSON.parse(h), false);
+          if (!old) continue;
+          delete old.hist;
+          out.hist.push(JSON.stringify(old));
+        } catch {}
+      }
+    return out;
+  }
+  function cleanAnswer(a) {
+    const out = {};
+    if (Number.isInteger(a.choice) && a.choice >= 0) out.choice = a.choice;
+    if (typeof a.text === "string") out.text = a.text;
+    for (const k of ["checked", "shown", "ok", "noteOpen"]) if (typeof a[k] === "boolean") out[k] = a[k];
+    if (Array.isArray(a.out)) out.out = a.out.filter((x) => Number.isInteger(x) && x >= 0);
+    if (Array.isArray(a.seq)) out.seq = a.seq.filter((x) => typeof x === "string");
+    return out;
   }
 
   function cleanState(raw) {
@@ -130,52 +159,81 @@
     if (typeof raw.ydsHint === "boolean") s.ydsHint = raw.ydsHint;
     if (current && ["vocab", "ydsvocab"].includes(raw.vocabBook)) s.vocabBook = raw.vocabBook;
     const units = isObj(raw.vocabUnitBooks) ? raw.vocabUnitBooks : {};
-    s.vocabUnitBooks.vocab = int(units.vocab ?? raw.vocabUnit, 1, 100, 1);
+    s.vocabUnitBooks.vocab = int(current ? units.vocab : raw.vocabUnit ?? units.vocab, 1, 100, 1);
     if (current) s.vocabUnitBooks.ydsvocab = int(units.ydsvocab, 1, 9999, 1);
     if (isObj(raw.vocabLearned))
       for (const [id, v] of Object.entries(raw.vocabLearned)) if (v && validId(id) && (current || +id < 20000)) s.vocabLearned[id] = true;
     if (current && isObj(raw.vocabSrs))
       for (const [id, v] of Object.entries(raw.vocabSrs))
-        if (validId(id) && Array.isArray(v) && v.every(Number.isFinite) && v.length === 2) s.vocabSrs[id] = [clamp(Math.round(v[0]), 1, 5), Math.round(v[1])];
+        if (validId(id) && cleanBox(v)) s.vocabSrs[id] = cleanBox(v);
     if (current) s.lesson = cleanLesson(raw.lesson);
     if (typeof raw.mapWord === "string") s.mapWord = raw.mapWord;
-    for (const k of ["seen", "steps"]) if (isObj(raw[k])) s[k] = raw[k];
+    if (isObj(raw.seen)) for (const [k, v] of Object.entries(raw.seen)) if (v) s.seen[k] = 1;
+    if (isObj(raw.steps)) for (const [k, v] of Object.entries(raw.steps)) if (Number.isInteger(v) && v >= 0) s.steps[k] = v;
     if (isObj(raw.ydsAnswers))
       for (const [ex, map] of Object.entries(raw.ydsAnswers)) {
         if (!isObj(map)) continue;
         s.ydsAnswers[ex] = {};
-        for (const [qi, c] of Object.entries(map)) if (Number.isInteger(c)) s.ydsAnswers[ex][qi] = c;
+        for (const [qi, c] of Object.entries(map)) if (Number.isInteger(c) && c >= 0 && c <= 4 && /^\d+$/.test(qi)) s.ydsAnswers[ex][qi] = c;
       }
-    for (const k of ["answers", "words"]) if (isObj(raw[k])) for (const [id, v] of Object.entries(raw[k])) if (isObj(v)) s[k][id] = v;
+    if (isObj(raw.answers)) for (const [id, v] of Object.entries(raw.answers)) if (isObj(v)) s.answers[id] = cleanAnswer(v);
+    if (isObj(raw.words)) for (const [w, v] of Object.entries(raw.words)) if (isObj(v)) s.words[w] = { meaning: String(v.meaning ?? ""), learned: !!v.learned };
     if (isObj(raw.notes)) for (const [id, v] of Object.entries(raw.notes)) s.notes[id] = String(v);
     for (const k of ["bookmarks", "grammarBookmarks"]) if (isObj(raw[k])) for (const [id, v] of Object.entries(raw[k])) if (v) s[k][id] = true;
     return s;
   }
 
+  /* Progress that cannot be read is never overwritten: it is copied aside first, or saving stays off. */
+  let locked = false;
+  let loadProblem = "";
   function loadState() {
+    let saved;
     try {
-      const saved = localStorage.getItem(KEY);
-      if (saved) return cleanState(JSON.parse(saved));
-      const s = emptyState();
+      saved = localStorage.getItem(KEY);
+    } catch {
+      locked = true;
+      loadProblem = "Tarayıcın kayıtlı ilerlemeyi okumama izin vermiyor. Bu oturumda yaptıkların kaydedilmeyecek.";
+      return emptyState();
+    }
+    if (saved) {
+      try {
+        return cleanState(JSON.parse(saved));
+      } catch {
+        try {
+          localStorage.setItem(`${KEY}-okunamayan`, saved);
+          loadProblem = "Kayıtlı ilerlemen okunamadı, bu yüzden baştan başlıyorsun. Eski kaydın bir kopyasını sakladım. Elinde yedek dosyan varsa Ayarlar sayfasından yükle.";
+        } catch {
+          locked = true;
+          loadProblem = "Kayıtlı ilerlemen okunamadı. Üstüne yazmamak için bu oturumda yaptıklarını kaydetmeyeceğim.";
+        }
+        return emptyState();
+      }
+    }
+    const s = emptyState();
+    try {
       for (const oldKey of ["raw-book-v1", "raw-state-v1"]) {
         const old = JSON.parse(localStorage.getItem(oldKey) || "null");
         for (const [w, v] of Object.entries(old?.words || {})) s.words[w] ||= { meaning: v.meaning || "", learned: !!v.learned };
       }
       const v0 = JSON.parse(localStorage.getItem("ing-durum") || "null");
       for (const [w, v] of Object.entries(v0?.kelimeler || {})) s.words[w] ||= { meaning: v.anlam || "", learned: v.kutu > 1 };
-      return s;
-    } catch {
-      return emptyState();
-    }
+    } catch {}
+    return s;
   }
   App.state = loadState();
   let warned = false;
-  function save() {
+  /* Returns whether the state really reached storage. */
+  function save(quiet = false) {
+    if (locked) return false;
     try {
       localStorage.setItem(KEY, JSON.stringify(App.state));
+      return true;
     } catch {
-      if (!warned) notice("Tarayıcın kayıt yapamıyor. Sayfayı kapatırsan ilerlemen kaybolabilir.");
-      warned = true;
+      if (!warned && !quiet) {
+        warned = true;
+        notice("Tarayıcın kayıt yapamıyor. Sayfayı kapatırsan ilerlemen kaybolabilir.");
+      }
+      return false;
     }
   }
   /* Local calendar day, so a review falls due at the learner's own midnight. */
@@ -221,6 +279,13 @@
   const onLeave = (f) => cleanups.push(f);
   const onKey = (f) => (keyHandler = f);
 
+  function leave() {
+    cleanups.forEach((f) => f());
+    cleanups = [];
+    keyHandler = null;
+    closePopover();
+  }
+
   /* Swaps the screen. Elements that share a view-transition-name morph into each other. */
   function swap(draw) {
     if (busy) return;
@@ -228,10 +293,8 @@
     const run = () => {
       /* The address changed while the transition was starting; open() will draw the new page. */
       if (current !== shown) return (busy = false);
-      cleanups.forEach((f) => f());
-      cleanups = [];
-      keyHandler = null;
-      closePopover();
+      leave();
+      main.inert = false;
       try {
         draw();
       } finally {
@@ -261,14 +324,21 @@
   }
   async function open() {
     const target = (current = parse());
+    /* While the next page loads, the old one must not react to keys or taps. */
+    keyHandler = null;
+    main.inert = true;
     const slow = setTimeout(() => {
-      if (current === target) main.innerHTML = `<div class="page"><h1 class="title">Yükleniyor…</h1></div>`;
+      if (current !== target) return;
+      leave();
+      main.innerHTML = `<div class="page"><h1 class="title">Yükleniyor…</h1></div>`;
     }, 250);
     try {
       await need(App.pages[target.name].needs || []);
     } catch {
       clearTimeout(slow);
       if (current !== target) return;
+      leave();
+      main.inert = false;
       main.innerHTML = `<div class="page"><h1 class="title">Sayfa yüklenemedi.</h1><p class="lead">İnternet bağlantını kontrol et, sonra yeniden dene.</p><button class="btn primary" id="retry">Yeniden dene${icon.back}</button></div>`;
       $("#retry").onclick = open;
       return;
@@ -636,7 +706,7 @@
   });
   addEventListener("keydown", (e) => {
     if (e.key === "Escape") return closePopover();
-    if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches("input,textarea,select") || $("dialog[open]")) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches("input,textarea,select") || $("dialog[open]") || main.inert) return;
     if (/^[1-7]$/.test(e.key)) {
       const list = $$(".opts button, .chips button", main).filter((b) => !b.disabled);
       if (list.length) return list[e.key - 1]?.click();
@@ -646,7 +716,10 @@
   });
   addEventListener("hashchange", open);
 
+  if (loadProblem) notice(loadProblem);
+
   Object.assign(App, {
+    isBusy: () => busy,
     $, $$, esc, isObj, clamp, trLower, reduced, narrow, shuffle, icon, need, emptyState, cleanState, save, today, spring, main, onLeave, onKey, swap, go, refresh, open,
     screen, dock, say, button, vt, listen, track, topBar, showHand, bindOptions, bindGap, Deck, dialog, ask, notice, words,
   });

@@ -134,16 +134,28 @@
     const at = m.index + m[1].length;
     return [w.ex.slice(0, at), w.ex.slice(at, at + m[2].length), w.ex.slice(at + m[2].length)];
   }
+  let twins = null;
+  const shapeOf = (w) => `${trLower(shortTr(w))}|${plain(enOf(w)).replace(/[a-z]/g, "x")}`;
+  /* "trace" and "trail" both mean "iz" and have five letters; spelling one from its meaning would be a guess. */
+  function hasTwin(w) {
+    index();
+    if (!twins || twins.size !== indexed) {
+      const m = new Map();
+      for (const x of byId.values()) m.set(shapeOf(x), (m.get(shapeOf(x)) || new Set()).add(plain(x.en)));
+      twins = { size: indexed, m };
+    }
+    return twins.m.get(shapeOf(w))?.size > 1;
+  }
   const spelling = (w) => {
     const t = plain(enOf(w));
-    return /^[a-z][a-z -]*$/.test(t) && t.replace(/[^a-z]/g, "").length <= 12 && t.length <= 14 ? t : "";
+    return /^[a-z][a-z -]*$/.test(t) && t.replace(/[^a-z]/g, "").length <= 12 && t.length <= 14 && !hasTwin(w) ? t : "";
   };
 
   /* ---------- Spaced review ---------- */
   const DAYS = [0, 1, 3, 7, 16, 35];
   const isLearned = (id) => !!(S().vocabSrs[id] || S().vocabLearned[id]);
   const dueIds = () => Object.keys(S().vocabSrs).filter((id) => S().vocabSrs[id][1] <= today() && wordById(id)).sort((a, b) => S().vocabSrs[a][1] - S().vocabSrs[b][1]);
-  const when = (d) => (d <= 1 ? "yarın" : `${d} gün sonra`);
+  const when = (d) => (d <= 0 ? "bugün" : d === 1 ? "yarın" : `${d} gün sonra`);
 
   const parts = (u) => Array.from({ length: Math.ceil(u.words.length / PART) }, (_, i) => u.words.slice(i * PART, (i + 1) * PART));
   const partDone = (words) => words.every((w) => isLearned(w.id));
@@ -176,13 +188,14 @@
     let started = 0;
     let turn = 0;
     while (left.some((l) => l.length)) {
-      if (started < ids.length && turn % 2 === 0) {
+      const last = out[out.length - 1]?.[1];
+      const other = left.slice(0, started).some((l) => l.length && l[0][1] !== last);
+      if (started < ids.length && (turn % 2 === 0 || !other)) {
         const l = left[started++];
         out.push(l.shift());
         if (l[0]?.[0] === "link") out.push(l.shift());
       } else {
         const open = left.slice(0, started).filter((l) => l.length);
-        const last = out[out.length - 1]?.[1];
         const pool = open.filter((l) => l[0][1] !== last);
         const pickFrom = pool.length ? pool : open;
         if (pickFrom.length) out.push(pickFrom.reduce((a, b) => (b.length > a.length ? b : a)).shift());
@@ -191,7 +204,14 @@
     }
     return out;
   }
+  const isOpen = (d) => !!d && d.p < d.q.length && (d.p > 0 || Object.keys(d.bad).length > 0);
+  /* Leaving a session for another one keeps the mistakes that were already made. */
+  function settle(d) {
+    if (!isOpen(d)) return;
+    for (const id of d.ids) if (d.bad[id] && S().vocabSrs[id]) S().vocabSrs[id] = [1, today() + DAYS[1]];
+  }
   function start(kind, ids, extra = {}) {
+    settle(S().lesson);
     const box = {};
     const from = {};
     ids.forEach((id) => {
@@ -210,6 +230,8 @@
   function startLesson(book, unit, part) {
     S().vocabBook = book;
     S().vocabUnitBooks[book] = unit.id;
+    const now = S().lesson;
+    if (isOpen(now) && now.book === book && now.unit === unit.id && now.part === part) return go("ders");
     const words = parts(unit)[part];
     const fresh = words.filter((w) => !isLearned(w.id));
     start("new", (fresh.length ? fresh : words).map((w) => w.id), { book, unit: unit.id, part });
@@ -219,7 +241,7 @@
 
   /* A word is scheduled once its last step in the session is behind us. Uses the box from the session start, so undo cannot inflate it. */
   function schedule(L, id) {
-    const old = L.box[id];
+    const old = L.box[id] || 0;
     let box;
     if (L.bad[id]) box = 1;
     else if (L.kind === "new") box = Math.max(old, L.known[id] ? 3 : 1);
@@ -235,7 +257,11 @@
     const n = L().q[L().p + 1];
     return n ? NEXT[n[0]] : "Dersi bitir";
   };
+  /* One screen accepts one decision, however fast the taps come. */
+  let live = false;
+  const take = () => live && !App.isBusy() && !(live = false);
   function advance(change) {
+    if (!take()) return;
     const d = L();
     const { hist, ...rest } = d;
     hist.push(JSON.stringify(rest));
@@ -244,12 +270,16 @@
     const id = d.q[d.p][1];
     d.p++;
     if (!d.q.slice(d.p).some((s) => s[1] === id)) schedule(d, id);
+    if (d.p >= d.q.length && d.kind === "new") {
+      S().doneDay = today();
+      S().justDone = true;
+    }
     save();
     swap(draw);
   }
   function undo() {
     const { hist } = L();
-    if (!hist.length) return;
+    if (!hist.length || !take()) return;
     const d = (S().lesson = { ...JSON.parse(hist.pop()), hist });
     /* Stepping back into a word also takes back the schedule its last step had set. */
     const id = d.q[d.p][1];
@@ -269,14 +299,22 @@
   function draw() {
     const d = L();
     if (!d) return go("bugun");
+    /* Words that no longer exist in the books are dropped in one pass. */
+    if (!d.ids.every(wordById)) {
+      d.p = d.q.slice(0, d.p).filter((s) => wordById(s[1])).length;
+      d.q = d.q.filter((s) => wordById(s[1]));
+      d.ids = d.ids.filter(wordById);
+      d.hist = [];
+      if (!d.ids.length) {
+        S().lesson = null;
+        save();
+        return go("bugun");
+      }
+    }
+    live = true;
     const s = d.q[d.p];
-    const w = s && wordById(s[1]);
     if (!s) finish();
-    else if (!w) {
-      /* The saved word no longer exists in the book. */
-      d.q.splice(d.p, 1);
-      return draw();
-    } else STEP[s[0]](w);
+    else STEP[s[0]](wordById(s[1]));
     const quit = $("#quit");
     if (quit) quit.onclick = () => go("bugun");
     const u = $("#undo");
@@ -386,8 +424,12 @@
     gap(w) {
       const ex = splitExample(w);
       if (!ex) return STEP.find(w);
-      const wrong = [...new Set((w.distractors || []).filter((d) => plain(d) !== plain(w.en)))].slice(0, 3);
-      if (wrong.length < 3) distractors(w, 3 - wrong.length).forEach((m) => wrong.push(enOf(m)));
+      const fits = (d) => {
+        const m = find(d, w);
+        return plain(d) !== plain(w.en) && !(m && clash(w, m));
+      };
+      const wrong = [...new Set((w.distractors || []).filter(fits))].slice(0, 3);
+      if (wrong.length < 3) distractors(w, 6).map(enOf).filter((en) => !wrong.includes(en)).slice(0, 3 - wrong.length).forEach((en) => wrong.push(en));
       screen({ top: top(), task: "Cümleye hangi kelime uyar?", stage: `<p class="sentence" lang="en">${esc(ex[0])}<span class="slot" style="${vt(`w${w.id}`)}">&nbsp;</span>${esc(ex[2])}</p><p class="gloss">${esc(w.exTr)}</p><div class="chips" lang="en">${shuffle([ex[1], ...wrong]).map((o) => `<button type="button" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div>` });
       dock("", "");
       App.bindGap(ex[1], (ok, picked) => {
@@ -472,15 +514,16 @@
         row.setAttribute("aria-label", target);
         setTimeout(() => row.classList.add("is-done"), reduced.matches ? 0 : 260);
         $(".keys").inert = true;
-        const alone = wrong < 3 && helped < 3;
+        const alone = wrong < 3 && helped <= Math.min(2, Math.floor(letters.length / 4));
         const d = L();
         const key = `write${w.id}`;
-        if (!alone && !d.bad[key]) {
+        const again = !alone && !d.bad[key];
+        if (again) {
           d.bad[key] = d.bad[w.id] = 1;
           d.q.splice(Math.min(d.q.length, d.p + 3), 0, ["write", String(w.id)]);
           save();
         }
-        result(true, alone ? "Kendin yazdın." : "Kelimeyi tamamladın.", alone ? `<span lang="en">${esc(enOf(w))}</span>: ${esc(shortTr(w))}` : "Birazdan bir kez daha yazacaksın.");
+        result(true, alone ? "Kendin yazdın." : "Kelimeyi tamamladın.", alone ? `<span lang="en">${esc(enOf(w))}</span>: ${esc(shortTr(w))}` : again ? "Birazdan bir kez daha yazacaksın." : "Bu kelimeyi yarın yine soracağım.");
       };
       $$(".keys button").forEach((b) => (b.onclick = () => press(b)));
       help();
@@ -494,14 +537,9 @@
   function finish() {
     const d = L();
     const list = d.ids.map(wordById).filter(Boolean);
-    if (d.kind === "new") {
-      S().doneDay = today();
-      S().justDone = true;
-    }
-    save();
     const rows = list.map((w) => {
       const due = S().vocabSrs[w.id];
-      return `<li><span class="done-dot">${icon.check}</span><span><b lang="en">${esc(enOf(w))}</b><br>${esc(shortTr(w))}</span><span class="when">${due ? `${when(Math.max(1, due[1] - today()))} yine soracağım` : ""}</span></li>`;
+      return `<li><span class="done-dot">${icon.check}</span><span><b lang="en">${esc(enOf(w))}</b><br>${esc(shortTr(w))}</span><span class="when">${due ? `${when(due[1] - today())} yine soracağım` : ""}</span></li>`;
     });
     const title = d.kind === "new" ? `${list.length} kelime öğrendin.` : `${list.length} kelimeyi hatırladın.`;
     screen({ task: title, stage: `<ul class="done">${rows.join("")}</ul>`, cls: "is-top" });
@@ -515,5 +553,5 @@
   }
 
   App.pages.ders = { focus: true, fixed: true, needs: ["ydsvocab", "vocab"], render: draw };
-  Object.assign(App, { BOOKS, unitsOf, wordById, findWord: find, enOf, trOf, shortTr, neighbours, splitExample, cardBack, wordClass, isLearned, dueIds, parts, partDone, unitNow, nextLesson, startLesson, startReview, startPractice, plain });
+  Object.assign(App, { isOpenLesson: isOpen, BOOKS, unitsOf, wordById, findWord: find, enOf, trOf, shortTr, neighbours, splitExample, cardBack, wordClass, isLearned, dueIds, parts, partDone, unitNow, nextLesson, startLesson, startReview, startPractice, plain });
 })();

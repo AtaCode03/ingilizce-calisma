@@ -243,6 +243,7 @@ button.stop:hover i { transform: scale(1.07); }
 .opts button[data-is="no"] { background: var(--bad); color: var(--on-bad); }
 .opts button[data-is="mine"] { border-color: var(--edge); }
 .opts button.is-out { background: transparent; color: var(--ink); border-style: dashed; text-decoration: line-through; text-decoration-thickness: 2px; }
+.opts button.is-draft { border-width: 6px; padding-block: 9px; }
 .opts.is-list { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 .opts.is-list button { min-height: 60px; justify-content: flex-start; text-align: left; font-weight: 600; font-size: clamp(18px, 1.5vw, 20px); }
 .opts i { font-style: normal; font-weight: 800; }

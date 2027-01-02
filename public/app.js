@@ -53,6 +53,7 @@
     if (q.type !== "open") return a.checked && Number.isInteger(a.choice) ? a.choice === q.answer : null;
     return a.shown && String(a.text || "").trim() ? openMatches(a.text, openKey(q)) : null;
   }
+  /* Shown or checked on screen. Counting progress needs a verdict, so lists use evalResult instead. */
   const isAnswered = (key) => {
     const a = S().answers[key];
     return !!a && (!!a.checked || !!a.shown || typeof a.ok === "boolean");
@@ -90,8 +91,8 @@
       html += `<label class="field"><span>Cevabını yaz</span><textarea rows="2" data-text ${a.shown ? "readonly" : ""}>${esc(a.text || "")}</textarea></label>${a.shown && hasKey(q) ? `<p class="model"><b>Örnek cevap:</b> <span lang="en">${esc(openKey(q))}</span></p>` : ""}`;
     else
       html += `<div class="opts is-list">${q.options
-        .map((o, i) => `<button type="button" data-v="${i}" ${answered ? "disabled" : ""} class="${out.includes(i) ? "is-out" : ""}" data-is="${!answered ? "" : hasKey(q) ? (i === q.answer ? "ok" : i === a.choice ? "no" : "") : i === a.choice ? "mine" : ""}">${esc(optionText(q, o))}</button>`)
-        .join("")}</div>`;
+        .map((o, i) => `<button type="button" data-v="${i}" ${answered ? "disabled" : ""} class="${out.includes(i) ? "is-out" : !answered && a.choice === i ? "is-draft" : ""}" data-is="${!answered ? "" : hasKey(q) ? (i === q.answer ? "ok" : i === a.choice ? "no" : "") : i === a.choice ? "mine" : ""}">${esc(optionText(q, o))}</button>`)
+        .join("")}</div>${!answered && q.options[a.choice] && !q.events?.length ? `<p class="gloss">Çerçeveli seçeneği daha önce seçmiştin. Cevaplamak için birine dokun.</p>` : ""}`;
     html += `<div class="q-tools">${q.type !== "open" && !answered ? `<button type="button" class="quiet" data-strike aria-pressed="${striking}">${icon.x}${striking ? "Elemeyi bitir" : "Şık ele"}</button>` : ""}<details class="note" ${note ? "open" : ""}><summary>Not ekle</summary><textarea rows="2" data-note aria-label="Bu soru için notun">${esc(note)}</textarea></details></div>`;
     host.innerHTML = html;
 
@@ -166,7 +167,7 @@
     render() {
       const s = S();
       const L = s.lesson;
-      const half = L && L.p > 0 && L.p < L.q.length;
+      const half = App.isOpenLesson(L);
       const due = App.dueIds().length;
       const next = App.nextLesson(s.vocabBook);
       const count = next ? App.parts(next.unit)[next.part].filter((w) => !App.isLearned(w.id)).length : 0;
@@ -184,7 +185,7 @@
         App.parts(next.unit).forEach((ws, i) => stops.push({ title: `Ders ${i + 1}`, sub: App.partDone(ws) ? "Bitti" : `${ws.filter((w) => !App.isLearned(w.id)).length} yeni kelime`, done: App.partDone(ws), now: i === next.part }));
         for (let i = list.indexOf(next.unit) + 1; stops.length < 5 && i < list.length; i++) stops.push({ title: `Ünite ${list[i].id}`, sub: `${list[i].words.length} kelime`, done: false });
       }
-      const solved = Object.keys(s.answers).filter(isAnswered);
+      const solved = Object.keys(s.answers).filter((k) => typeof s.answers[k].ok === "boolean" || s.answers[k].checked || (s.answers[k].shown && s.answers[k].text?.trim()));
       const exams = Object.values(s.ydsAnswers).reduce((n, m) => n + Object.keys(m).length, 0);
       const learned = new Set([...Object.keys(s.vocabSrs), ...Object.keys(s.vocabLearned)]).size;
       const told = (n, text, zero) => (n ? `${n} ${text}` : zero);
@@ -541,7 +542,7 @@
   const itemsOf = (p) => p.sections.flatMap((s, si) => s.items.map((q, qi) => ({ key: qKey(p, si, qi, q), q, head: s.instruction || "" })));
   const readState = (p) => {
     const list = itemsOf(p);
-    return { done: list.filter((i) => isAnswered(i.key)).length, total: list.length };
+    return { done: list.filter((i) => evalResult(i.key, i.q) !== null).length, total: list.length };
   };
   pages.okuma = {
     nav: "okuma",
@@ -596,7 +597,7 @@
       S().num = p.num;
       const list = itemsOf(p);
       const key = `r${p.num}`;
-      const firstOpen = list.findIndex((i) => !isAnswered(i.key));
+      const firstOpen = list.findIndex((i) => evalResult(i.key, i.q) === null);
       const at = clamp(S().steps[key] ?? Math.max(0, firstOpen), 0, list.length - 1);
       /* Pin the question, or answering it would jump straight to the next open one. */
       S().steps[key] = at;
@@ -605,7 +606,7 @@
       const notes = p.footnotes || [];
       App.noteFor = (w) => notes.find((f) => f.word.toLowerCase() === w)?.meaning || "";
       const scroll = $(".read-text")?.dataset.num === String(p.num) ? $(".read-text").scrollTop : 0;
-      main.innerHTML = `<div class="top"><button type="button" class="quiet" id="quit">${icon.x}Çık</button>${bar(list.filter((i) => isAnswered(i.key)).length / list.length, "Bu metindeki ilerlemen")}<button type="button" class="quiet" id="mark" aria-pressed="${marked}">${icon.star}${marked ? "Yer imli" : "Yer imi koy"}</button></div>
+      main.innerHTML = `<div class="top"><button type="button" class="quiet" id="quit">${icon.x}Çık</button>${bar(readState(p).done / list.length, "Bu metindeki ilerlemen")}<button type="button" class="quiet" id="mark" aria-pressed="${marked}">${icon.star}${marked ? "Yer imli" : "Yer imi koy"}</button></div>
         <div class="read ${readingQuestions ? "shows-q" : ""}"><article class="read-text" data-num="${p.num}" data-notes lang="en" tabindex="0" aria-label="Metin"><h1>${esc(p.title)}</h1>${p.paragraphs.map((x) => `<p>${words(x)}</p>`).join("")}${notes.length ? `<ol class="foot">${notes.map((f) => `<li><b>${esc(f.word)}</b>: ${esc(f.meaning)}</li>`).join("")}</ol>` : ""}</article>
         <section class="read-q" aria-label="Sorular"><p class="q-head"><b>Soru ${at + 1} / ${list.length}</b>${list[at].head ? `<br><span lang="en">${esc(list[at].head)}</span>` : ""}</p><div class="q"></div></section></div><div class="dock"></div>`;
       $(".read-text").scrollTop = scroll;
@@ -839,7 +840,7 @@
       const all = S().words;
       if (!round) {
         const entries = Object.keys(all);
-        round = { q: [...shuffle(entries.filter((w) => !all[w].learned)), ...shuffle(entries.filter((w) => all[w].learned))], p: 0, known: 0 };
+        round = { q: [...shuffle(entries.filter((w) => !all[w].learned)), ...shuffle(entries.filter((w) => all[w].learned))], p: 0, known: 0, was: [] };
       }
       const end = () => {
         round = null;
@@ -854,6 +855,8 @@
       } else {
         screen({ top, task: "Anlamını söyle, sonra kartı çevir.", stage: `<div class="deck"></div>` });
         const choose = (yes) => {
+          if (App.isBusy()) return;
+          round.was[round.p] = { before: all[w].learned, yes };
           all[w].learned = yes;
           round.known += yes ? 1 : 0;
           round.p++;
@@ -871,8 +874,11 @@
       }
       $("#quit").onclick = end;
       $("#undo").onclick = () => {
-        round.p--;
-        if (all[round.q[round.p]]?.learned) round.known--;
+        if (App.isBusy() || !round.p) return;
+        const was = round.was[--round.p];
+        if (was.yes) round.known--;
+        if (all[round.q[round.p]]) all[round.q[round.p]].learned = was.before;
+        save();
         refresh();
       };
     },
@@ -909,8 +915,13 @@
           const data = JSON.parse(await file.text());
           if (!App.isObj(data?.answers) || !App.isObj(data?.words)) throw new Error("format");
           if (!(await App.ask("Yedek yüklensin mi?", "Bu cihazdaki ilerlemenin yerine yedekteki geçer.", "Yedeği yükle"))) return;
+          const before = App.state;
           App.state = App.cleanState(data);
-          save();
+          if (!save(true)) {
+            App.state = before;
+            App.notice("Yedek yüklenemedi, çünkü tarayıcı kayıt yapamıyor. İlerlemen olduğu gibi duruyor. Tarayıcıda yer açıp yeniden dene.");
+            return;
+          }
           App.notice("Yedek yüklendi. Kaldığın yerden devam edebilirsin.");
         } catch {
           App.notice("Bu dosya okunamadı. “Yedeği indir” ile aldığın .json dosyasını seç.");
